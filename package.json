@@ -1,0 +1,15 @@
+{
+  "name": "nyc-startup-radar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A static, sourced radar of fast-growing NYC startups.",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "dev": "npx --yes serve -l 5173 .",
+    "build": "node scripts/validate.mjs && node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
