@@ -1,10 +1,10 @@
-# NYC Startup Radar
+# Startup Radar: NYC + SF Bay Area
 
-A static, sourced radar of fast-growing, NYC-headquartered startups (roughly pre-seed to Series C, funded in 2025–2026). It's built for finding a company where 0-to-1 work is still on the table.
+A static, sourced radar of fast-growing startups headquartered in New York City or the San Francisco Bay Area (roughly pre-seed to Series C, funded in 2025–2026). The repo and URL keep the original `nyc-startup-radar` name. It's built for finding a company where 0-to-1 work is still on the table.
 
 **Live site:** https://kobe131.github.io/nyc-startup-radar/
 
-Each company shows its name, which links to the homepage in a new tab, along with its headcount, a one-sentence value proposition, sector, last round (stage, amount, date, lead), total raised, and founded year. When a source reports headcount growth, that shows too. You can search, filter by sector and stage, and sort by latest funding, headcount, growth, round size, founded year, or name. There's a grid view and a table view, and the filter state is kept in the URL so any view can be shared.
+Each company shows its name, which links to the homepage in a new tab, along with its headcount, a one-sentence value proposition, sector, last round (stage, amount, date, lead), total raised, and founded year. When a source reports headcount growth, that shows too. You can search, filter by city (All / NYC / SF Bay Area), sector and stage, and sort by latest funding, headcount, growth, round size, founded year, or name. There's a grid view and a table view, and the filter state is kept in the URL so any view can be shared.
 
 ## Principles
 
@@ -42,6 +42,8 @@ A push to `main` runs [`.github/workflows/deploy.yml`](.github/workflows/deploy.
       "value_prop": "One crisp sentence on what they do and for whom.",
       "sector": "AI Applications",        // see the allowed list below
       "neighborhood": "Flatiron",         // or null; only when a source says so
+      "city": "NYC",                      // NYC | SF Bay Area (required)
+      "city_detail": null,                // exact city per a source, e.g. "San Francisco", "Palo Alto"; required for SF Bay Area, null for NYC
       "founded": 2023,                    // or null
       "headcount": {
         "value": 45,                      // exact number, or null
@@ -87,7 +89,7 @@ Allowed sectors: AI Infrastructure, AI Applications, Developer Tools, Fintech, I
 
 ## Add a company
 
-1. Confirm the company is headquartered in NYC and raised a priced round in the last ~18 months. Find a source for the round, such as a press release, TechCrunch, Axios, or AlleyWatch.
+1. Confirm the company is headquartered in NYC or the SF Bay Area (San Francisco, Oakland, Palo Alto, South San Francisco, etc.) and raised a priced round in the last ~18 months. Find a source for the round, such as a press release, TechCrunch, Axios, AlleyWatch (NYC) or The SF Standard (Bay Area).
 2. Copy an existing entry in `data/startups.json` and fill every field. Use `null` instead of guessing.
 3. Set `added` and `last_verified` to today, and bump the top-level `last_updated`.
 4. Add a line to [`data/CHANGELOG.md`](data/CHANGELOG.md).

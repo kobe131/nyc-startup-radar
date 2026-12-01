@@ -3,6 +3,7 @@ import { readFileSync } from "node:fs";
 const SECTORS = ["AI Infrastructure", "AI Applications", "Developer Tools", "Fintech", "Insurtech", "Crypto/Web3", "Health & Bio", "Climate & Energy", "Commerce & Consumer", "Media & Creator", "PropTech & Construction", "Legal & Compliance", "HR & Future of Work", "Security", "Vertical SaaS", "Robotics & Hardware", "Other"];
 const STAGES = ["Pre-seed", "Seed", "Series A", "Series B", "Series C", "Series D", "Undisclosed"];
 const STATUSES = ["active", "retired"];
+const CITIES = ["NYC", "SF Bay Area"];
 const FREEMAIL = /@(gmail|googlemail|yahoo|hotmail|outlook|live|icloud|me|aol|proton|protonmail|qq|naver|daum|hanmail)\./i;
 const ROLE_MAILBOX = /^(founders?|hello|hi|press|media|info|contact|team|careers|jobs|hiring|recruiting|talent|support|sales|partnerships?|inquiries|general|business|brand[a-z]*|investors?|ir)@/i;
 const CAREER_PLATFORMS = ["company", "ashby", "greenhouse", "lever", "wellfound", "yc", "workable", "rippling", "other", "none"];
@@ -49,6 +50,9 @@ for (const [i, c] of (data.companies ?? []).entries()) {
   else if (c.value_prop.length > 200) warnings.push(`${at}: value_prop is long (${c.value_prop.length} chars)`);
   if (!SECTORS.includes(c.sector)) err(`sector must be one of: ${SECTORS.join(", ")}`);
   if (c.neighborhood != null && typeof c.neighborhood !== "string") err("neighborhood must be string or null");
+  if (!CITIES.includes(c.city)) err(`city must be one of: ${CITIES.join(", ")}`);
+  if (c.city_detail != null && (typeof c.city_detail !== "string" || !c.city_detail.trim())) err("city_detail must be a non-empty string or null");
+  if (c.city === "SF Bay Area" && c.city_detail == null) err("city_detail (the exact city, e.g. San Francisco or Palo Alto) is required for SF Bay Area companies");
   if (c.founded != null && !(Number.isInteger(c.founded) && c.founded >= 1990 && c.founded <= Number(today.slice(0, 4)))) err("founded must be a year or null");
   if (!STATUSES.includes(c.status)) err(`status must be one of: ${STATUSES.join(", ")}`);
   if (!isDate(c.added)) err("added must be YYYY-MM-DD");

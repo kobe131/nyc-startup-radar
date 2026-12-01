@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "A static, sourced radar of fast-growing NYC startups.",
+  "description": "A static, sourced radar of fast-growing NYC and SF Bay Area startups.",
   "scripts": {
     "validate": "node scripts/validate-all.mjs",
     "dev": "npx --yes serve -l 5173 .",

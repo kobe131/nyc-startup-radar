@@ -3,18 +3,18 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>NYC Startup Radar</title>
-  <meta name="description" content="Fast-growing, recently funded NYC startups for 0-to-1 work. Every number sourced." />
+  <title>Startup Radar: NYC + SF Bay Area</title>
+  <meta name="description" content="Fast-growing, recently funded NYC and SF Bay Area startups for 0-to-1 work. Every number sourced." />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%23111'/><circle cx='50' cy='50' r='28' fill='none' stroke='%2334d399' stroke-width='6'/><circle cx='50' cy='50' r='8' fill='%2334d399'/></svg>" />
   <link rel="stylesheet" href="src/styles.css" />
 </head>
 <body>
   <header class="hero">
     <div class="wrap">
-      <div class="brand"><span class="dot"></span> NYC Startup Radar</div>
+      <div class="brand"><span class="dot"></span> Startup Radar · NYC + SF Bay Area</div>
       <nav class="tabs" aria-label="Pages"><a class="tab active" href="index.html" aria-current="page">Startups</a><a class="tab" href="vcs.html">Korean VCs</a></nav>
-      <h1>Fast-growing New York startups, sourced.</h1>
-      <p class="sub">Recently funded, NYC-headquartered companies (seed to Series C) where 0-to-1 work is still on the table. Click any company to open its site.</p>
+      <h1>Fast-growing NYC and Bay Area startups, sourced.</h1>
+      <p class="sub">Recently funded companies headquartered in New York City or the San Francisco Bay Area (seed to Series C) where 0-to-1 work is still on the table. Click any company to open its site.</p>
       <div class="stats" id="stats"></div>
     </div>
   </header>
@@ -22,6 +22,7 @@
   <main class="wrap">
     <section class="controls" aria-label="Filters">
       <input id="q" type="search" placeholder="Search company, founder, investor…" aria-label="Search" />
+      <select id="city" aria-label="City"><option value="">All cities</option></select>
       <select id="sector" aria-label="Sector"><option value="">All sectors</option></select>
       <select id="stage" aria-label="Stage"><option value="">All stages</option></select>
       <select id="sort" aria-label="Sort">

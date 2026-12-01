@@ -1,5 +1,5 @@
 const NEW_DAYS = 7;
-const state = { all: [], q: "", sector: "", stage: "", sort: "funding", view: "grid", hiring: false, mba: false };
+const state = { all: [], q: "", city: "", sector: "", stage: "", sort: "funding", view: "grid", hiring: false, mba: false };
 const $ = (id) => document.getElementById(id);
 const STAGE_ORDER = ["Pre-seed", "Seed", "Series A", "Series B", "Series C", "Series D", "Undisclosed"];
 
@@ -25,12 +25,13 @@ function isNew(c) {
 }
 
 function matches(c) {
+  if (state.city && c.city !== state.city) return false;
   if (state.sector && c.sector !== state.sector) return false;
   if (state.stage && c.last_round?.stage !== state.stage) return false;
   if (state.hiring && !(c.careers?.open_roles > 0)) return false;
   if (state.mba && c.careers?.mba_friendly !== true) return false;
   if (!state.q) return true;
-  const hay = [...(c.founders ?? []).map((f) => f.name), c.name, c.value_prop, c.sector, c.neighborhood, c.last_round?.lead, c.last_round?.stage, domain(c.homepage), c.notes].join(" ").toLowerCase();
+  const hay = [...(c.founders ?? []).map((f) => f.name), c.name, c.value_prop, c.sector, c.neighborhood, c.city, c.city_detail, c.last_round?.lead, c.last_round?.stage, domain(c.homepage), c.notes].join(" ").toLowerCase();
   return state.q.toLowerCase().split(/\s+/).every((t) => hay.includes(t));
 }
 
@@ -45,6 +46,7 @@ const SORTS = {
   name: (a, b) => a.name.localeCompare(b.name),
 };
 
+const placeLabel = (c) => [c.city === "NYC" ? null : c.city_detail, c.neighborhood].filter(Boolean).join(" · ");
 const isHiring = (c) => c.careers?.open_roles > 0;
 const person = (f) => {
   const label = esc(f.name);
@@ -81,13 +83,14 @@ function card(c) {
       <div class="logo"><img src="https://www.google.com/s2/favicons?domain=${esc(domain(c.homepage))}&sz=64" alt="" loading="lazy" onerror="this.replaceWith(document.createTextNode('${esc(c.name[0])}'))"></div>
       <div>
         <a class="name" href="${esc(c.homepage)}" target="_blank" rel="noopener">${esc(c.name)}</a>
-        <div class="domain">${esc(domain(c.homepage))}${c.neighborhood ? " · " + esc(c.neighborhood) : ""}</div>
+        <div class="domain">${esc(domain(c.homepage))}${placeLabel(c) ? " · " + esc(placeLabel(c)) : ""}</div>
       </div>
     </div>
     <p class="vp">${esc(c.value_prop)}</p>
     <div class="chips">
       ${isNew(c) ? '<span class="chip new">New</span>' : ""}
       ${hiringChips(c)}
+      <span class="chip city ${c.city === "NYC" ? "nyc" : "sf"}" title="${esc(c.city_detail ?? c.city)}">${esc(c.city)}</span>
       <span class="chip sector">${esc(c.sector)}</span>
       ${c.founded ? `<span class="chip">Founded ${c.founded}</span>` : ""}
       ${r?.lead ? `<span class="chip">Lead: ${esc(r.lead)}</span>` : ""}
@@ -106,9 +109,10 @@ function card(c) {
 }
 
 function table(list) {
-  return `<div class="tablewrap"><table><thead><tr><th>Company</th><th>What they do</th><th>Sector</th><th>Founders</th><th>Careers</th><th>Headcount</th><th>Last round</th><th>Date</th><th>Founded</th></tr></thead><tbody>${list
+  return `<div class="tablewrap"><table><thead><tr><th>Company</th><th>City</th><th>What they do</th><th>Sector</th><th>Founders</th><th>Careers</th><th>Headcount</th><th>Last round</th><th>Date</th><th>Founded</th></tr></thead><tbody>${list
     .map((c) => `<tr>
       <td><a href="${esc(c.homepage)}" target="_blank" rel="noopener"><b>${esc(c.name)}</b></a>${isNew(c) ? ' <span class="chip new">New</span>' : ""}</td>
+      <td class="num"><span class="chip city ${c.city === "NYC" ? "nyc" : "sf"}">${esc(c.city)}</span>${c.city === "NYC" ? "" : `<div class="extra">${esc(c.city_detail)}</div>`}</td>
       <td>${esc(c.value_prop)}</td>
       <td>${esc(c.sector)}</td>
       <td>${foundersHtml(c)}</td>
@@ -139,6 +143,8 @@ async function main() {
   $("updated").textContent = `Updated ${fmtDay(data.last_updated)} · ${state.all.length} companies`;
   const sectors = [...new Set(state.all.map((c) => c.sector))].sort();
   const stages = [...new Set(state.all.map((c) => c.last_round?.stage).filter(Boolean))].sort((a, b) => STAGE_ORDER.indexOf(a) - STAGE_ORDER.indexOf(b));
+  const cities = ["NYC", "SF Bay Area"].filter((v) => state.all.some((c) => c.city === v));
+  fillSelect("city", cities);
   fillSelect("sector", sectors);
   fillSelect("stage", stages);
   const hiringCount = state.all.filter(isHiring).length;
@@ -146,18 +152,19 @@ async function main() {
   const raised = state.all.reduce((s, c) => s + (c.last_round?.amount_usd ?? 0), 0);
   const newCount = state.all.filter(isNew).length;
   $("stats").innerHTML = [
-    [state.all.length, "companies"], [sectors.length, "sectors"], [hiringCount, "hiring now"], [mbaCount, "MBA-friendly roles"], [money(raised), "raised in latest rounds"], [fmtDay(data.last_updated), "last updated"],
+    [state.all.length, "companies"], ...cities.map((v) => [state.all.filter((c) => c.city === v).length, v]), [sectors.length, "sectors"], [hiringCount, "hiring now"], [mbaCount, "MBA-friendly roles"], [money(raised), "raised in latest rounds"], [fmtDay(data.last_updated), "last updated"],
     ...(newCount ? [[newCount, "new this week"]] : []),
   ].map(([b, s]) => `<div class="stat"><b>${b}</b><span>${s}</span></div>`).join("");
 
   const params = new URLSearchParams(location.search);
-  for (const k of ["q", "sector", "stage", "sort", "view"]) if (params.get(k)) state[k] = params.get(k);
+  for (const k of ["q", "city", "sector", "stage", "sort", "view"]) if (params.get(k)) state[k] = params.get(k);
+  if (!cities.includes(state.city)) state.city = "";
   state.hiring = params.get("hiring") === "1"; state.mba = params.get("mba") === "1";
   $("hiring").checked = state.hiring; $("mba").checked = state.mba;
-  $("q").value = state.q; $("sector").value = state.sector; $("stage").value = state.stage; $("sort").value = state.sort;
+  $("q").value = state.q; $("city").value = state.city; $("sector").value = state.sector; $("stage").value = state.stage; $("sort").value = state.sort;
   const sync = () => {
     const p = new URLSearchParams();
-    for (const k of ["q", "sector", "stage"]) if (state[k]) p.set(k, state[k]);
+    for (const k of ["q", "city", "sector", "stage"]) if (state[k]) p.set(k, state[k]);
     if (state.sort !== "funding") p.set("sort", state.sort);
     if (state.view !== "grid") p.set("view", state.view);
     if (state.hiring) p.set("hiring", "1");
@@ -169,7 +176,7 @@ async function main() {
     render();
   };
   $("q").addEventListener("input", (e) => { state.q = e.target.value.trim(); sync(); });
-  for (const k of ["sector", "stage", "sort"]) $(k).addEventListener("change", (e) => { state[k] = e.target.value; sync(); });
+  for (const k of ["city", "sector", "stage", "sort"]) $(k).addEventListener("change", (e) => { state[k] = e.target.value; sync(); });
   $("hiring").addEventListener("change", (e) => { state.hiring = e.target.checked; sync(); });
   $("mba").addEventListener("change", (e) => { state.mba = e.target.checked; sync(); });
   $("view-grid").addEventListener("click", () => { state.view = "grid"; sync(); });
