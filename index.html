@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NYC Startup Radar</title>
+  <meta name="description" content="Fast-growing, recently funded NYC startups for 0-to-1 work. Every number sourced." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%23111'/><circle cx='50' cy='50' r='28' fill='none' stroke='%2334d399' stroke-width='6'/><circle cx='50' cy='50' r='8' fill='%2334d399'/></svg>" />
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="brand"><span class="dot"></span> NYC Startup Radar</div>
+      <h1>Fast-growing New York startups, sourced.</h1>
+      <p class="sub">Recently funded, NYC-headquartered companies (seed to Series C) where 0-to-1 work is still on the table. Click any company to open its site.</p>
+      <div class="stats" id="stats"></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls" aria-label="Filters">
+      <input id="q" type="search" placeholder="Search company, sector, investor, keyword…" aria-label="Search" />
+      <select id="sector" aria-label="Sector"><option value="">All sectors</option></select>
+      <select id="stage" aria-label="Stage"><option value="">All stages</option></select>
+      <select id="sort" aria-label="Sort">
+        <option value="funding">Sort: latest funding</option>
+        <option value="headcount">Sort: headcount (high → low)</option>
+        <option value="headcount-asc">Sort: headcount (low → high)</option>
+        <option value="growth">Sort: headcount growth</option>
+        <option value="amount">Sort: round size</option>
+        <option value="founded">Sort: newest founded</option>
+        <option value="name">Sort: name A–Z</option>
+      </select>
+      <div class="view-toggle" role="group" aria-label="View">
+        <button id="view-grid" class="active" type="button">Grid</button>
+        <button id="view-table" type="button">Table</button>
+      </div>
+    </section>
+    <p class="result-count" id="count"></p>
+    <section id="results" class="grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="wrap foot">
+    <p id="updated"></p>
+    <p>Every figure links to its source with an "as of" date. Headcounts marked <span class="est">est.</span> are approximations; ranges come from LinkedIn size bands; "n/a" means no public source was found. Data: <a href="data/startups.json">startups.json</a> · <a href="data/CHANGELOG.md">changelog</a></p>
+  </footer>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

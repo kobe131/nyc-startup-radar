@@ -1,0 +1,3849 @@
+{
+  "last_updated": "2026-12-01",
+  "companies": [
+    {
+      "id": "257",
+      "name": "257",
+      "homepage": "https://www.257.co",
+      "value_prop": "Residential energy data platform with a digital energy profile for every US home, used by solar, HVAC and utility suppliers.",
+      "sector": "Climate & Energy",
+      "neighborhood": null,
+      "founded": 2023,
+      "headcount": {
+        "value": 13,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/twofiftyseven",
+        "note": "LinkedIn snippet: employs 13 people (BuiltIn lists 46)"
+      },
+      "headcount_growth": {
+        "pct": 14.6,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/twofiftyseven",
+        "note": "LinkedIn snippet YoY: +14.6% YoY"
+      },
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 9200000,
+        "date": "2025-03-18",
+        "lead": "F2 Venture Capital",
+        "source": "https://www.finsmes.com/2025/03/257-raises-9-2m-in-seed-funding.html"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.257.co",
+        "https://www.finsmes.com/2025/03/257-raises-9-2m-in-seed-funding.html",
+        "https://www.linkedin.com/company/twofiftyseven"
+      ],
+      "notes": "Headcount sources conflict.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "adaptive",
+      "name": "Adaptive",
+      "homepage": "https://www.adaptive.build",
+      "value_prop": "AI agents that automate construction accounting (job costing, AP, billing, WIP and compliance) for contractors.",
+      "sector": "PropTech & Construction",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": 79,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/adaptiverealestate",
+        "note": "LinkedIn snippet: 'employs 79 people (+48.2% YoY, +41 people)'"
+      },
+      "headcount_growth": {
+        "pct": 48.2,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/adaptiverealestate",
+        "note": "LinkedIn snippet YoY figure"
+      },
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 30000000,
+        "date": "2026-09-23",
+        "lead": "Tidemark",
+        "source": "https://alleywatch.com/2026/09/adaptive-agentic-accounting-construction-ai-project-accountant-platform-matt-calvano/"
+      },
+      "total_raised_usd": 57000000,
+      "sources": [
+        "https://www.adaptive.build",
+        "https://alleywatch.com/2026/09/adaptive-agentic-accounting-construction-ai-project-accountant-platform-matt-calvano/",
+        "https://www.adaptive.build/careers",
+        "https://www.linkedin.com/company/adaptiverealestate"
+      ],
+      "notes": "Offices in NYC and Boston, in person Monday-Thursday. 750+ construction customers. Founding year conflicts (2021 or 2022).",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "advocate",
+      "name": "Advocate",
+      "homepage": "https://www.advocate.app",
+      "value_prop": "AI-powered commercial insurance benchmarking terminal that compares policies against market pricing and coverage for brokers, lenders and risk managers.",
+      "sector": "Insurtech",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 18000000,
+        "date": "2026-08-05",
+        "lead": null,
+        "source": "https://www.finsmes.com/2026/08/advocate-technologies-raises-18m-in-seed-funding.html"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.finsmes.com/2026/08/advocate-technologies-raises-18m-in-seed-funding.html",
+        "https://www.prnewswire.com/news-releases/advocate-technologies-emerges-from-stealth-with-commercial-insurance-industrys-first-standardized-pricing-and-coverage-benchmarks-302841706.html",
+        "https://www.advocate.app"
+      ],
+      "notes": "Backers named: Vestigo Ventures, Brewer Lane, MetaProp. The source names no lead, so lead is null. Legal name Advocate Technologies.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "affiniti",
+      "name": "Affiniti",
+      "homepage": "https://www.affiniti.ai",
+      "value_prop": "AI-powered expense management and co-branded credit cards that act as an 'AI CFO' for small and mid-sized businesses.",
+      "sector": "Fintech",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 17000000,
+        "date": "2025-05-20",
+        "lead": "SignalFire",
+        "source": "https://techcrunch.com/2025/05/20/affinitis-20-and-22-year-old-founders-raise-17m-led-by-signalfire-just-6-months-after-an-11m-seed/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://techcrunch.com/2025/05/20/affinitis-20-and-22-year-old-founders-raise-17m-led-by-signalfire-just-6-months-after-an-11m-seed/",
+        "https://www.affiniti.ai"
+      ],
+      "notes": "Raised an $11M seed six months before this round. A Dec 23, 2025 Newswire release datelined New York announced HSBC growth financing (debt, not a priced round).",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "agentio",
+      "name": "Agentio",
+      "homepage": "https://www.agentio.com",
+      "value_prop": "AI-native platform that lets brands buy, measure and scale creator ads like a paid media channel.",
+      "sector": "Media & Creator",
+      "neighborhood": null,
+      "founded": 2023,
+      "headcount": {
+        "value": 65,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.builtinnyc.com/company/agentio/offices",
+        "note": "Built In NYC: 65 total employees"
+      },
+      "headcount_growth": {
+        "pct": 86,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.finsmes.com/2025/11/agentio-raises-40m-in-series-b-funding.html",
+        "note": "Derived: 35 employees (FinSMEs, Nov 2025) to 65 (Built In NYC, live page). Two different sources, so approximate."
+      },
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 40000000,
+        "date": "2025-11-18",
+        "lead": "Forerunner",
+        "source": "https://www.finsmes.com/2025/11/agentio-raises-40m-in-series-b-funding.html"
+      },
+      "total_raised_usd": 56000000,
+      "sources": [
+        "https://www.agentio.com",
+        "https://www.finsmes.com/2025/11/agentio-raises-40m-in-series-b-funding.html",
+        "https://www.builtinnyc.com/company/agentio/offices",
+        "https://www.linkedin.com/posts/agentio-hq_were-hiring-50-nyc-based-sellers-and-activity-7456009493445832704-wjne"
+      ],
+      "notes": "$340M valuation at the Series B. Planned to grow from 35 to 100+ people in 2026 and was hiring 50+ NYC sellers (May 2026).",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "alterra-labs",
+      "name": "Alterra Labs",
+      "homepage": "https://www.alterralabs.com",
+      "value_prop": "Simulated medical environments and evaluations to test, align and train AI models for healthcare (fka ChartR Health).",
+      "sector": "Health & Bio",
+      "neighborhood": null,
+      "founded": 2025,
+      "headcount": {
+        "value": 75,
+        "min": null,
+        "max": null,
+        "estimate": true,
+        "as_of": "2026-12-01",
+        "source": "https://www.alterralabs.com/about",
+        "note": "Company about page: 'team of over 75 clinicians, scientists, ML researchers, and engineers'"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 12500000,
+        "date": "2026-11-10",
+        "lead": "Oak HC/FT",
+        "source": "https://fortune.com/2026/11/10/alterra-labs-12-5-million-seed-round-training-environments-medical-ai/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.alterralabs.com",
+        "https://fortune.com/2026/11/10/alterra-labs-12-5-million-seed-round-training-environments-medical-ai/",
+        "https://www.alterralabs.com/about",
+        "https://www.linkedin.com/company/alterra-labs"
+      ],
+      "notes": "Founded 2025 per a LinkedIn post snippet; the 75+ figure includes clinicians, so it may include contributors.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "altro-health",
+      "name": "Altro Health",
+      "homepage": "https://altrohealth.com",
+      "value_prop": "B2B platform letting gyms, medspas and wellness businesses offer clinical GLP-1, peptide and hormone programs.",
+      "sector": "Health & Bio",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount source found"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 7000000,
+        "date": "2026-10-06",
+        "lead": "NFX",
+        "source": "https://altrohealth.com/news/altro-health-raises-7m-to-build-the-clinical-infrastructure-behind-the-longevity-boom"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://altrohealth.com",
+        "https://altrohealth.com/news/altro-health-raises-7m-to-build-the-clinical-infrastructure-behind-the-longevity-boom",
+        "https://www.linkedin.com/company/altro-health"
+      ],
+      "notes": "Press release dateline New York, NY. Hiring per a founder LinkedIn post snippet.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "antioch",
+      "name": "Antioch",
+      "homepage": "https://antioch.com",
+      "value_prop": "High-fidelity simulation platform that lets robotics and autonomy teams test physical AI at cloud scale.",
+      "sector": "AI Infrastructure",
+      "neighborhood": null,
+      "founded": 2025,
+      "headcount": {
+        "value": 14,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/antioch-robotics",
+        "note": "LinkedIn employees as shown in search-result snapshot; PitchBook says 12, Dealroom 13"
+      },
+      "headcount_growth": {
+        "pct": 225,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/antioch-robotics",
+        "note": "LinkedIn YoY employee growth from search snippet (+9 people)"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 32000000,
+        "date": "2026-09-08",
+        "lead": "Greylock",
+        "source": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/antioch-raises-32m-to-bring-software-speed-to-physical-ai-develop-1216390"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/antioch-raises-32m-to-bring-software-speed-to-physical-ai-develop-1216390",
+        "https://www.linkedin.com/company/antioch-robotics",
+        "https://dealroom.co/companies/antioch/",
+        "https://pitchbook.com/profiles/company/1078708-42",
+        "https://antioch.com"
+      ],
+      "notes": "Physical-AI dev tooling; robotics-adjacent.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "asymptote-labs",
+      "name": "Asymptote Labs",
+      "homepage": "https://www.asymptotelabs.ai",
+      "value_prop": "Runtime data layer giving enterprises real-time visibility and control over AI agents across tools and environments.",
+      "sector": "AI Infrastructure",
+      "neighborhood": null,
+      "founded": 2026,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 5500000,
+        "date": "2026-10-20",
+        "lead": "Tower Research Ventures",
+        "source": "https://www.asymptotelabs.ai/blog/asymptote-labs-raises-5-5m-seed-round"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.asymptotelabs.ai/blog/asymptote-labs-raises-5-5m-seed-round",
+        "https://www.thesaasnews.com/news/asymptote-labs-raises-5-5m-seed/",
+        "https://www.asymptotelabs.ai"
+      ],
+      "notes": "Agent governance/observability; adjacent to security but positioned as runtime infrastructure.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "avoca",
+      "name": "Avoca",
+      "homepage": "https://www.avoca.ai",
+      "value_prop": "AI front office for HVAC, plumbing and other service businesses that answers calls, books jobs and follows up on leads.",
+      "sector": "AI Applications",
+      "neighborhood": null,
+      "founded": 2023,
+      "headcount": {
+        "value": null,
+        "min": 51,
+        "max": 200,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/avoca-ai",
+        "note": "LinkedIn company size band 51-200"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": null,
+        "date": "2026-04-27",
+        "lead": "Meritech and General Catalyst",
+        "source": "https://www.prnewswire.com/news-releases/avoca-raises-125m-at-1b-valuation-to-power-americas-services-economy-with-ai-302753962.html"
+      },
+      "total_raised_usd": 125000000,
+      "sources": [
+        "https://www.prnewswire.com/news-releases/avoca-raises-125m-at-1b-valuation-to-power-americas-services-economy-with-ai-302753962.html",
+        "https://www.avoca.ai/blog/avoca-raises-125m-series-b-1b-valuation",
+        "https://www.linkedin.com/company/avoca-ai",
+        "https://www.linkedin.com/posts/y-combinator_avoca-has-raised-125m-at-a-1b-valuation-activity-7454558391361990657-yK5H",
+        "https://www.avoca.ai"
+      ],
+      "notes": "Series B amount not separately disclosed; 'more than $125M' is total across Seed, A and B at $1B valuation (total_raised is a floor). HQ New York City with Santa Barbara office.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "axle",
+      "name": "Axle",
+      "homepage": "https://www.axle.insure",
+      "value_prop": "AI-native clearinghouse for insurance: verifies and monitors coverage for auto dealers, lenders, rental companies and employers.",
+      "sector": "Insurtech",
+      "neighborhood": null,
+      "founded": 2022,
+      "headcount": {
+        "value": 40,
+        "min": null,
+        "max": null,
+        "estimate": true,
+        "as_of": "2026-08-11",
+        "source": "https://coverager.com/axle-raises-17-5-million/",
+        "note": "Coverager: 'team of ~40'. The page shows no date; as_of assumes it ran at the round announcement. LinkedIn band is 11-50."
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 17500000,
+        "date": "2026-08-11",
+        "lead": "Base10 Partners",
+        "source": "https://www.prnewswire.com/news-releases/axle-raises-17-5m-series-a-to-connect-insurance-carriers-to-the-real-economy-302847934.html"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.prnewswire.com/news-releases/axle-raises-17-5m-series-a-to-connect-insurance-carriers-to-the-real-economy-302847934.html",
+        "https://coverager.com/axle-raises-17-5-million/",
+        "https://www.hypepotamus.com/axle-series-a-hiring-atlanta/",
+        "https://www.axle.insure",
+        "https://www.linkedin.com/company/axle-labs"
+      ],
+      "notes": "Press release is datelined New York, but Hypepotamus covers its Atlanta team and plan to double headcount, so confirm NYC HQ.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "baba",
+      "name": "Baba",
+      "homepage": "https://www.callbaba.com",
+      "value_prop": "AI-enabled care teams that coordinate doctors, insurers and benefits for Medicare and Medicaid patients.",
+      "sector": "Health & Bio",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount source found"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 40000000,
+        "date": "2026-10-20",
+        "lead": "FirstMark Capital",
+        "source": "https://www.citybiz.co/article/921569/baba-raises-40-million-series-a-to-expand-ai-powered-medicare-care-coordination/"
+      },
+      "total_raised_usd": 47000000,
+      "sources": [
+        "https://www.callbaba.com",
+        "https://www.citybiz.co/article/921569/baba-raises-40-million-series-a-to-expand-ai-powered-medicare-care-coordination/",
+        "https://healthandtechnow.com/articles/baba-40m-series-a-medicare-care-navigation/"
+      ],
+      "notes": null,
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "biotia",
+      "name": "Biotia",
+      "homepage": "https://www.biotia.io",
+      "value_prop": "Clinical metagenomics diagnostics (CLIA lab in Long Island City) for recurrent and culture-negative UTIs and other infections.",
+      "sector": "Health & Bio",
+      "neighborhood": "Long Island City",
+      "founded": 2016,
+      "headcount": {
+        "value": 24,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/biotia",
+        "note": "LinkedIn snippet: employs 24 people"
+      },
+      "headcount_growth": {
+        "pct": 12,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/biotia",
+        "note": "LinkedIn snippet YoY: +12.0% YoY"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 9000000,
+        "date": "2026-10-02",
+        "lead": null,
+        "source": "https://www.alleywatch.com/2026/10/biotia-infectious-disease-diagnostics-uti-testing-clinical-metagenomics-niamh-ohara/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.biotia.io",
+        "https://www.alleywatch.com/2026/10/biotia-infectious-disease-diagnostics-uti-testing-clinical-metagenomics-niamh-ohara/",
+        "https://www.linkedin.com/company/biotia"
+      ],
+      "notes": "Oversubscribed extension to its Series A; lead not seen.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "blockworks",
+      "name": "Blockworks",
+      "homepage": "https://blockworks.com",
+      "value_prop": "Institutional data, research and investor-relations infrastructure for onchain capital markets, built on a crypto media and events brand.",
+      "sector": "Crypto/Web3",
+      "neighborhood": null,
+      "founded": 2017,
+      "headcount": {
+        "value": 86,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://linkedin.com/company/the-blockworks-group",
+        "note": "LinkedIn page snippet: 'employs 86'; LeadIQ estimates about 167"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": null,
+        "date": "2026-05-01",
+        "lead": "ParaFi Capital",
+        "source": "https://startuprise.io/blockworks-closes-series-a-at-192m-valuation/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://startuprise.io/blockworks-closes-series-a-at-192m-valuation/",
+        "https://linkedin.com/company/the-blockworks-group",
+        "https://blockworks.com"
+      ],
+      "notes": "Amount undisclosed. Series A led by ParaFi and Reciprocal Ventures at a $192M valuation. Founded 2017, so only borderline startup-scale. blockworks.co redirects to blockworks.com.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "boomeranghr",
+      "name": "BoomerangHR",
+      "homepage": "https://boomeranghr.com",
+      "value_prop": "AI offboarding and alumni-management platform that turns former employees into rehires and referrals.",
+      "sector": "HR & Future of Work",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in fetched sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 12700000,
+        "date": "2026-09-14",
+        "lead": "Kalos Ventures and Album Ventures",
+        "source": "https://www.globenewswire.com/news-release/2026/09/14/3361207/0/en/boomeranghr-closes-12m-seed-round-to-help-companies-build-and-maintain-talent-through-comprehensive-alumni-management-and-offboarding.html"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://boomeranghr.com",
+        "https://www.globenewswire.com/news-release/2026/09/14/3361207/0/en/boomeranghr-closes-12m-seed-round-to-help-companies-build-and-maintain-talent-through-comprehensive-alumni-management-and-offboarding.html",
+        "https://dealroom.co/news/150655-boomeranghr-lands-13-million-to-turn-ex-employees-into-a-hiring-pipeline/",
+        "https://www.alleywatch.com/2026/09/the-alleywatch-startup-daily-funding-report-9-15-2026/"
+      ],
+      "notes": "Dealroom describes it as New York-based.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "brellium",
+      "name": "Brellium",
+      "homepage": "https://www.brellium.com",
+      "value_prop": "AI clinical-compliance platform that audits every patient note for care gaps, coding and revenue risk.",
+      "sector": "Health & Bio",
+      "neighborhood": null,
+      "founded": 2021,
+      "headcount": {
+        "value": 75,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/brellium",
+        "note": "LinkedIn snippet: employs 75 people"
+      },
+      "headcount_growth": {
+        "pct": 11,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/brellium",
+        "note": "LinkedIn snippet YoY: +11.0% YoY"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 23000000,
+        "date": "2026-10-13",
+        "lead": "Left Lane Capital and First Round Capital",
+        "source": "https://finance.yahoo.com/healthcare/articles/brellium-raises-23m-debuts-cortexlm-130000449.html"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.brellium.com",
+        "https://finance.yahoo.com/healthcare/articles/brellium-raises-23m-debuts-cortexlm-130000449.html",
+        "https://www.linkedin.com/company/brellium",
+        "https://www.brellium.com/about"
+      ],
+      "notes": "Release says 'venture funding'; stage not stated, so 'Series A' is unverified.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "cadence",
+      "name": "Cadence",
+      "homepage": "https://www.cadence.care",
+      "value_prop": "Clinical AI and remote care for older adults with chronic conditions, working with 20+ health systems.",
+      "sector": "Health & Bio",
+      "neighborhood": null,
+      "founded": 2020,
+      "headcount": {
+        "value": 440,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/cadencerpm",
+        "note": "LinkedIn snippet: employs 440 people (includes clinical staff)"
+      },
+      "headcount_growth": {
+        "pct": 41.7,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/cadencerpm",
+        "note": "LinkedIn snippet YoY: +41.7% YoY"
+      },
+      "last_round": {
+        "stage": "Series C",
+        "amount_usd": 100000000,
+        "date": "2026-06-24",
+        "lead": "Spark Capital",
+        "source": "https://www.citybiz.co/article/864878/cadence-raises-100m-series-c-led-by-spark-capital-to-automate-chronic-care/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.cadence.care",
+        "https://www.citybiz.co/article/864878/cadence-raises-100m-series-c-led-by-spark-capital-to-automate-chronic-care/",
+        "https://www.linkedin.com/company/cadencerpm"
+      ],
+      "notes": "Larger than typical 0-to-1 target; Series C.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "capezero",
+      "name": "CapeZero",
+      "homepage": "https://www.capezero.com",
+      "value_prop": "Financial modeling and tax-credit software for clean energy developers navigating project finance.",
+      "sector": "Climate & Energy",
+      "neighborhood": null,
+      "founded": 2023,
+      "headcount": {
+        "value": null,
+        "min": 2,
+        "max": 10,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/capezero",
+        "note": "LinkedIn size band 2-10 employees"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 2600000,
+        "date": "2025-01-23",
+        "lead": null,
+        "source": "https://www.businesswire.com/news/home/20250123774487/en/CapeZero-Raises-$2.6M-to-Transform-Complex-Clean-Energy-Project-Finance-with-Innovative-Software-Platform"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.capezero.com",
+        "https://www.businesswire.com/news/home/20250123774487/en/CapeZero-Raises-$2.6M-to-Transform-Complex-Clean-Energy-Project-Finance-with-Innovative-Software-Platform",
+        "https://www.linkedin.com/company/capezero"
+      ],
+      "notes": "Round stage and lead not seen; 'Seed' is an assumption. Release dateline Brooklyn.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "cara",
+      "name": "Cara",
+      "homepage": "https://www.getcara.ai",
+      "value_prop": "AI platform for insurance brokerages and wholesalers that automates sales and servicing workflows.",
+      "sector": "Insurtech",
+      "neighborhood": null,
+      "founded": 2024,
+      "headcount": {
+        "value": 19,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/caraai/",
+        "note": "Exa-indexed LinkedIn page: 'employs 19 people', offices in Hartford and San Francisco"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 8000000,
+        "date": "2026-03-31",
+        "lead": "Kearny Jackson",
+        "source": "https://www.prnewswire.com/news-releases/cara-raises-8-million-to-help-every-insurance-brokerage-grow-its-book-302730002.html"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.prnewswire.com/news-releases/cara-raises-8-million-to-help-every-insurance-brokerage-grow-its-book-302730002.html",
+        "https://www.linkedin.com/company/caraai/",
+        "https://www.getcara.ai"
+      ],
+      "notes": "Reports seven-figure ARR within seven months of launch (press release).",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "carbonai",
+      "name": "CarbonAI",
+      "homepage": "https://carboncre.ai",
+      "value_prop": "AI agents that run underwriting, credit memos and loan surveillance for commercial real estate lenders.",
+      "sector": "PropTech & Construction",
+      "neighborhood": null,
+      "founded": 2025,
+      "headcount": {
+        "value": 7,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://linkedin.com/company/carboncre",
+        "note": "LinkedIn snippet: 'employs 7 people (+125.0% YoY, +5 people)'"
+      },
+      "headcount_growth": {
+        "pct": 125,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://linkedin.com/company/carboncre",
+        "note": "LinkedIn snippet YoY figure"
+      },
+      "last_round": {
+        "stage": "Undisclosed",
+        "amount_usd": 12000000,
+        "date": "2026-10-15",
+        "lead": "Cowboy Ventures",
+        "source": "https://www.businesswire.com/news/home/20261015411340/en/CarbonAI-Raises-%2412M-to-Bring-AI-Agents-to-Commercial-Real-Estate-Lending"
+      },
+      "total_raised_usd": 12000000,
+      "sources": [
+        "https://carboncre.ai",
+        "https://www.alleywatch.com/2026/10/carbonai-commercial-real-estate-lending-ai-agents-underwriting-cre-loan-surveillance-lending-automation-josh-kaufman-jeff-saul/",
+        "https://www.businesswire.com/news/home/20261015411340/en/CarbonAI-Raises-%2412M-to-Bring-AI-Agents-to-Commercial-Real-Estate-Lending",
+        "https://linkedin.com/company/carboncre"
+      ],
+      "notes": "Stage is undisclosed; the $12M is described as total funding. Repeat founders who sold Nativ to Built. Seven-figure ARR within six months. Overlaps with fintech.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "chamelio",
+      "name": "Chamelio",
+      "homepage": "https://chamelio.ai",
+      "value_prop": "AI-native contract and legal operations platform that replaces legacy CLM for in-house legal teams.",
+      "sector": "Legal & Compliance",
+      "neighborhood": null,
+      "founded": 2024,
+      "headcount": {
+        "value": 42,
+        "min": null,
+        "max": null,
+        "estimate": true,
+        "as_of": "2026-12-01",
+        "source": "https://pitchbook.com/profiles/company/720223-84",
+        "note": "PitchBook profile snippet (employees 42) seen in search results"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 26000000,
+        "date": "2026-09-22",
+        "lead": "Entrée Capital",
+        "source": "https://www.prnewswire.com/news-releases/chamelio-raises-26m-series-a-to-replace-legacy-clm-with-ai-native-in-house-legal-operations-302886011.html"
+      },
+      "total_raised_usd": 39500000,
+      "sources": [
+        "https://chamelio.ai",
+        "https://www.prnewswire.com/news-releases/chamelio-raises-26m-series-a-to-replace-legacy-clm-with-ai-native-in-house-legal-operations-302886011.html",
+        "https://www.alleywatch.com/2026/09/the-alleywatch-startup-daily-funding-report-9-22-2026/",
+        "https://pitchbook.com/profiles/company/720223-84",
+        "https://app.dealroom.co/companies/chamelio"
+      ],
+      "notes": "Press release dateline New York; Dealroom lists HQ New York City. ARR grew 4x in five months since seed (company claim).",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "homepage": "https://codex.xyz",
+      "value_prop": "Stablecoin-native FX platform letting businesses convert, receive and send fiat and stablecoins 24/7 at institutional rates, with no prefunding.",
+      "sector": "Crypto/Web3",
+      "neighborhood": null,
+      "founded": 2024,
+      "headcount": {
+        "value": 28,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/codexfx",
+        "note": "LinkedIn page snippet: 'employs 28 people'; PitchBook preview lists 35"
+      },
+      "headcount_growth": {
+        "pct": 150,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/codexfx",
+        "note": "LinkedIn page snippet: +150.0% YoY (+21 people)"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 30000000,
+        "date": "2026-11-17",
+        "lead": "Pantera Capital",
+        "source": "https://codex.xyz/blogs/codex-raises-30-million-series-a-to-scale-stablecoin-fx-platform"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://codex.xyz/blogs/codex-raises-30-million-series-a-to-scale-stablecoin-fx-platform",
+        "https://codex.xyz",
+        "https://www.linkedin.com/company/codexfx",
+        "https://vcnewsdaily.com/codex/venture-capital-funding/tmrvfvjpvf",
+        "https://fortune.com/2026/11/17/pantera-backed-codex-30-million-asia-global-markets-stablecoins/"
+      ],
+      "notes": "HQ caveat: LinkedIn says New York and VC News Daily says Brooklyn, but Fortune calls it Delaware-based (incorporation). Confirm NYC HQ before relying on it. Valued at $130M post-money.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "confido-health",
+      "name": "Confido Health",
+      "homepage": "https://www.confido.health",
+      "value_prop": "AI agents (CareOS) that run patient access and revenue-cycle operations for healthcare practices.",
+      "sector": "Health & Bio",
+      "neighborhood": null,
+      "founded": 2022,
+      "headcount": {
+        "value": null,
+        "min": 11,
+        "max": 50,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/confido-health",
+        "note": "LinkedIn size band 11-50 employees"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 12500000,
+        "date": "2026-10-14",
+        "lead": "Z47 (formerly Matrix Partners India)",
+        "source": "https://healthtechnologynet.com/2026/10/14/confido-health-expands-agentic-operating-platform-to-move-healthcare-from-systems-of-record-to-systems-of-action/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.confido.health",
+        "https://healthtechnologynet.com/2026/10/14/confido-health-expands-agentic-operating-platform-to-move-healthcare-from-systems-of-record-to-systems-of-action/",
+        "https://www.linkedin.com/company/confido-health"
+      ],
+      "notes": "Round is a $12.5M extension bringing total Series A to $22.5M; total raised not stated.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "coral",
+      "name": "Coral",
+      "homepage": "https://www.startcoral.com",
+      "value_prop": "Financing and rebate software that lets HVAC installers offer upfront discounts on heat pumps and other efficiency upgrades.",
+      "sector": "Climate & Energy",
+      "neighborhood": null,
+      "founded": 2023,
+      "headcount": {
+        "value": 13,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/startcoral",
+        "note": "LinkedIn snippet: employs 13 people"
+      },
+      "headcount_growth": {
+        "pct": 66.7,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/startcoral",
+        "note": "LinkedIn snippet YoY: +66.7% YoY"
+      },
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 7500000,
+        "date": "2026-03-06",
+        "lead": "ResilienceVC",
+        "source": "https://www.startcoral.com/blog/coral-seed-funding-announcement"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.startcoral.com",
+        "https://www.startcoral.com/blog/coral-seed-funding-announcement",
+        "https://www.linkedin.com/company/startcoral"
+      ],
+      "notes": "HQ is Brooklyn per Tracxn snippet.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "cowboy",
+      "name": "Cowboy",
+      "homepage": "https://cowboy.inc",
+      "value_prop": "Cloud platform and marketplace where developers build, deploy and monetize autonomous AI agents.",
+      "sector": "Developer Tools",
+      "neighborhood": null,
+      "founded": 2025,
+      "headcount": {
+        "value": null,
+        "min": 11,
+        "max": 50,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/cowboylabs",
+        "note": "LinkedIn company size band 11-50"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 5000000,
+        "date": "2026-11",
+        "lead": null,
+        "source": "https://www.citybiz.co/article/929506/cowboy-raises-5-million-in-seed-funding-launches-ai-agent-marketplace/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.citybiz.co/article/929506/cowboy-raises-5-million-in-seed-funding-launches-ai-agent-marketplace/",
+        "https://www.thesaasnews.com/news/cowboy-raises-5m-seed/",
+        "https://www.linkedin.com/company/cowboylabs",
+        "https://cowboy.inc"
+      ],
+      "notes": "Exact announcement day not confirmed (Nov 2026); investors include Nebular, Compound, Semantic Ventures, Anagram; crypto-adjacent agent use cases.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "crew-carbon",
+      "name": "CREW Carbon",
+      "homepage": "https://crewcarbon.com",
+      "value_prop": "Patented process-intensification tech that boosts wastewater plant capacity and generates verified carbon removal.",
+      "sector": "Climate & Energy",
+      "neighborhood": null,
+      "founded": 2022,
+      "headcount": {
+        "value": 25,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://linkedin.com/company/crew-carbon",
+        "note": "LinkedIn snippet: 'Employees: 25'"
+      },
+      "headcount_growth": {
+        "pct": 42.1,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://linkedin.com/company/crew-carbon",
+        "note": "LinkedIn snippet YoY: 'Yearly Growth: +42.1%'"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 25000000,
+        "date": "2026-05-14",
+        "lead": "Burnt Island Ventures",
+        "source": "https://crewcarbon.com/crew-raises-25m-of-funding-to-scale-wastewater-treatment-optimization-technology-as-climate-solution/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://crewcarbon.com",
+        "https://crewcarbon.com/crew-raises-25m-of-funding-to-scale-wastewater-treatment-optimization-technology-as-climate-solution/",
+        "https://linkedin.com/company/crew-carbon",
+        "https://apventures.com/news/ap-ventures-invests-in-wastewater-driven-carbon-removal-company-crew-carbon"
+      ],
+      "notes": "$25M includes $19M equity and $6M grants/non-dilutive. Release dateline Brooklyn; one aggregator lists Hamden, CT, so confirm HQ.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "cubby",
+      "name": "Cubby",
+      "homepage": "https://www.cubbystorage.com",
+      "value_prop": "AI-native operating platform for self-storage operators covering facility management, revenue management and voice AI.",
+      "sector": "PropTech & Construction",
+      "neighborhood": null,
+      "founded": 2022,
+      "headcount": {
+        "value": 95,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/cubbyinc",
+        "note": "LinkedIn snippet: 'employs 95 people (+106.0% YoY, +53 people)'"
+      },
+      "headcount_growth": {
+        "pct": 106,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/cubbyinc",
+        "note": "LinkedIn snippet YoY figure"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 63000000,
+        "date": "2026-02-04",
+        "lead": "Goldman Sachs Alternatives",
+        "source": "https://www.alleywatch.com/2026/02/cubby-storage-self-storage-software-ai-facility-management-revenue-management-platform-operating-system-matt-engfer/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.cubbystorage.com",
+        "https://www.alleywatch.com/2026/02/cubby-storage-self-storage-software-ai-facility-management-revenue-management-platform-operating-system-matt-engfer/",
+        "https://www.linkedin.com/company/cubbyinc"
+      ],
+      "notes": "Founding year: the CEO told AlleyWatch 2022, while LinkedIn says 2021. Headcount roughly doubled YoY.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "dandelion-health",
+      "name": "Dandelion Health",
+      "homepage": "https://dandelionhealth.ai",
+      "value_prop": "Clinical data and AI platform giving life-sciences teams access to hospital-network patient data for drug development.",
+      "sector": "Health & Bio",
+      "neighborhood": null,
+      "founded": 2020,
+      "headcount": {
+        "value": 43,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/dandelion-health-ai",
+        "note": "LinkedIn snippet: employs 43 people"
+      },
+      "headcount_growth": {
+        "pct": 19.1,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/dandelion-health-ai",
+        "note": "LinkedIn snippet YoY: +19.1% YoY"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 14000000,
+        "date": "2026-05-05",
+        "lead": "Healthier Capital",
+        "source": "https://www.prweb.com/releases/dandelion-health-raises-14-million-series-a-to-advance-multimodal-clinical-ai-platform-for-life-sciences-and-ai-development-302762022.html"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://dandelionhealth.ai",
+        "https://www.prweb.com/releases/dandelion-health-raises-14-million-series-a-to-advance-multimodal-clinical-ai-platform-for-life-sciences-and-ai-development-302762022.html",
+        "https://www.linkedin.com/company/dandelion-health-ai"
+      ],
+      "notes": "Press release dateline New York; PitchBook lists a Long Island address, so confirm NYC HQ.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "daptic",
+      "name": "Daptic",
+      "homepage": "https://www.daptic.com",
+      "value_prop": "AI regulatory compliance platform that builds requirements into product design for global manufacturers.",
+      "sector": "Legal & Compliance",
+      "neighborhood": null,
+      "founded": 2023,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in fetched sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 15000000,
+        "date": "2026-10-01",
+        "lead": "Canvas Ventures",
+        "source": "https://www.daptic.com/resource/daptic-raises-22m-from-canvas-ventures-ia-ventures-8vc-and-others-to-bring-compliance-into-product-development/"
+      },
+      "total_raised_usd": 22000000,
+      "sources": [
+        "https://www.daptic.com",
+        "https://www.daptic.com/resource/daptic-raises-22m-from-canvas-ventures-ia-ventures-8vc-and-others-to-bring-compliance-into-product-development/",
+        "https://www.alleywatch.com/2026/10/the-alleywatch-startup-daily-funding-report-10-1-2026/"
+      ],
+      "notes": "Press release dateline New York; company page lists New York (19 Fulton St.) and Tokyo offices. Series A amount per AlleyWatch; $22M is total raised per the press release title.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "daytona",
+      "name": "Daytona",
+      "homepage": "https://www.daytona.io",
+      "value_prop": "Secure, elastic sandbox infrastructure that gives AI agents programmable computers to run code.",
+      "sector": "AI Infrastructure",
+      "neighborhood": null,
+      "founded": 2023,
+      "headcount": {
+        "value": 59,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://aventure.vc/companies/daytona-new-york-city-ny-us/employees",
+        "note": "Aventure.vc current employees 59 (aggregator of LinkedIn data); other aggregators show 48-78"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 60000000,
+        "date": "2026-10-20",
+        "lead": "FirstMark Growth",
+        "source": "https://www.daytona.io/dotfiles/daytona-raises-60m-series-b-to-build-the-agent-cloud"
+      },
+      "total_raised_usd": 91000000,
+      "sources": [
+        "https://www.daytona.io/dotfiles/daytona-raises-60m-series-b-to-build-the-agent-cloud",
+        "https://www.prnewswire.com/news-releases/daytona-raises-24m-series-a-to-give-every-agent-a-computer-302680740.html",
+        "https://techfundingnews.com/daytona-raises-60m-at-1b-valuation-to-build-a-cloud-for-ai-agents/",
+        "https://tracxn.com/d/companies/daytona/__TzaXWUoUzJqHEQmWu6SWgVcuHYFltYtBs_uhDgw84Ss",
+        "https://aventure.vc/companies/daytona-new-york-city-ny-us/employees",
+        "https://www.daytona.io"
+      ],
+      "notes": "Series B at $1B valuation; also raised $24M Series A Feb 2026. Strong Series B-stage; one aggregator lists LinkedIn HQ as San Francisco, but Series A PR dateline and Tracxn/Aventure list New York.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "destro-ai",
+      "name": "Destro AI",
+      "homepage": "https://www.destroai.com",
+      "value_prop": "Coordination software that lets robots, workers and enterprise systems operate together in warehouses regardless of robot brand.",
+      "sector": "Robotics & Hardware",
+      "neighborhood": null,
+      "founded": 2025,
+      "headcount": {
+        "value": 9,
+        "min": null,
+        "max": null,
+        "estimate": true,
+        "as_of": "2026-12-01",
+        "source": "https://pitchbook.com/profiles/company/606966-85",
+        "note": "PitchBook profile snippet (employees 9) seen in search results"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 8000000,
+        "date": "2026-09-29",
+        "lead": "Base10 Partners and Bonfire Ventures",
+        "source": "https://www.destroai.com/newsroom/destro-raises-8m"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.destroai.com",
+        "https://www.destroai.com/newsroom/destro-raises-8m",
+        "https://techcrunch.com/2026/09/30/destro-ais-secret-sauce-is-getting-robots-and-humans-on-the-same-page/",
+        "https://www.alleywatch.com/2026/09/the-alleywatch-startup-daily-funding-report-9-30-2026/",
+        "https://www.crunchbase.com/organization/destro-ai"
+      ],
+      "notes": "Crunchbase snippet lists Brooklyn, New York; PitchBook says founded 2024 vs AlleyWatch 2025.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "dispatch",
+      "name": "Dispatch",
+      "homepage": "https://www.dispatch.io",
+      "value_prop": "Data orchestration platform that syncs client data across wealth managers' tech stacks to automate onboarding and revenue-critical workflows.",
+      "sector": "Fintech",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": 59,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/dispatch-io",
+        "note": "LinkedIn page snippet: 'employs 59 people'"
+      },
+      "headcount_growth": {
+        "pct": 61.5,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/dispatch-io",
+        "note": "LinkedIn page snippet: +61.5% YoY (+32 people)"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 18000000,
+        "date": "2025-09-04",
+        "lead": "Brewer Lane Ventures",
+        "source": "https://www.businesswire.com/news/home/20250904668804/en/Dispatch-Raises-%2418-Million-in-Series-A-Funding-to-Further-Advance-AI-Ready-Data-Infrastructure-for-Financial-Advisors"
+      },
+      "total_raised_usd": 30000000,
+      "sources": [
+        "https://www.businesswire.com/news/home/20250904668804/en/Dispatch-Raises-%2418-Million-in-Series-A-Funding-to-Further-Advance-AI-Ready-Data-Infrastructure-for-Financial-Advisors",
+        "https://fintech.global/2025/09/05/wealthtech-firm-dispatch-raises-18m-in-series-a/",
+        "https://www.linkedin.com/company/dispatch-io",
+        "https://www.dispatch.io",
+        "https://justraised.io/rounds/3060"
+      ],
+      "notes": "Just Raised lists the round as 23 Nov 2026, but the BusinessWire release and FinTech Global show it was announced 2025-09-04, which is used here.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "duet",
+      "name": "Duet",
+      "homepage": "https://joinduet.com",
+      "value_prop": "Network that helps nurse practitioners open and run their own primary care practices, with payer contracting and automation.",
+      "sector": "Health & Bio",
+      "neighborhood": null,
+      "founded": 2023,
+      "headcount": {
+        "value": 39,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://linkedin.com/company/joinduet",
+        "note": "LinkedIn page snippet 'Employees: 39' (other aggregators show higher counts)"
+      },
+      "headcount_growth": {
+        "pct": 82.6,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://linkedin.com/company/joinduet",
+        "note": "LinkedIn snippet YoY: 'Yearly Growth: +82.6%'"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 15000000,
+        "date": "2026-11-12",
+        "lead": "Kairos",
+        "source": "https://www.businesswire.com/news/home/20261112435343/en/Duet-Raises-$15M-to-Scale-Nurse-Practitioner-Owned-Clinics-Filling-Critical-Primary-Care-Gap"
+      },
+      "total_raised_usd": 22500000,
+      "sources": [
+        "https://joinduet.com",
+        "https://www.businesswire.com/news/home/20261112435343/en/Duet-Raises-$15M-to-Scale-Nurse-Practitioner-Owned-Clinics-Filling-Critical-Primary-Care-Gap",
+        "https://linkedin.com/company/joinduet",
+        "https://www.layerfi.com/customer-stories/duet/"
+      ],
+      "notes": "Press release says 130+ clinics in 21 states; total raised $22.5M to date.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "earthmover",
+      "name": "Earthmover",
+      "homepage": "https://www.earthmover.io",
+      "value_prop": "Tensor-data platform (Icechunk, Flux) for climate, weather and Earth-observation data used in AI/ML modeling.",
+      "sector": "Climate & Energy",
+      "neighborhood": null,
+      "founded": 2022,
+      "headcount": {
+        "value": 17,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/earthmover",
+        "note": "LinkedIn snippet: employs 17 people"
+      },
+      "headcount_growth": {
+        "pct": 17.6,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/earthmover",
+        "note": "LinkedIn snippet YoY: +17.6% YoY"
+      },
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 7200000,
+        "date": "2025-09-19",
+        "lead": null,
+        "source": "https://www.businesswire.com/news/home/20250919639500/en/Earthmover-Raises-%247.2M-Seed-Round-to-Transform-Earth-Science-Data-Management"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.earthmover.io",
+        "https://www.businesswire.com/news/home/20250919639500/en/Earthmover-Raises-%247.2M-Seed-Round-to-Transform-Earth-Science-Data-Management",
+        "https://www.linkedin.com/company/earthmover"
+      ],
+      "notes": "Climate-data software; lead investor not seen.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "edra",
+      "name": "Edra",
+      "homepage": "https://edra.ai",
+      "value_prop": "Turns a company's operational data into living playbooks that instruct employees and AI agents.",
+      "sector": "AI Applications",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 30000000,
+        "date": "2026-03-18",
+        "lead": "Sequoia",
+        "source": "https://techcrunch.com/2026/03/18/two-palantir-veterans-just-came-out-of-stealth-with-30-million-and-a-sequoia-stamp-of-approval/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://techcrunch.com/2026/03/18/two-palantir-veterans-just-came-out-of-stealth-with-30-million-and-a-sequoia-stamp-of-approval/",
+        "https://raising.fi/news/edra-series-a-march-2026-1",
+        "https://www.alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-17-2026/",
+        "https://edra.ai"
+      ],
+      "notes": "AlleyWatch 11/17/2026 lists an additional $10M extension; Series A lead per raising.fi.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "elly",
+      "name": "Elly",
+      "homepage": "https://www.elly.ai",
+      "value_prop": "AI-native hiring platform pairing expert recruiters with automated sourcing, screening and hiring workflows.",
+      "sector": "HR & Future of Work",
+      "neighborhood": null,
+      "founded": 2023,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in fetched sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 8000000,
+        "date": "2026-02-25",
+        "lead": "Sorenson Capital",
+        "source": "https://www.prnewswire.com/news-releases/elly-debuts-ai-native-hiring-platform-and-raises-funding-led-by-sorenson-capital-302696511.html"
+      },
+      "total_raised_usd": 8000000,
+      "sources": [
+        "https://www.elly.ai",
+        "https://www.prnewswire.com/news-releases/elly-debuts-ai-native-hiring-platform-and-raises-funding-led-by-sorenson-capital-302696511.html",
+        "https://www.alleywatch.com/2026/03/nyctech-week-in-review-2-22-26-2-28-26/"
+      ],
+      "notes": "Press release dateline New York. Round stage not named in release; AlleyWatch calls it 'Venture', labeled Seed here as an assumption given $8M total raised.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "encore-ai",
+      "name": "Encore AI",
+      "homepage": "https://www.gainencore.ai",
+      "value_prop": "AI voice and chat agents trained on a company's best customer conversations, plus live coaching for sales teams.",
+      "sector": "AI Applications",
+      "neighborhood": null,
+      "founded": 2022,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 30000000,
+        "date": "2026-07-29",
+        "lead": "Team8",
+        "source": "https://techcrunch.com/2026/07/29/encore-ai-raises-30m-to-build-ai-agents-that-learn-from-customer-calls/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://techcrunch.com/2026/07/29/encore-ai-raises-30m-to-build-ai-agents-that-learn-from-customer-calls/",
+        "https://www.encr.ai/news/ai-startup-encoreai-raises-30m-relocates-headquarters-from-israel-to-manhattan",
+        "https://www.hpcwire.com/aiwire/2026/07/29/encore-ai-lands-30m-series-a-for-ai-that-replicates-top-sales-performers/",
+        "https://www.gainencore.ai"
+      ],
+      "notes": "Founded 2022 as Insait IO; relocated HQ from Israel to Manhattan with this round. ARR up 5x in <18 months per CEO (TechCrunch).",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "ernesta",
+      "name": "Ernesta",
+      "homepage": "https://www.ernestarugs.com",
+      "value_prop": "Custom-sized rugs sold online and in showrooms to homeowners and interior designers; the largest US custom-size rug retailer.",
+      "sector": "Commerce & Consumer",
+      "neighborhood": "Chelsea/Flatiron",
+      "founded": 2022,
+      "headcount": {
+        "value": 69,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/ernesta-inc",
+        "note": "LinkedIn snippet: 'employs 69 people (+57.7% YoY, +30 people)'"
+      },
+      "headcount_growth": {
+        "pct": 57.7,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/ernesta-inc",
+        "note": "LinkedIn snippet YoY figure"
+      },
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 20000000,
+        "date": "2026-03-11",
+        "lead": "Addition",
+        "source": "https://alleywatch.com/2026/03/ernesta-custom-sized-rugs-home-furnishings-omnichannel-home-decor-interior-design-direct-to-consumer-john-foley/"
+      },
+      "total_raised_usd": 57500000,
+      "sources": [
+        "https://www.ernestarugs.com",
+        "https://alleywatch.com/2026/03/ernesta-custom-sized-rugs-home-furnishings-omnichannel-home-decor-interior-design-direct-to-consumer-john-foley/",
+        "https://www.prnewswire.com/news-releases/ernesta-fuels-its-next-phase-of-growth-with-a-new-manhattan-headquarters-and-two-senior-hires-302855512.html",
+        "https://www.linkedin.com/company/ernesta-inc"
+      ],
+      "notes": "Cofounded by Peloton founder John Foley. Revenue doubling YoY. Aug 2026: new HQ at 119 W 24th St with room for 90+ employees.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "fission",
+      "name": "Fission",
+      "homepage": "https://www.fission.xyz",
+      "value_prop": "Liquidity infrastructure that lets holders of tokenized private-market funds access capital without waiting for redemption windows.",
+      "sector": "Crypto/Web3",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": 11,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://linkedin.com/company/fissionxyz",
+        "note": "Exa-indexed LinkedIn page: 'employs 11 people'"
+      },
+      "headcount_growth": {
+        "pct": 42.9,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://linkedin.com/company/fissionxyz",
+        "note": "LinkedIn page snippet: +42.9% YoY (+3 people)"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 10000000,
+        "date": "2026-10-15",
+        "lead": "Pantera Capital",
+        "source": "https://www.prnewswire.com/news-releases/fission-raises-10m-series-a-led-by-pantera-capital-to-bring-liquidity-to-digital-private-markets-302908670.html"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.prnewswire.com/news-releases/fission-raises-10m-series-a-led-by-pantera-capital-to-bring-liquidity-to-digital-private-markets-302908670.html",
+        "https://fortune.com/2026/10/15/pantera-capital-backed-startup-fission-raises-10-million-investors-tokenized-funds-liquidity/",
+        "https://linkedin.com/company/fissionxyz",
+        "https://www.fission.xyz"
+      ],
+      "notes": "Press release is datelined New York; LinkedIn lists HQ New York.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "flagler-health",
+      "name": "Flagler Health",
+      "homepage": "https://www.flaglerhealth.io",
+      "value_prop": "AI-native operating system for musculoskeletal clinics, tracking patient outcomes with zero workflow change.",
+      "sector": "Health & Bio",
+      "neighborhood": null,
+      "founded": 2023,
+      "headcount": {
+        "value": 72,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/flagler-health",
+        "note": "LinkedIn snippet: employs 72 people"
+      },
+      "headcount_growth": {
+        "pct": 80.9,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/flagler-health",
+        "note": "LinkedIn snippet YoY: +80.9% YoY"
+      },
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 50000000,
+        "date": "2026-08-10",
+        "lead": "Bessemer Venture Partners",
+        "source": "https://www.businesswire.com/news/home/20260810011327/en/Flagler-Health-Raises-%2450-Million-Series-B-to-Build-the-AI-Operating-System-for-Musculoskeletal-Care"
+      },
+      "total_raised_usd": 63000000,
+      "sources": [
+        "https://www.flaglerhealth.io",
+        "https://www.businesswire.com/news/home/20260810011327/en/Flagler-Health-Raises-%2450-Million-Series-B-to-Build-the-AI-Operating-System-for-Musculoskeletal-Care",
+        "https://www.linkedin.com/company/flagler-health",
+        "https://www.bizjournals.com/newyork/news/2026/08/12/flagler-health-raises-50m.html"
+      ],
+      "notes": null,
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "flint",
+      "name": "Flint",
+      "homepage": "https://www.flintk12.com",
+      "value_prop": "Agentic AI learning platform that personalizes instruction and cuts teacher workload for K-12 schools and districts.",
+      "sector": "Vertical SaaS",
+      "neighborhood": null,
+      "founded": 2023,
+      "headcount": {
+        "value": 34,
+        "min": null,
+        "max": null,
+        "estimate": true,
+        "as_of": "2026-12-01",
+        "source": "https://dealroom.co/companies/flint/",
+        "note": "Dealroom snippet: 34 employees; YC page lists team size 18"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 15000000,
+        "date": "2025-11-05",
+        "lead": null,
+        "source": "https://www.alleywatch.com/2025/11/flint-ai-powered-personalized-adaptive-learning-k12-education-platform-sohan-choudhury/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.flintk12.com",
+        "https://www.alleywatch.com/2025/11/flint-ai-powered-personalized-adaptive-learning-k12-education-platform-sohan-choudhury/",
+        "https://www.alleywatch.com/2025/11/the-alleywatch-startup-daily-funding-report-11-5-2025/",
+        "https://dealroom.co/companies/flint/",
+        "https://www.ycombinator.com/companies/flint-2"
+      ],
+      "notes": "Amount from AlleyWatch headline ('Raises $15M'); date is the report date; lead not found. Dealroom lists New York City.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "fragment",
+      "name": "Fragment",
+      "homepage": "https://fragment.dev",
+      "value_prop": "Financial infrastructure (ledger, payments, reconciliation) that lets vertical AI and fintech companies automate billing, payments and accounting.",
+      "sector": "Fintech",
+      "neighborhood": null,
+      "founded": 2021,
+      "headcount": {
+        "value": 13,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/fragmentdev",
+        "note": "Exa-indexed LinkedIn page: 'employs 13 people'; PitchBook preview lists 21 employees"
+      },
+      "headcount_growth": {
+        "pct": 16.7,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/fragmentdev",
+        "note": "LinkedIn page snippet: +16.7% YoY (+3 people)"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 12000000,
+        "date": "2026-10-14",
+        "lead": "FirstMark Capital",
+        "source": "https://www.businesswire.com/news/home/20261014039312/en/Fragment-Raises-%2412-Million-Series-A-to-Turn-Agents-into-Financial-Operators"
+      },
+      "total_raised_usd": 23000000,
+      "sources": [
+        "https://www.businesswire.com/news/home/20261014039312/en/Fragment-Raises-%2412-Million-Series-A-to-Turn-Agents-into-Financial-Operators",
+        "https://www.linkedin.com/company/fragmentdev",
+        "https://pitchbook.com/profiles/company/471166-30",
+        "https://fragment.dev"
+      ],
+      "notes": "Press release says headquartered in New York and hiring GTM and engineering. Homepage fetch rendered an error page but the domain and llms.txt link match the press release.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "grailpay",
+      "name": "GrailPay",
+      "homepage": "https://www.grailpay.com",
+      "value_prop": "Risk and data network for instant B2B payments, giving banktech platforms and financial institutions transaction and account intelligence.",
+      "sector": "Fintech",
+      "neighborhood": null,
+      "founded": 2022,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 10500000,
+        "date": "2026-06",
+        "lead": "MissionOG",
+        "source": "https://app.dealroom.co/news/feed/grailpay-raises-10-5m-series-a-to-build-risk-detection-for-instant-b2b-payments"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://app.dealroom.co/news/feed/grailpay-raises-10-5m-series-a-to-build-risk-detection-for-instant-b2b-payments",
+        "https://www.grailpay.com"
+      ],
+      "notes": "Dealroom shows June 2026 with no day. Serves about 30 mid-market and enterprise customers.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "hatz-ai",
+      "name": "Hatz AI",
+      "homepage": "https://www.hatz.ai",
+      "value_prop": "AI control plane that lets managed service providers deliver governed, multi-tenant AI to small and mid-sized businesses.",
+      "sector": "AI Applications",
+      "neighborhood": "Flatiron",
+      "founded": 2023,
+      "headcount": {
+        "value": 60,
+        "min": null,
+        "max": null,
+        "estimate": true,
+        "as_of": "2026-11-12",
+        "source": "https://www.prnewswire.com/news-releases/hatz-ai-raises-24m-series-a-to-solidify-position-as-the-ai-platform-for-managed-service-providers-and-small-and-medium-sized-businesses-302936133.html",
+        "note": "PR Newswire: workforce grew 'from 14 to nearly 60 employees'"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 24000000,
+        "date": "2026-11-12",
+        "lead": "Nadia Partners",
+        "source": "https://www.prnewswire.com/news-releases/hatz-ai-raises-24m-series-a-to-solidify-position-as-the-ai-platform-for-managed-service-providers-and-small-and-medium-sized-businesses-302936133.html"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.prnewswire.com/news-releases/hatz-ai-raises-24m-series-a-to-solidify-position-as-the-ai-platform-for-managed-service-providers-and-small-and-medium-sized-businesses-302936133.html",
+        "https://www.msp-navigator.com/vendors/hatz-ai",
+        "https://www.siliconreport.com/hatz-ai-raises-24m-series-a-led-by-nadia-partners",
+        "https://www.hatz.ai"
+      ],
+      "notes": "Headcount went 14 to ~60 but the period is not stated, so no growth pct set. Expanding Flatiron footprint and hiring FDEs.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "hifi",
+      "name": "HIFI",
+      "homepage": "https://www.hifi.com",
+      "value_prop": "Stablecoin and tokenized-money infrastructure: one API for fintechs and institutions to accept, convert and send money across stablecoins and bank rails.",
+      "sector": "Crypto/Web3",
+      "neighborhood": null,
+      "founded": 2022,
+      "headcount": {
+        "value": null,
+        "min": 51,
+        "max": 200,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/hifibridge",
+        "note": "LinkedIn size band 51-200 (search snippet)"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 37000000,
+        "date": "2026-09-24",
+        "lead": "Left Lane Capital",
+        "source": "https://www.hifi.com/blog/hifi-raises-usd37m-series-a-to-build-the-infrastructure-for-tokenized-money"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.hifi.com/blog/hifi-raises-usd37m-series-a-to-build-the-infrastructure-for-tokenized-money",
+        "https://www.hifi.com",
+        "https://www.linkedin.com/company/hifibridge",
+        "https://www.antler.co/press-releases/antler-doubles-down-on-hifi-in-its-usd-37m-series-a"
+      ],
+      "notes": "Founded in New York in 2022 per CEO post; Tether participated.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "hook",
+      "name": "Hook",
+      "homepage": "https://www.hookmusic.com",
+      "value_prop": "Social music app for making legally licensed AI-assisted remixes and mashups for TikTok and Instagram.",
+      "sector": "Media & Creator",
+      "neighborhood": null,
+      "founded": 2021,
+      "headcount": {
+        "value": 33,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/hookmusic",
+        "note": "LinkedIn snippet: 'employs 33 people (+20.0% YoY, +6 people)'"
+      },
+      "headcount_growth": {
+        "pct": 20,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/hookmusic",
+        "note": "LinkedIn snippet YoY figure"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 10000000,
+        "date": "2026-02-18",
+        "lead": "Khosla Ventures",
+        "source": "https://www.digitalmusicnews.com/2026/02/18/hook-series-a/"
+      },
+      "total_raised_usd": 16000000,
+      "sources": [
+        "https://www.hookmusic.com",
+        "https://www.digitalmusicnews.com/2026/02/18/hook-series-a/",
+        "https://techcrunch.com/2023/10/12/hook-wants-to-help-you-create-a-legal-remix-of-your-favorite-track-for-tiktok/",
+        "https://www.linkedin.com/company/hookmusic"
+      ],
+      "notes": "Total is 'north of $16M' per Digital Music News. Active users grew 45x in 12 months. Licensing deals with UMG, Downtown and others.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "hyphenate",
+      "name": "Hyphenate",
+      "homepage": "https://www.hyphenate.ai",
+      "value_prop": "Autonomous finance platform (formerly Maximor): AI agents that run close, reconciliation and other finance operations for CFO teams.",
+      "sector": "Fintech",
+      "neighborhood": null,
+      "founded": 2024,
+      "headcount": {
+        "value": null,
+        "min": 51,
+        "max": 200,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/hyphenateai",
+        "note": "LinkedIn size band 51-200 (search snippet)"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 45000000,
+        "date": "2026-10-27",
+        "lead": "Nexus Venture Partners",
+        "source": "https://dealroom.co/news/167132-maximor-raises-45m-series-a-to-build-ai-finance-agents/"
+      },
+      "total_raised_usd": 54000000,
+      "sources": [
+        "https://dealroom.co/news/167132-maximor-raises-45m-series-a-to-build-ai-finance-agents/",
+        "https://www.linkedin.com/posts/startupsi_hyphenate-formerly-maximor-raises-45m-activity-7521147973326704640-BJCf",
+        "https://natlawreview.com/press-releases/hyphenate-raises-45m-series-following-86x-revenue-growth-cfos-move",
+        "https://www.linkedin.com/company/hyphenateai",
+        "https://www.hyphenate.ai"
+      ],
+      "notes": "Company reports 86x revenue growth in the past 12 months. Founded 2024 per the funding article; LinkedIn lists 2025.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "jedify",
+      "name": "Jedify",
+      "homepage": "https://www.jedify.com",
+      "value_prop": "Autonomous context-graph platform that gives enterprise AI agents an understanding of the business.",
+      "sector": "AI Infrastructure",
+      "neighborhood": "Flatiron",
+      "founded": 2023,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 24000000,
+        "date": "2026-06-10",
+        "lead": "Norwest",
+        "source": "https://techcrunch.com/2026/06/10/jedify-raises-24m-to-help-companies-arm-ai-agents-with-context-on-their-business/"
+      },
+      "total_raised_usd": 33000000,
+      "sources": [
+        "https://techcrunch.com/2026/06/10/jedify-raises-24m-to-help-companies-arm-ai-agents-with-context-on-their-business/",
+        "https://www.bizjournals.com/newyork/news/2026/06/10/jedify-raises-24m-for-ai-context-problem.html",
+        "https://pulse2.com/jedify-raises-24-million-series-a-to-build-context-graphs-for-enterprise-ai-agents/",
+        "https://www.jedify.com"
+      ],
+      "notes": "Total is 'more than $33M' per Pulse 2 (floor). Flatiron and founding year 2023 per NY Business Journal headline/snippet.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "kalepa",
+      "name": "Kalepa",
+      "homepage": "https://kalepa.com",
+      "value_prop": "Professional-grade AI for insurers and MGAs across operations, underwriting, pricing and portfolio management.",
+      "sector": "Vertical SaaS",
+      "neighborhood": null,
+      "founded": 2017,
+      "headcount": {
+        "value": 69,
+        "min": null,
+        "max": null,
+        "estimate": true,
+        "as_of": "2026-12-01",
+        "source": "https://getleadwave.io/dossier/kalepa",
+        "note": "Third-party dossier snippet: Employees 69; PitchBook snippet shows 60"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 75000000,
+        "date": "2026-11-05",
+        "lead": "Updata Partners",
+        "source": "https://kalepa.com/news-posts/kalepa-raises-75-million-series-b"
+      },
+      "total_raised_usd": 91000000,
+      "sources": [
+        "https://kalepa.com",
+        "https://kalepa.com/news-posts/kalepa-raises-75-million-series-b",
+        "https://getleadwave.io/dossier/kalepa",
+        "https://pitchbook.com/profiles/company/233300-62"
+      ],
+      "notes": "Press release dateline New York. Says it tripled revenue and customers over the past year and plans to double headcount in 2027. Cash-flow positive 2+ years.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "lumaril",
+      "name": "Lumaril",
+      "homepage": "https://lumaril.com",
+      "value_prop": "Industrial AI that connects to existing factory control systems to raise output at existing plants.",
+      "sector": "Vertical SaaS",
+      "neighborhood": null,
+      "founded": 2025,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in fetched sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 66000000,
+        "date": "2026-10-27",
+        "lead": "Elad Gil",
+        "source": "https://www.angeled.com/news/lumaril-raises-66m-series-a-at-400m-valuation-to-digitize-factory-floor-knowledge/"
+      },
+      "total_raised_usd": 78000000,
+      "sources": [
+        "https://lumaril.com",
+        "https://www.angeled.com/news/lumaril-raises-66m-series-a-at-400m-valuation-to-digitize-factory-floor-knowledge/",
+        "https://devcuration.com/articles/lumaril-raises-66m-series-a-industrial-ai",
+        "https://www.wsj.com/pro/venture-capital/ai-startup-lumaril-wants-to-make-factories-the-best-version-of-themselves-b65ea83d",
+        "https://pitchbook.com/profiles/company/1080835-84"
+      ],
+      "notes": "Founded by ex-Palantir Foundry creators; $400M valuation. PitchBook lists corporate office at 350 7th Ave, New York. Large for a Series A but still startup-scale.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "lumesa",
+      "name": "Lumesa (formerly Flock AI)",
+      "homepage": "https://www.lumesa.ai",
+      "value_prop": "Brand-trained AI that generates product photos, AI models and virtual try-on imagery for fashion and retail brands.",
+      "sector": "Commerce & Consumer",
+      "neighborhood": null,
+      "founded": 2021,
+      "headcount": {
+        "value": null,
+        "min": 11,
+        "max": 50,
+        "estimate": false,
+        "as_of": "2026-09-11",
+        "source": "https://www.founderland.ai/articles/lumesa-raises-6m-to-scale-ai-visuals-for-ecommerce-brands-mtwp5x54",
+        "note": "Founderland: company lists 11-50 employees on its website"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 6000000,
+        "date": "2026-02-05",
+        "lead": "Work-Bench",
+        "source": "https://www.alleywatch.com/2026/02/flock-ai-ai-visual-commerce-personalized-product-imagery-conversion-optimization-manvitha-mallela/"
+      },
+      "total_raised_usd": 7500000,
+      "sources": [
+        "https://www.lumesa.ai",
+        "https://www.alleywatch.com/2026/02/flock-ai-ai-visual-commerce-personalized-product-imagery-conversion-optimization-manvitha-mallela/",
+        "https://www.founderland.ai/articles/lumesa-raises-6m-to-scale-ai-visuals-for-ecommerce-brands-mtwp5x54",
+        "https://pitchbook.com/profiles/company/536040-73"
+      ],
+      "notes": "Rebranded from Flock AI in 2026. Founding year 2021 is from PitchBook.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "luzern-risk",
+      "name": "Luzern Risk",
+      "homepage": "https://www.luzernrisk.com",
+      "value_prop": "AI-native captive insurance manager that helps businesses design, form and run their own insurance programs.",
+      "sector": "Vertical SaaS",
+      "neighborhood": null,
+      "founded": 2023,
+      "headcount": {
+        "value": 37,
+        "min": null,
+        "max": null,
+        "estimate": true,
+        "as_of": "2026-12-01",
+        "source": "https://pitchbook.com/profiles/company/541447-03",
+        "note": "PitchBook profile snippet (employees 37) seen in search results"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 45000000,
+        "date": "2026-09-14",
+        "lead": "Insight Partners",
+        "source": "https://www.businesswire.com/news/home/20260914327743/en/Luzern-Risk-Raises-%2445M-Series-B-Led-by-Insight-Partners"
+      },
+      "total_raised_usd": 58500000,
+      "sources": [
+        "https://www.luzernrisk.com",
+        "https://www.businesswire.com/news/home/20260914327743/en/Luzern-Risk-Raises-%2445M-Series-B-Led-by-Insight-Partners",
+        "https://www.alleywatch.com/2026/09/the-alleywatch-startup-daily-funding-report-9-21-2026/",
+        "https://devcuration.com/articles/luzern-risk-raises-45m-captive-insurance-platform",
+        "https://pitchbook.com/profiles/company/541447-03"
+      ],
+      "notes": "DevCuration describes it as a New York captive manager. It is a services-plus-software model, so more insurance operations than pure SaaS.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "makora",
+      "name": "Makora",
+      "homepage": "https://makora.com",
+      "value_prop": "AI agents that automatically optimize GPU kernels to unlock peak inference performance.",
+      "sector": "AI Infrastructure",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": 2,
+        "max": 10,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/makora-ai",
+        "note": "LinkedIn company size 2-10 (search snippet)"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 8500000,
+        "date": "2025-08-25",
+        "lead": "M13",
+        "source": "https://tech.cornell.edu/news/makora/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://tech.cornell.edu/news/makora/",
+        "https://www.linkedin.com/company/makora-ai",
+        "https://exa.ai/library/organization/nkrgcxdprjd",
+        "https://makora.com"
+      ],
+      "notes": "Cornell Tech faculty-led startup; LinkedIn HQ New York, NY.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "medici-brands",
+      "name": "Medici Brands",
+      "homepage": "https://www.medicibrands.com",
+      "value_prop": "Consumer food holding company behind David Protein bars, HallPass candy and the EPG alt-fat ingredient Epogee.",
+      "sector": "Commerce & Consumer",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": 100,
+        "max": 500,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://dealroom.co/companies/medici-brands/",
+        "note": "Dealroom headcount band 100-500"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 250000000,
+        "date": "2026-09-02",
+        "lead": "Greenoaks and Valor Equity Partners (co-leads)",
+        "source": "https://www.prnewswire.com/news-releases/medici-brands-raises-250-million-in-series-b-funding-302867137.html"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.medicibrands.com",
+        "https://www.prnewswire.com/news-releases/medici-brands-raises-250-million-in-series-b-funding-302867137.html",
+        "https://agfundernews.com/one-of-the-fastest-growing-cpg-brands-in-america-david-protein-owner-hits-2-25bn-valuation-on-250m-series-b",
+        "https://dealroom.co/companies/medici-brands/",
+        "https://www.alleywatch.com/2026/10/nyc-startup-funding-top-largest-september-2026-vc/"
+      ],
+      "notes": "$2.25B valuation and more than $300M revenue expected in 2026, so it's much later-stage than the label suggests. Followed a $75M Series A in 2025. Sources disagree on the founding year (2023, 2024 and 2025).",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "melius",
+      "name": "Melius",
+      "homepage": "https://melius.com",
+      "value_prop": "AI-native creative operating system where agents generate images, video and audio from plain-language briefs on a shared canvas.",
+      "sector": "Media & Creator",
+      "neighborhood": null,
+      "founded": 2025,
+      "headcount": {
+        "value": 21,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/meliusai",
+        "note": "LinkedIn snippet: 'Melius employs 21 people'. The CEO's blog said 16 on 2026-10-06."
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 20000000,
+        "date": "2026-10-06",
+        "lead": "CRV",
+        "source": "https://www.founderland.ai/articles/melius-raises-20m-for-ai-agent-creative-workflow-platform-muy9bnox"
+      },
+      "total_raised_usd": 25000000,
+      "sources": [
+        "https://melius.com",
+        "https://www.founderland.ai/articles/melius-raises-20m-for-ai-agent-creative-workflow-platform-muy9bnox",
+        "https://www.linkedin.com/company/meliusai",
+        "https://pitchbook.com/profiles/company/1455851-17"
+      ],
+      "notes": "Founded by ex-Ramp engineers. A $5M seed (General Catalyst) and the $20M A were announced together. Seven-figure run rate within two months of launch.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "method-security",
+      "name": "Method Security",
+      "homepage": "https://method.security",
+      "value_prop": "Autonomous cyber mission systems for the U.S. government and critical enterprises.",
+      "sector": "Security",
+      "neighborhood": null,
+      "founded": 2023,
+      "headcount": {
+        "value": null,
+        "min": 1,
+        "max": 10,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://linkedin.com/company/method-security",
+        "note": "LinkedIn size band 1-10 from data snippet; likely stale given $26M raise"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 21500000,
+        "date": "2025-11-19",
+        "lead": "Andreessen Horowitz and General Catalyst",
+        "source": "https://www.alleywatch.com/2025/11/the-alleywatch-startup-daily-funding-report-11-20-2025/"
+      },
+      "total_raised_usd": 26000000,
+      "sources": [
+        "https://method.security",
+        "https://www.prnewswire.com/news-releases/method-security-raises-26-million-to-build-autonomous-systems-for-american-cyber-resilience-302620469.html",
+        "https://www.alleywatch.com/2025/11/the-alleywatch-startup-daily-funding-report-11-20-2025/",
+        "https://linkedin.com/company/method-security"
+      ],
+      "notes": "Press release: $26M combined seed + Series A; HQ in New York City and Washington, D.C. ($21.5M Series A figure per AlleyWatch). Dual-HQ caveat.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "modern-industrials",
+      "name": "Modern Industrials",
+      "homepage": "https://www.modernindustrials.com",
+      "value_prop": "AI agent platform automating sales, procurement and inventory workflows for manufacturers and building-materials distributors.",
+      "sector": "Vertical SaaS",
+      "neighborhood": null,
+      "founded": 2025,
+      "headcount": {
+        "value": 4,
+        "min": null,
+        "max": null,
+        "estimate": true,
+        "as_of": "2026-12-01",
+        "source": "https://speedrun.a16z.com/companies/modern-industrials",
+        "note": "a16z speedrun page lists '4 Employees' (undated, likely stale)"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 6000000,
+        "date": "2026-11-19",
+        "lead": "Glasswing Ventures and TMV",
+        "source": "https://www.modernindustrials.com/blog/modern-industrials-raises-6m"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.modernindustrials.com",
+        "https://www.modernindustrials.com/blog/modern-industrials-raises-6m",
+        "https://speedrun.a16z.com/companies/modern-industrials",
+        "https://www.alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-19-2026/"
+      ],
+      "notes": "Press release dateline New York, NY.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "mother-tech",
+      "name": "MOTHER.Tech",
+      "homepage": "https://mother.tech",
+      "value_prop": "Brooklyn creative studio behind Degen, a one-tap AI creative app that pays artists each time their generator is used.",
+      "sector": "Media & Creator",
+      "neighborhood": "Brooklyn",
+      "founded": 2023,
+      "headcount": {
+        "value": 23,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/maatru",
+        "note": "LinkedIn snippet: 'employs 23 people (-4.2% YoY, -1 person)'"
+      },
+      "headcount_growth": {
+        "pct": -4.2,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/maatru",
+        "note": "LinkedIn snippet YoY figure"
+      },
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 15000000,
+        "date": "2026-05-05",
+        "lead": "GV",
+        "source": "https://www.alleywatch.com/2026/05/degen-mother-tech-ai-creative-app-prompt-free-ai-content-meme-generator-creator-economy-platform-kelsey-falter/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://mother.tech",
+        "https://www.alleywatch.com/2026/05/degen-mother-tech-ai-creative-app-prompt-free-ai-content-meme-generator-creator-economy-platform-kelsey-falter/",
+        "https://techfundingnews.com/mother-tech-15m-seed-gv-lerer-hippeau-degen-ai-app/",
+        "https://www.linkedin.com/company/maatru"
+      ],
+      "notes": "AlleyWatch calls it 'pre-seed/seed' and TFN calls it seed. Headcount is flat.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "mural",
+      "name": "Mural",
+      "homepage": "https://www.muralpay.com",
+      "value_prop": "Compliant system of record for fintechs and platforms to move, store and grow money across fiat, stablecoins and local currencies, for humans and agents.",
+      "sector": "Fintech",
+      "neighborhood": "SoHo",
+      "founded": 2022,
+      "headcount": {
+        "value": null,
+        "min": 11,
+        "max": 50,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/muralpay",
+        "note": "LinkedIn size band 11-50 (search snippet)"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 15000000,
+        "date": "2026-10-20",
+        "lead": "Tether",
+        "source": "https://www.prnewswire.com/news-releases/mural-raises-28-million-total-to-power-fintechs-and-agentic-finance-302914128.html"
+      },
+      "total_raised_usd": 28000000,
+      "sources": [
+        "https://www.prnewswire.com/news-releases/mural-raises-28-million-total-to-power-fintechs-and-agentic-finance-302914128.html",
+        "https://www.muralpay.com",
+        "https://www.linkedin.com/company/muralpay",
+        "https://www.linkedin.com/posts/julianfialkow_mural-pay-careers-activity-7270184068066021376-qXHO",
+        "https://fortune.com/2026/10/20/mural-startup-former-palantir-engineers-15-million-bid-banks-bot-economy/"
+      ],
+      "notes": "SoHo from a Mural exec's LinkedIn hiring post ('lean, dynamic team in SoHo, NYC'); the post is older (Dec 2024).",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "nidus",
+      "name": "Nidus",
+      "homepage": "https://nidus.tech",
+      "value_prop": "Robotics foundation models and teleoperated deployments for defense industrial factories such as wire-harness assembly.",
+      "sector": "Robotics & Hardware",
+      "neighborhood": "Flatiron",
+      "founded": 2026,
+      "headcount": {
+        "value": 12,
+        "min": null,
+        "max": null,
+        "estimate": true,
+        "as_of": "2026-11-10",
+        "source": "https://www.upstartsmedia.com/p/nidus-ai-robotics-raises-30m",
+        "note": "Upstarts: 'the team at Nidus, all dozen or so of them'"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 30000000,
+        "date": "2026-11-10",
+        "lead": "Kleiner Perkins",
+        "source": "https://www.upstartsmedia.com/p/nidus-ai-robotics-raises-30m"
+      },
+      "total_raised_usd": 30000000,
+      "sources": [
+        "https://nidus.tech",
+        "https://www.upstartsmedia.com/p/nidus-ai-robotics-raises-30m",
+        "https://www.prnewswire.com/news-releases/nidus-raises-30m-to-deploy-embodied-intelligence-in-americas-defense-factories-302934756.html",
+        "https://www.alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-10-2026/"
+      ],
+      "notes": "$30M combined: pre-seed led by Costanoa plus seed led by Kleiner Perkins. Upstarts describes a Flatiron office and 'New York HQ'; founded 2026 per 'earlier this year'. >$1M bookings in four months.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "nimble",
+      "name": "Nimble",
+      "homepage": "https://www.nimbleway.com",
+      "value_prop": "Real-time web search and data platform that gives AI agents clean, structured web data.",
+      "sector": "AI Infrastructure",
+      "neighborhood": null,
+      "founded": 2021,
+      "headcount": {
+        "value": 104,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/nimble-search",
+        "note": "LinkedIn employees as shown in search-result snapshot"
+      },
+      "headcount_growth": {
+        "pct": 22,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/nimble-search",
+        "note": "LinkedIn YoY employee growth from search snippet"
+      },
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 47000000,
+        "date": "2026-02",
+        "lead": "Norwest Venture Partners",
+        "source": "https://techcrunch.com/2026/02/24/nimble-way-raises-47m-to-give-ai-agents-better-cleaner-data/"
+      },
+      "total_raised_usd": 75000000,
+      "sources": [
+        "https://techcrunch.com/2026/02/24/nimble-way-raises-47m-to-give-ai-agents-better-cleaner-data/",
+        "https://www.linkedin.com/posts/norwest-venture-partners_most-teams-running-ai-agents-hit-the-same-activity-7432061813409742848-GQeE",
+        "https://www.linkedin.com/company/nimble-search",
+        "https://www.nimbleway.com"
+      ],
+      "notes": "Exact round day not confirmed; TechCrunch article dated 2026-02-24 says 'recently raised'. Team also in Tel Aviv.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "niteshift",
+      "name": "Niteshift",
+      "homepage": "https://niteshift.dev",
+      "value_prop": "Full-stack cloud for coding agents so engineering teams can define dev environments and run any agent against them.",
+      "sector": "Developer Tools",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": 8,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://exa.ai/library/organization/lnzf6q3ztf9",
+        "note": "Exa profile: 'employs 8 people'"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 7000000,
+        "date": "2026-06-10",
+        "lead": "Greylock (Jerry Chen)",
+        "source": "https://techcrunch.com/2026/06/10/datadog-veterans-launch-ai-coding-startup-niteshift-on-a-bet-against-big-ai-lock-in/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://techcrunch.com/2026/06/10/datadog-veterans-launch-ai-coding-startup-niteshift-on-a-bet-against-big-ai-lock-in/",
+        "https://www.newswire.com/news/niteshift-raises-7-million-seed-round-to-power-the-cloud-platform-for-ai-coding",
+        "https://pitchbook.com/profiles/company/979827-76",
+        "https://exa.ai/library/organization/lnzf6q3ztf9",
+        "https://niteshift.dev"
+      ],
+      "notes": "NYC HQ per PitchBook corporate office (169 Madison Ave) and Exa; founded by two early Datadog engineers.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "norbert-health",
+      "name": "Norbert Health",
+      "homepage": "https://norberthealth.com",
+      "value_prop": "Physical-AI control system that turns robots into autonomous nursing assistants for skilled nursing facilities.",
+      "sector": "Health & Bio",
+      "neighborhood": null,
+      "founded": 2019,
+      "headcount": {
+        "value": 15,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/norbert-health",
+        "note": "LinkedIn snippet: employs 15 people"
+      },
+      "headcount_growth": {
+        "pct": -15,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/norbert-health",
+        "note": "LinkedIn snippet YoY: -15.0% YoY"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 14000000,
+        "date": "2026-09-01",
+        "lead": "William A. Marino (Cardinal Group)",
+        "source": "https://www.prnewswire.com/news-releases/norbert-health-raises-14-million-series-a-to-power-autonomous-robotic-nursing-assistants-302865486.html"
+      },
+      "total_raised_usd": 19000000,
+      "sources": [
+        "https://norberthealth.com",
+        "https://www.prnewswire.com/news-releases/norbert-health-raises-14-million-series-a-to-power-autonomous-robotic-nursing-assistants-302865486.html",
+        "https://www.linkedin.com/company/norbert-health",
+        "https://www.citybiz.co/article/897662/norbert-health-raises-14m-to-advance-ai-powered-nursing-robots/"
+      ],
+      "notes": "Press release dateline Brooklyn, N.Y.; headcount shrank YoY per LinkedIn snippet.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "notch",
+      "name": "Notch",
+      "homepage": "https://www.notch.cx",
+      "value_prop": "AI agent platform for regulated industries, starting with insurers, brokers and financial institutions, that executes operational workflows end to end.",
+      "sector": "Insurtech",
+      "neighborhood": null,
+      "founded": 2021,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 30000000,
+        "date": "2026-03-25",
+        "lead": "Headline",
+        "source": "https://www.globenewswire.com/news-release/2026/03/25/3262061/0/en/notch-raises-30-million-to-bring-production-ready-ai-agents-to-regulated-industries.html"
+      },
+      "total_raised_usd": 45000000,
+      "sources": [
+        "https://www.globenewswire.com/news-release/2026/03/25/3262061/0/en/notch-raises-30-million-to-bring-production-ready-ai-agents-to-regulated-industries.html",
+        "https://www.notch.cx",
+        "https://www.notch.cx/llm-information"
+      ],
+      "notes": "Company site lists HQ at 261 Madison Ave, New York, but the company has Israeli roots, so confirm where the team sits.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "novella",
+      "name": "Novella",
+      "homepage": "https://www.bynovella.com",
+      "value_prop": "AI-powered wholesale insurance broker that helps retail brokers place excess and surplus (E&S) risks faster.",
+      "sector": "Insurtech",
+      "neighborhood": null,
+      "founded": 2024,
+      "headcount": {
+        "value": 34,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/novellainsurance",
+        "note": "LinkedIn page snippet: 'employs 34'; PitchBook preview lists 29"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 21000000,
+        "date": "2026-05-15",
+        "lead": "Brewer Lane Ventures",
+        "source": "https://www.citybiz.co/article/846913/novella-raises-21m-to-push-ai-agents-for-wholesale-insurance/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.citybiz.co/article/846913/novella-raises-21m-to-push-ai-agents-for-wholesale-insurance/",
+        "https://www.calcalistech.com/ctechnews/article/bjo3aefyge",
+        "https://www.linkedin.com/company/novellainsurance",
+        "https://pitchbook.com/profiles/company/608762-80",
+        "https://www.bynovella.com"
+      ],
+      "notes": "The $21M raise includes a Series A; the Ctech article calls $21M total funding. Has an R&D office in Tel Aviv and offices in Miami and Houston.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "overwatch-data",
+      "name": "Overwatch Data",
+      "homepage": "https://www.overwatchdata.ai",
+      "value_prop": "AI-agent threat intelligence platform that surfaces cybercrime and fraud signals for security and risk teams.",
+      "sector": "Security",
+      "neighborhood": null,
+      "founded": 2022,
+      "headcount": {
+        "value": 29,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/overwatchdata",
+        "note": "LinkedIn-derived snippet: 'employs 29 people (+88.2% YoY, +15 people)'"
+      },
+      "headcount_growth": {
+        "pct": 88.2,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/overwatchdata",
+        "note": "YoY figure quoted in LinkedIn page snippet"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 15000000,
+        "date": "2026-10-26",
+        "lead": "Mouro Capital",
+        "source": "https://fortune.com/2026/10/26/ai-giving-cybercrime-makeover-startup-raised-15-million-to-fight-back-overwatch/"
+      },
+      "total_raised_usd": 23000000,
+      "sources": [
+        "https://www.overwatchdata.ai/company",
+        "https://fortune.com/2026/10/26/ai-giving-cybercrime-makeover-startup-raised-15-million-to-fight-back-overwatch/",
+        "https://www.linkedin.com/company/overwatchdata",
+        "https://www.alleywatch.com/2026/11/nyctech-week-in-review-10-25-26-10-31-26/"
+      ],
+      "notes": "Fortune calls it New York-based.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "pasito",
+      "name": "Pasito",
+      "homepage": "https://pasito.ai",
+      "value_prop": "AI-native workspace that automates quoting, enrollment and claims workflows for carriers, brokers and employers in group benefits.",
+      "sector": "Insurtech",
+      "neighborhood": null,
+      "founded": 2021,
+      "headcount": {
+        "value": 66,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/pasito-ai",
+        "note": "LinkedIn page snippet: 'employs 66 people'"
+      },
+      "headcount_growth": {
+        "pct": 185.7,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/pasito-ai",
+        "note": "LinkedIn page snippet: +185.7% YoY (+52 people)"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 21000000,
+        "date": "2026-02-03",
+        "lead": "Insight Partners",
+        "source": "https://www.prnewswire.com/news-releases/pasito-raises-21-million-series-a-led-by-insight-partners-to-build-ai-workspace-for-the-benefits-industry-302675272.html"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.prnewswire.com/news-releases/pasito-raises-21-million-series-a-led-by-insight-partners-to-build-ai-workspace-for-the-benefits-industry-302675272.html",
+        "https://www.linkedin.com/company/pasito-ai",
+        "https://tracxn.com/d/companies/pasito/__oN3VhIrfx5gR2EUtjz5xp4BY9zg_WIWSZgUcX8dYTj4",
+        "https://pasito.ai"
+      ],
+      "notes": "Founded 2021 per Tracxn and Latka snippets.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "passionfroot",
+      "name": "Passionfroot",
+      "homepage": "https://www.passionfroot.me",
+      "value_prop": "AI agent platform that runs B2B creator-marketing campaigns end to end, from creator discovery to payments.",
+      "sector": "Media & Creator",
+      "neighborhood": null,
+      "founded": 2022,
+      "headcount": {
+        "value": 34,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://linkedin.com/company/passionfrootme",
+        "note": "LinkedIn snippet: 'employs 34 people (+56.5% YoY, +13 people)'"
+      },
+      "headcount_growth": {
+        "pct": 56.5,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://linkedin.com/company/passionfrootme",
+        "note": "LinkedIn snippet YoY figure"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 15000000,
+        "date": "2026-07-23",
+        "lead": "Insight Partners",
+        "source": "https://startuprise.io/saas-startup-passionfroot-bags-15m-in-series-a-funding-round/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.passionfroot.me",
+        "https://startuprise.io/saas-startup-passionfroot-bags-15m-in-series-a-funding-round/",
+        "https://linkedin.com/company/passionfrootme",
+        "https://www.linkedin.com/posts/passionfrootme_passionfroot-is-coming-to-new-york-weve-activity-7477726391397117952-1xzD"
+      ],
+      "notes": "HQ caveat: built in Berlin and announced its move to New York in June 2026. LinkedIn and the Series A coverage say NYC, but Tracxn and PitchBook still list Berlin. Sources also disagree on the founding year (2021 or 2022).",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "pickle",
+      "name": "Pickle",
+      "homepage": "https://www.shoponpickle.com",
+      "value_prop": "Peer-to-peer marketplace for renting or buying designer clothes from real people's closets.",
+      "sector": "Commerce & Consumer",
+      "neighborhood": null,
+      "founded": 2022,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": "No headcount found"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 12000000,
+        "date": "2025-03-12",
+        "lead": "FirstMark and Craft Ventures (co-leads)",
+        "source": "https://fortune.com/2025/03/12/pickle-clothing-rental-peer-to-peer-marketplace-airbnb-series-a/"
+      },
+      "total_raised_usd": 20000000,
+      "sources": [
+        "https://www.shoponpickle.com",
+        "https://www.shoponpickle.com/about",
+        "https://fortune.com/2025/03/12/pickle-clothing-rental-peer-to-peer-marketplace-airbnb-series-a/",
+        "https://www.alleywatch.com/2025/04/pickle-peer-to-peer-clothing-rental-marketplace-brian-mcmahon/"
+      ],
+      "notes": "More than 200,000 items from 2,000+ brands at the time of the Series A.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "prosper-ai",
+      "name": "Prosper AI",
+      "homepage": "https://www.getprosper.ai",
+      "value_prop": "AI voice-agent platform for patient scheduling, insurance verification and billing across 150,000 providers.",
+      "sector": "Health & Bio",
+      "neighborhood": null,
+      "founded": 2023,
+      "headcount": {
+        "value": 75,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/prospertechnologies",
+        "note": "LinkedIn snippet: employs 75 people"
+      },
+      "headcount_growth": {
+        "pct": 536.4,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/prospertechnologies",
+        "note": "LinkedIn snippet YoY: +536.4% YoY"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 30000000,
+        "date": "2026-06-22",
+        "lead": "Andreessen Horowitz",
+        "source": "https://www.globenewswire.com/news-release/2026/6/22/3315343/0/en/prosper-ai-raises-30m-from-andreessen-horowitz-to-scale-the-first-ai-platform-to-run-the-entire-patient-journey.html"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.getprosper.ai",
+        "https://www.globenewswire.com/news-release/2026/6/22/3315343/0/en/prosper-ai-raises-30m-from-andreessen-horowitz-to-scale-the-first-ai-platform-to-run-the-entire-patient-journey.html",
+        "https://www.linkedin.com/company/prospertechnologies",
+        "https://www.ycombinator.com/companies/prosper"
+      ],
+      "notes": "Release says revenue grew 5x in six months.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "rebar",
+      "name": "Rebar",
+      "homepage": "https://www.withrebar.ai",
+      "value_prop": "AI takeoff, estimating and bid-management platform for commercial HVAC and mechanical suppliers and contractors.",
+      "sector": "PropTech & Construction",
+      "neighborhood": "Union Square",
+      "founded": 2024,
+      "headcount": {
+        "value": 49,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/withrebar",
+        "note": "LinkedIn snippet: 'employs 49 people (+137.9% YoY, +40 people)'"
+      },
+      "headcount_growth": {
+        "pct": 137.9,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/withrebar",
+        "note": "LinkedIn snippet YoY figure"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 14000000,
+        "date": "2026-03-10",
+        "lead": "Prudence",
+        "source": "https://news.crunchbase.com/real-estate-property-tech/ai-generated-hvac-quotes-rebar-seriesa/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.withrebar.ai",
+        "https://news.crunchbase.com/real-estate-property-tech/ai-generated-hvac-quotes-rebar-seriesa/",
+        "https://www.businesswire.com/news/home/20260310158768/en/Rebar-Closes-%2414M-Series-A-Led-by-Prudence-to-Rapidly-Scale-its-AI-Platform-for-HVAC-Electrical-and-Plumbing-Industries",
+        "https://www.linkedin.com/company/withrebar",
+        "https://feeny.ai/job/executive-assistant-to-the-founders-rebar-new-york-y8t8csyag5m6"
+      ],
+      "notes": "Union Square comes from a job post ('about 50 people in Union Square'). ARR doubled in the first six weeks of 2026.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "runlayer",
+      "name": "Runlayer",
+      "homepage": "https://www.runlayer.com",
+      "value_prop": "Enterprise platform to enable, govern and control employees' AI agents and MCP tooling in one place.",
+      "sector": "AI Infrastructure",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 30000000,
+        "date": "2026-06-24",
+        "lead": "Felicis and Khosla Ventures",
+        "source": "https://www.prnewswire.com/news-releases/runlayer-raises-30m-series-a-to-help-enterprises-go-all-in-on-ai-302809271.html"
+      },
+      "total_raised_usd": 42000000,
+      "sources": [
+        "https://www.prnewswire.com/news-releases/runlayer-raises-30m-series-a-to-help-enterprises-go-all-in-on-ai-302809271.html",
+        "https://www.runlayer.com/blog/series-A-30m-fundraise-felicis-khosla",
+        "https://techcrunch.com/2025/11/17/mcp-ai-agent-security-startup-runlayer-launches-with-8-unicorns-11m-from-khoslas-keith-rabois-and-felicis/",
+        "https://www.runlayer.com"
+      ],
+      "notes": "Nov 2025 $11M seed also counts. Launched as MCP security; now positioned as enterprise AI enablement, so security-adjacent. Lead credited jointly to Felicis and Khosla in release text.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "sandstone",
+      "name": "Sandstone",
+      "homepage": "https://sandstone.com",
+      "value_prop": "AI-native legal workflow and knowledge platform for in-house corporate legal departments.",
+      "sector": "Legal & Compliance",
+      "neighborhood": null,
+      "founded": 2025,
+      "headcount": {
+        "value": 32,
+        "min": null,
+        "max": null,
+        "estimate": true,
+        "as_of": "2026-12-01",
+        "source": "https://pitchbook.com/profiles/company/894641-50",
+        "note": "PitchBook profile snippet (employees 32) seen in search results"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 30000000,
+        "date": "2026-06-09",
+        "lead": "Lightspeed Venture Partners",
+        "source": "https://sandstone.com/blog/sandstone-raises-series-a"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://sandstone.com",
+        "https://sandstone.com/blog/sandstone-raises-series-a",
+        "https://sandstone.com/about",
+        "https://pitchbook.com/profiles/company/894641-50",
+        "https://www.alleywatch.com/2026/05/the-alleywatch-startup-daily-funding-report-5-11-2026/"
+      ],
+      "notes": "Company states HQ in New York, NY. Follows $10M Sequoia-led seed (Jan 2026). AlleyWatch reported a conflicting $49.6M total from SEC filings, so total left null.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "sava",
+      "name": "Sava",
+      "homepage": "https://savatrustcompany.com",
+      "value_prop": "AI-native Nevada-chartered trust company with agentic software that speeds up creating, funding and administering trusts for families and advisors.",
+      "sector": "Fintech",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 10000000,
+        "date": "2026-10-28",
+        "lead": "Gradient Ventures",
+        "source": "https://www.prnewswire.com/news-releases/sava-raises-10-million-and-launches-sava-trust-company-an-ai-native-nevada-chartered-trust-company-302921562.html"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.prnewswire.com/news-releases/sava-raises-10-million-and-launches-sava-trust-company-an-ai-native-nevada-chartered-trust-company-302921562.html",
+        "https://www.axios.com/pro/fintech-deals/2026/10/28/sava-10m-seed-ai-trust-administration",
+        "https://savatrustcompany.com"
+      ],
+      "notes": "Emerged from stealth with the round; founders Nimit Maru (Fullstack Academy) and Rush Sadiwala.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "shade",
+      "name": "Shade",
+      "homepage": "https://shade.inc",
+      "value_prop": "Cloud file system for video and creative teams, combining streamable storage, natural-language AI search and review.",
+      "sector": "Media & Creator",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": 11,
+        "max": 50,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/shadeinc",
+        "note": "LinkedIn company size band 11-50"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 14000000,
+        "date": "2026-04-22",
+        "lead": "Khosla Ventures, Construct Capital and Bling Capital (co-leads)",
+        "source": "https://techcrunch.com/2026/04/22/shade-lands-14m-to-let-creative-teams-search-their-video-libraries-in-plain-english/"
+      },
+      "total_raised_usd": 20000000,
+      "sources": [
+        "https://shade.inc",
+        "https://techcrunch.com/2026/04/22/shade-lands-14m-to-let-creative-teams-search-their-video-libraries-in-plain-english/",
+        "https://www.alleywatch.com/2026/04/shade-media-asset-management-cloud-file-streaming-creative-team-software-platform-brandon-fan/",
+        "https://tracxn.com/d/companies/shade/__xVOZ1tYsR9qSnn-IfZBdqQSZSdY-o7_8hR3v8mqp2rg/funding-and-investors",
+        "https://www.linkedin.com/company/shadeinc"
+      ],
+      "notes": "TechCrunch doesn't name the stage; 'Series B' comes from Tracxn and F4 Fund. Founding year conflicts (TechCrunch says both 2024 and 'nearly four years old').",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "shopmy",
+      "name": "ShopMy",
+      "homepage": "https://shopmy.us",
+      "value_prop": "Creator-commerce platform connecting premium brands with tastemakers and curators who drive product discovery and sales.",
+      "sector": "Commerce & Consumer",
+      "neighborhood": "Gramercy",
+      "founded": 2020,
+      "headcount": {
+        "value": 140,
+        "min": null,
+        "max": null,
+        "estimate": true,
+        "as_of": "2025-10-22",
+        "source": "https://www.prnewswire.com/news-releases/shopmy-raises-70m-at-1-5-billion-valuation-to-scale-the-curated-commerce-infrastructure-for-premium-brands-tastemakers-and-shoppers-302590802.html",
+        "note": "Press release: 'the team of 140+'"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series C",
+        "amount_usd": 70000000,
+        "date": "2025-10-22",
+        "lead": "Avenir",
+        "source": "https://www.prnewswire.com/news-releases/shopmy-raises-70m-at-1-5-billion-valuation-to-scale-the-curated-commerce-infrastructure-for-premium-brands-tastemakers-and-shoppers-302590802.html"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://shopmy.us",
+        "https://www.prnewswire.com/news-releases/shopmy-raises-70m-at-1-5-billion-valuation-to-scale-the-curated-commerce-infrastructure-for-premium-brands-tastemakers-and-shoppers-302590802.html",
+        "https://siliconvalleyinvestclub.com/companies/shopmy/",
+        "https://www.linkedin.com/company/shopmy-"
+      ],
+      "notes": "$1.5B valuation and 200% YoY revenue growth. The press release doesn't name the stage; 'Series C' comes from secondary trackers. Totals conflict across trackers ($169M-$175M), so left null.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "siena",
+      "name": "Siena",
+      "homepage": "https://www.siena.cx",
+      "value_prop": "AI agents that automate customer support, shopping and retention conversations for consumer brands.",
+      "sector": "AI Applications",
+      "neighborhood": null,
+      "founded": 2023,
+      "headcount": {
+        "value": 68,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/siena-ai",
+        "note": "LinkedIn employees as shown in search-result snapshot"
+      },
+      "headcount_growth": {
+        "pct": 41.4,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/siena-ai",
+        "note": "LinkedIn YoY employee growth from search snippet"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 17000000,
+        "date": "2026-10-06",
+        "lead": null,
+        "source": "https://www.businesswire.com/news/home/20261006840248/en/Siena-Raises-%2417M-Series-A-to-Expand-Its-Agent-of-Record-Platform-for-Consumer-Brands"
+      },
+      "total_raised_usd": 29700000,
+      "sources": [
+        "https://www.businesswire.com/news/home/20261006840248/en/Siena-Raises-%2417M-Series-A-to-Expand-Its-Agent-of-Record-Platform-for-Consumer-Brands",
+        "https://www.mrweb.com/drno/news40447.htm",
+        "https://www.linkedin.com/company/siena-ai",
+        "https://www.siena.cx"
+      ],
+      "notes": "Lead investor not confirmed in fetched text.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "snag",
+      "name": "snag",
+      "homepage": "https://snagsublets.com",
+      "value_prop": "Verified marketplace for NYC rooms, sublets and lease takeovers, with ID checks, escrow and AI matching for young renters.",
+      "sector": "PropTech & Construction",
+      "neighborhood": "Brooklyn",
+      "founded": 2025,
+      "headcount": {
+        "value": 4,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://speedrun.a16z.com/companies/snag",
+        "note": "a16z speedrun profile: 4 employees"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 4000000,
+        "date": "2026-10-02",
+        "lead": "Slow Ventures",
+        "source": "https://alleywatch.com/2026/10/snag-sublets-nyc-lease-takeover-marketplace-flexible-rentals-selin-sonmez/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://snagsublets.com",
+        "https://alleywatch.com/2026/10/snag-sublets-nyc-lease-takeover-marketplace-flexible-rentals-selin-sonmez/",
+        "https://speedrun.a16z.com/companies/snag"
+      ],
+      "notes": "Consumer proptech. Listings growing about 30% month over month (4,500+ NYC listings) per AlleyWatch. a16z speedrun company.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "syllo",
+      "name": "Syllo",
+      "homepage": "https://syllo.ai",
+      "value_prop": "AI litigation platform that gives case teams a single source of truth for complex commercial litigation portfolios.",
+      "sector": "Legal & Compliance",
+      "neighborhood": null,
+      "founded": 2019,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in fetched sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 30000000,
+        "date": "2025-10-28",
+        "lead": "Venrock and Two Seas Capital",
+        "source": "https://www.businesswire.com/news/home/20251028084081/en/Syllo-Raises-%2430-Million-to-Bolster-Product-Innovation-and-Meet-Growing-Demand-for-AI-Driven-Litigation-Products-and-Services"
+      },
+      "total_raised_usd": 39400000,
+      "sources": [
+        "https://syllo.ai",
+        "https://www.businesswire.com/news/home/20251028084081/en/Syllo-Raises-%2430-Million-to-Bolster-Product-Innovation-and-Meet-Growing-Demand-for-AI-Driven-Litigation-Products-and-Services",
+        "https://www.alleywatch.com/2025/10/the-alleywatch-startup-daily-funding-report-10-29-2025/",
+        "https://www.caplight.com/company/syllo",
+        "https://www.linkedin.com/posts/jesselandry23_litigation-federaljudges-languagemodels-activity-7389399885227175937-I8y4"
+      ],
+      "notes": "Stage labeled 'Series B+ growth' in a LinkedIn post and 'growth equity' by Caplight; lead per that post; total per AlleyWatch. NYC HQ per Caplight/Dealroom snippets.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "take2",
+      "name": "Take2",
+      "homepage": "https://take2.ai",
+      "value_prop": "Voice AI agents that autonomously source, screen and schedule candidates for healthcare recruiting teams.",
+      "sector": "HR & Future of Work",
+      "neighborhood": null,
+      "founded": 2023,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in fetched sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 14000000,
+        "date": "2026-02-11",
+        "lead": "Human Capital",
+        "source": "https://www.dhrmap.com/news/new-york-based-healthcare-ai-recruiting-startup-take2-raises-14m-series-a-to-automate-hiring"
+      },
+      "total_raised_usd": 17000000,
+      "sources": [
+        "https://take2.ai",
+        "https://www.dhrmap.com/news/new-york-based-healthcare-ai-recruiting-startup-take2-raises-14m-series-a-to-automate-hiring",
+        "https://www.alleywatch.com/2026/02/the-alleywatch-startup-daily-funding-report-2-11-2026/"
+      ],
+      "notes": "Total from homepage ('We raised $17M'). Serves healthcare employers but the product is recruiting software (HR tech).",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "tangent-robotics",
+      "name": "Tangent Robotics",
+      "homepage": "https://tangentrobotics.ai",
+      "value_prop": "Touch-sensing robot hands and learned motor-skill software to automate high-precision factory tasks.",
+      "sector": "Robotics & Hardware",
+      "neighborhood": null,
+      "founded": 2025,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in fetched sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Pre-seed",
+        "amount_usd": 4500000,
+        "date": "2026-09-30",
+        "lead": "Fly Ventures and Toyota Ventures",
+        "source": "https://www.businesswire.com/news/home/20260930237631/en/Tangent-Robotics-Raises-4.5M-in-Pre-seed-Funding-to-Advance-Fine-Motor-Skills-for-Robot-Dexterity"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://tangentrobotics.ai",
+        "https://www.businesswire.com/news/home/20260930237631/en/Tangent-Robotics-Raises-4.5M-in-Pre-seed-Funding-to-Advance-Fine-Motor-Skills-for-Robot-Dexterity",
+        "https://www.alleywatch.com/2026/10/the-alleywatch-startup-daily-funding-report-10-1-2026/"
+      ],
+      "notes": "Press release: 'NYC based company spun off from Columbia University'.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "teleskope",
+      "name": "Teleskope",
+      "homepage": "https://www.teleskope.ai",
+      "value_prop": "Automated data security platform that finds and remediates sensitive data exposure using fine-tuned small LLMs.",
+      "sector": "Security",
+      "neighborhood": null,
+      "founded": 2022,
+      "headcount": {
+        "value": 29,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2025-11-03",
+        "source": "https://fortune.com/2025/11/03/former-airbnb-engineer-raises-25-million-for-ai-security-platform-teleskope/",
+        "note": "Fortune: 'grown 600% year-over-year with 29 employees'"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 25000000,
+        "date": "2025-11-03",
+        "lead": "M13",
+        "source": "https://fortune.com/2025/11/03/former-airbnb-engineer-raises-25-million-for-ai-security-platform-teleskope/"
+      },
+      "total_raised_usd": 32200000,
+      "sources": [
+        "https://www.teleskope.ai",
+        "https://fortune.com/2025/11/03/former-airbnb-engineer-raises-25-million-for-ai-security-platform-teleskope/",
+        "https://www.linkedin.com/company/teleskopeai",
+        "https://www.alleywatch.com/2025/11/the-alleywatch-startup-daily-funding-report-11-5-2025/"
+      ],
+      "notes": "LinkedIn lists New York HQ and 51-200 size band (later than Fortune's 29).",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "tenbin",
+      "name": "Tenbin",
+      "homepage": "https://www.tenbinlabs.xyz",
+      "value_prop": "Tokenization protocol for onchain gold, FX and other assets that combines TradFi liquidity with DeFi composability.",
+      "sector": "Crypto/Web3",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 7000000,
+        "date": "2026-01-27",
+        "lead": "Galaxy Ventures",
+        "source": "https://www.prnewswire.com/news-releases/tenbin-raises-7-million-led-by-galaxy-ventures-to-transform-onchain-capital-markets-via-new-asset-tokenization-protocol-302671218.html"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.prnewswire.com/news-releases/tenbin-raises-7-million-led-by-galaxy-ventures-to-transform-onchain-capital-markets-via-new-asset-tokenization-protocol-302671218.html",
+        "https://www.finsmes.com/2026/01/tenbin-raises-7m-in-seed-funding.html",
+        "https://app.dealroom.co/companies/tenbin_labs",
+        "https://www.tenbinlabs.xyz"
+      ],
+      "notes": "NYC HQ per FinSMEs and Dealroom. tenbin.io is a parked domain; tenbinlabs.xyz is the real site.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "texture",
+      "name": "Texture",
+      "homepage": "https://www.texture.energy",
+      "value_prop": "Grid software platform giving utilities, especially co-ops, one view of every device and data source on the network.",
+      "sector": "Climate & Energy",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount source found"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 12500000,
+        "date": "2026-05-20",
+        "lead": "VoLo Earth Ventures and Equal Ventures (co-led)",
+        "source": "https://www.eznewswire.com/newsroom/texture-raises-12-5-million-to-tackle-modern-grid-operational-complexity"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.texture.energy",
+        "https://www.eznewswire.com/newsroom/texture-raises-12-5-million-to-tackle-modern-grid-operational-complexity",
+        "https://pulse2.com/texture-12-5-million-series-a/"
+      ],
+      "notes": "Pulse 2.0 describes it as New York-based.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "the-shadery",
+      "name": "The Shadery",
+      "homepage": "https://theshadery.com",
+      "value_prop": "Motorized smart Roman shades with swappable fabrics, sold DTC and through an interior-designer trade program.",
+      "sector": "Commerce & Consumer",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": "No headcount found"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 3000000,
+        "date": "2026-11-10",
+        "lead": "Lerer Hippeau",
+        "source": "https://www.alleywatch.com/2026/11/the-shadery-motorized-roman-shades-interchangeable-fabric-smart-home-window-treatments-matt-weiler/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://theshadery.com",
+        "https://www.alleywatch.com/2026/11/the-shadery-motorized-roman-shades-interchangeable-fabric-smart-home-window-treatments-matt-weiler/"
+      ],
+      "notes": "Very early: launched alongside its seed round.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "thesis-care",
+      "name": "Thesis Care",
+      "homepage": "https://www.thesiscare.com",
+      "value_prop": "AI agents paired with expert clinicians to add clinical capacity and care management for healthcare organizations (fka Trovo Health).",
+      "sector": "Health & Bio",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount source found"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 45000000,
+        "date": "2026-03-25",
+        "lead": "Oak HC/FT",
+        "source": "https://www.finsmes.com/2026/03/thesis-care-raises-45m-in-series-a-funding.html"
+      },
+      "total_raised_usd": 60000000,
+      "sources": [
+        "https://www.thesiscare.com",
+        "https://www.finsmes.com/2026/03/thesis-care-raises-45m-in-series-a-funding.html"
+      ],
+      "notes": null,
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "traversal",
+      "name": "Traversal",
+      "homepage": "https://www.traversal.com",
+      "value_prop": "AI site reliability engineer that triages alerts and finds root cause in production for enterprise engineering teams.",
+      "sector": "Developer Tools",
+      "neighborhood": null,
+      "founded": 2023,
+      "headcount": {
+        "value": 87,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/traversal-ai",
+        "note": "LinkedIn employees (+110% YoY) as shown in search-result snapshot; Glassdoor says ~90"
+      },
+      "headcount_growth": {
+        "pct": 110,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/traversal-ai",
+        "note": "LinkedIn YoY employee growth from search snippet"
+      },
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 120000000,
+        "date": "2026-11-03",
+        "lead": "Kleiner Perkins, Redpoint Ventures, Khosla Ventures (co-led)",
+        "source": "https://www.businesswire.com/news/home/20261103122345/en/Traversal-Raises-%24120M-with-a-%241-Billion-Valuation-to-Keep-Code-Running-With-a-Superintelligent-AI-Site-Reliability-Engineer"
+      },
+      "total_raised_usd": 173000000,
+      "sources": [
+        "https://www.businesswire.com/news/home/20261103122345/en/Traversal-Raises-%24120M-with-a-%241-Billion-Valuation-to-Keep-Code-Running-With-a-Superintelligent-AI-Site-Reliability-Engineer",
+        "https://thenextweb.com/news/traversal-120m-series-b-1b-valuation-ai-sre",
+        "https://tracxn.com/d/companies/traversal/__mmG5MK5KkT0RyMJJFxpavZldveA1vFuqBnsQlKMrkuU",
+        "https://www.linkedin.com/company/traversal-ai",
+        "https://www.traversal.com"
+      ],
+      "notes": "$1B valuation; ARR up 9x YTD per company. Large round, still Series B.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "trayd",
+      "name": "Trayd",
+      "homepage": "https://www.buildtrayd.com",
+      "value_prop": "Construction ERP for specialty trade contractors: payroll, union compliance, HR, field tracking and job costing.",
+      "sector": "PropTech & Construction",
+      "neighborhood": null,
+      "founded": 2021,
+      "headcount": {
+        "value": 24,
+        "min": null,
+        "max": null,
+        "estimate": true,
+        "as_of": "2026-03-25",
+        "source": "https://news.crunchbase.com/venture/construction-tech-automation-trayd-ai-seriesa/",
+        "note": "Crunchbase News: 'about two dozen employees'"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 10000000,
+        "date": "2026-03-25",
+        "lead": "White Star Capital",
+        "source": "https://news.crunchbase.com/venture/construction-tech-automation-trayd-ai-seriesa/"
+      },
+      "total_raised_usd": 17000000,
+      "sources": [
+        "https://www.buildtrayd.com",
+        "https://news.crunchbase.com/venture/construction-tech-automation-trayd-ai-seriesa/",
+        "https://www.alleywatch.com/2026/03/trayd-construction-payroll-workforce-management-platform-funding-specialty-trade-contractors-anna-berger/",
+        "https://www.alleywatch.com/2026/03/the-weekly-notable-startup-funding-report-3-30-26/"
+      ],
+      "notes": "YC company. Revenue up more than 600% YoY. RXR is a new partner.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "tribal",
+      "name": "Tribal",
+      "homepage": "https://gotribal.ai",
+      "value_prop": "Enterprise-native AI platform where business teams build context-aware agents and apps inside complex systems like Salesforce.",
+      "sector": "AI Applications",
+      "neighborhood": null,
+      "founded": 2025,
+      "headcount": {
+        "value": null,
+        "min": 10,
+        "max": 20,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/posts/tribalai_tribal-is-officially-live-the-tribal-activity-7462835968107257857-rgVy",
+        "note": "LinkedIn: 10-20 employees, workforce split across Israel and US"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 10000000,
+        "date": "2026-05-20",
+        "lead": "Team8",
+        "source": "https://www.globenewswire.com/news-release/2026/05/20/3298634/0/en/tribal-raises-10m-seed-to-bring-context-aware-ai-agents-to-enterprise-systems.html"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.globenewswire.com/news-release/2026/05/20/3298634/0/en/tribal-raises-10m-seed-to-bring-context-aware-ai-agents-to-enterprise-systems.html",
+        "https://dealroom.co/companies/tribal/",
+        "https://app.dealroom.co/news/note/tribal-raises-10m-seed-for-context-aware-ai-agents-in-enterprise-systems",
+        "https://gotribal.ai"
+      ],
+      "notes": "Dealroom lists HQ as New York City; part of team in Israel.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "tulu",
+      "name": "TULU",
+      "homepage": "https://tulu.io",
+      "value_prop": "IoT in-building amenity hubs that let residents rent or buy products on demand, boosting retention for landlords.",
+      "sector": "PropTech & Construction",
+      "neighborhood": null,
+      "founded": 2019,
+      "headcount": {
+        "value": 92,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://linkedin.com/company/tulou",
+        "note": "LinkedIn snippet: 'employs 92 people (+21.9% YoY, +21 people)'"
+      },
+      "headcount_growth": {
+        "pct": 21.9,
+        "period": "12m",
+        "as_of": "2026-12-01",
+        "source": "https://linkedin.com/company/tulou",
+        "note": "LinkedIn snippet YoY figure"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 17000000,
+        "date": "2025-11-19",
+        "lead": "GreenSoil PropTech Ventures (co-led with Bosch Ventures and New Era Capital Partners)",
+        "source": "https://www.alleywatch.com/2025/11/tulu-proptech-circular-economy-product-access-on-demand-rental-ai-powered-building-amenities-yael-shemer/"
+      },
+      "total_raised_usd": 37000000,
+      "sources": [
+        "https://tulu.io",
+        "https://www.alleywatch.com/2025/11/tulu-proptech-circular-economy-product-access-on-demand-rental-ai-powered-building-amenities-yael-shemer/",
+        "https://tracxn.com/d/companies/tulu/__vWMWQU7y8wrRYFo-dns2ZNhvvzGDGh9SAU-Q2C0AeMU",
+        "https://linkedin.com/company/tulou"
+      ],
+      "notes": "The round is a Series A extension. Founding year is from Tracxn.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "uniti-ai",
+      "name": "Uniti",
+      "homepage": "https://getuniti.com",
+      "value_prop": "AI agents for real estate operators that handle leasing, maintenance, collections and resident communications across channels.",
+      "sector": "PropTech & Construction",
+      "neighborhood": null,
+      "founded": 2024,
+      "headcount": {
+        "value": null,
+        "min": 11,
+        "max": 50,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/uniti-ai",
+        "note": "LinkedIn company size band 11-50"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 12000000,
+        "date": "2026-07-21",
+        "lead": "Pathlight",
+        "source": "https://www.businesswire.com/news/home/20260721358977/en/Uniti-Raises-%2412M-Series-A-to-Build-the-Agentic-AI-Layer-for-Global-Real-Estate-Operators"
+      },
+      "total_raised_usd": 16000000,
+      "sources": [
+        "https://getuniti.com",
+        "https://www.alleywatch.com/2026/07/uniti-ai-agentic-ai-real-estate-proptech-agents-operations-automation-platform-property-management-francesco-de-camilli/",
+        "https://www.businesswire.com/news/home/20260721358977/en/Uniti-Raises-%2412M-Series-A-to-Build-the-Agentic-AI-Layer-for-Global-Real-Estate-Operators",
+        "https://www.techcompanynews.com/uniti-raises-12m-in-series-a-funding-led-by-pathlight/",
+        "https://www.linkedin.com/company/uniti-ai"
+      ],
+      "notes": "Total is approximately $16M per Tech Company News. Serves operators in more than 10 countries.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "uranium-digital",
+      "name": "Uranium Digital",
+      "homepage": "https://www.uraniumdigital.com",
+      "value_prop": "Institutional uranium trading and settlement platform on Solana, tokenizing physically stored uranium at one token per pound.",
+      "sector": "Crypto/Web3",
+      "neighborhood": null,
+      "founded": 2024,
+      "headcount": {
+        "value": 10,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/uranium-digital",
+        "note": "LinkedIn page snippet: 'employs 10 people'"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 16500000,
+        "date": "2026-11-05",
+        "lead": "Blockchain Capital",
+        "source": "https://dealroom.co/news/170033-uranium-digital-raises-16-5m-to-pull-uranium-trading-on-chain/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://dealroom.co/news/170033-uranium-digital-raises-16-5m-to-pull-uranium-trading-on-chain/",
+        "https://buildersinfintech.ai/news/uranium-digital-raises-16-5m-series-a-led-by-blockchain-capital",
+        "https://fortune.com/2026/11/05/big-tech-nuclear-power-startup-uranium-digital-uranium-trading/",
+        "https://www.linkedin.com/company/uranium-digital",
+        "https://www.uraniumdigital.com"
+      ],
+      "notes": "HQ caveat: Dealroom and Builders in Fintech say New York, but the LinkedIn snippet lists Nassau, NY (a Long Island town). Confirm HQ.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "verra",
+      "name": "Verra",
+      "homepage": "https://verra.com",
+      "value_prop": "AI institutional-memory layer that turns consulting firms' past work into usable knowledge and drafts.",
+      "sector": "AI Applications",
+      "neighborhood": null,
+      "founded": 2025,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 5000000,
+        "date": "2026-11-30",
+        "lead": "Kearny Jackson",
+        "source": "https://www.globenewswire.com/news-release/2026/11/30/3412415/0/en/verra-raises-5m-to-unlock-institutional-memory-for-consulting-firms.html"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.globenewswire.com/news-release/2026/11/30/3412415/0/en/verra-raises-5m-to-unlock-institutional-memory-for-consulting-firms.html",
+        "https://www.finsmes.com/2026/11/verra-raises-5m-in-seed-funding.html",
+        "https://verra.com"
+      ],
+      "notes": "Formerly called Meridian (Evertrace); announced seed yesterday; reports seven-figure revenue.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "vycarb",
+      "name": "Vycarb",
+      "homepage": "https://vycarb.com",
+      "value_prop": "Carbon capture and storage in water using neutralization chemistry plus sensing for measured, permanent CO2 removal.",
+      "sector": "Climate & Energy",
+      "neighborhood": null,
+      "founded": 2022,
+      "headcount": {
+        "value": 22,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://profiles.crustdata.com/company/vycarb",
+        "note": "Crustdata profile snippet: 22 employees"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 5000000,
+        "date": "2025-10-06",
+        "lead": "Twynam",
+        "source": "https://techfundingnews.com/vycarb-raises-5m-scale-sensor-driven-carbon-storage/"
+      },
+      "total_raised_usd": 5000000,
+      "sources": [
+        "https://vycarb.com",
+        "https://techfundingnews.com/vycarb-raises-5m-scale-sensor-driven-carbon-storage/",
+        "https://www.finsmes.com/2025/10/vycarb-raises-5m-in-seed-funding.html",
+        "https://profiles.crustdata.com/company/vycarb"
+      ],
+      "notes": "Brooklyn-based. Total raised $5M per Crustdata snippet.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "walapay",
+      "name": "Walapay",
+      "homepage": "https://www.walapay.io",
+      "value_prop": "Single API for account issuance, collections, FX and payouts across local rails and stablecoins, for fintechs and payment providers.",
+      "sector": "Fintech",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 4600000,
+        "date": "2026-10-01",
+        "lead": "Generative Ventures",
+        "source": "https://www.businesswire.com/news/home/20261001479192/en/Walapay-Raises-%244.6M-Seed-Round-to-Put-Global-Payments-on-Local-Terms"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.businesswire.com/news/home/20261001479192/en/Walapay-Raises-%244.6M-Seed-Round-to-Put-Global-Payments-on-Local-Terms",
+        "https://www.financexmagazine.com/post/cross-border-payments-infrastructure-bets-on-stablecoin-rails-as-walapay-raises-4-6m",
+        "https://www.walapay.io"
+      ],
+      "notes": "Round date taken from the BusinessWire URL (20261001). Processes about $2.5B annualized TPV; funds go to licensing, banking and hiring.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "wally-health",
+      "name": "Wally Health",
+      "homepage": "https://www.carebywally.com",
+      "value_prop": "Subscription preventive dental membership ($249/yr) with AI-driven diagnostics, now at 15 studios.",
+      "sector": "Health & Bio",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount source found"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 25000000,
+        "date": "2026-10-07",
+        "lead": "Maveron",
+        "source": "https://www.finsmes.com/2026/10/wally-health-raises-25m-in-series-a-funding.html"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://www.carebywally.com",
+        "https://www.finsmes.com/2026/10/wally-health-raises-25m-in-series-a-funding.html",
+        "https://www.carebywally.com/blog/americas-first-great-oral-care-brand-series-a"
+      ],
+      "notes": "Plans to grow from 15 to 100 locations. wallyhealth.com is a for-sale domain, so the homepage is carebywally.com.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "washwise",
+      "name": "WashWise",
+      "homepage": "https://washwise.com",
+      "value_prop": "Between-wear clothing care products, led by Reset Spray, a 'dry shampoo for clothes' that cuts washing and dry cleaning.",
+      "sector": "Commerce & Consumer",
+      "neighborhood": null,
+      "founded": 2022,
+      "headcount": {
+        "value": 4,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": "https://www.linkedin.com/company/getwashwise",
+        "note": "LinkedIn snippet: 'WashWise employs 4 people'"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Pre-seed",
+        "amount_usd": 1200000,
+        "date": "2026-08-12",
+        "lead": null,
+        "source": "https://www.alleywatch.com/2026/08/washwise-between-wear-clothing-garment-care-reset-spray-fabric-refresh-maria-cabral-menezes/"
+      },
+      "total_raised_usd": null,
+      "sources": [
+        "https://washwise.com",
+        "https://www.alleywatch.com/2026/08/washwise-between-wear-clothing-garment-care-reset-spray-fabric-refresh-maria-cabral-menezes/",
+        "https://www.linkedin.com/company/getwashwise",
+        "https://pitchbook.com/profiles/company/916555-15"
+      ],
+      "notes": "Investors include FJ Labs, Singh Capital and Brown Girls Invest; no lead named. Founding year is from PitchBook.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "zip-security",
+      "name": "Zip Security",
+      "homepage": "https://zipsec.com",
+      "value_prop": "Automated security, IT and compliance platform for growing companies.",
+      "sector": "Security",
+      "neighborhood": null,
+      "founded": 2022,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-01",
+        "source": null,
+        "note": "No headcount found in fetched sources"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 13500000,
+        "date": "2025-07-14",
+        "lead": "Ballistic Ventures",
+        "source": "https://www.alleywatch.com/2025/07/the-alleywatch-startup-daily-funding-report-7-14-2025/"
+      },
+      "total_raised_usd": 21200000,
+      "sources": [
+        "https://zipsec.com",
+        "https://www.alleywatch.com/2025/07/the-alleywatch-startup-daily-funding-report-7-14-2025/",
+        "https://dealroom.co/companies/zip-security/"
+      ],
+      "notes": "Dealroom lists legal HQ in New York City. Date is the AlleyWatch report date.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "zipher",
+      "name": "Zipher",
+      "homepage": "https://zipher.ai",
+      "value_prop": "Agent-driven data platform management that automatically optimizes enterprise data workloads for cost and SLA.",
+      "sector": "AI Infrastructure",
+      "neighborhood": null,
+      "founded": 2024,
+      "headcount": {
+        "value": 40,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-11-24",
+        "source": "https://www.calcalistech.com/ctechnews/article/bkreuwq1xg",
+        "note": "Calcalist: 'employs 40 people' across New York and Tel Aviv"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 45000000,
+        "date": "2026-11-24",
+        "lead": "Maor Investments and Glilot Capital (co-led)",
+        "source": "https://www.calcalistech.com/ctechnews/article/bkreuwq1xg"
+      },
+      "total_raised_usd": 53000000,
+      "sources": [
+        "https://www.calcalistech.com/ctechnews/article/bkreuwq1xg",
+        "https://www.businesswire.com/news/home/20261124091381/en/Zipher-Raises-%2453M-to-Rebuild-Data-Infrastructure-for-Agents-by-Agents",
+        "https://zipher.ai/about/",
+        "https://zipher.ai"
+      ],
+      "notes": "HQ caveat: company about page and press release say headquartered in New York, but most staff are in Israel and LinkedIn lists Tel Aviv; verify before featuring. $53M is seed+A combined.",
+      "status": "active",
+      "added": "2026-12-01",
+      "last_verified": "2026-12-01"
+    }
+  ]
+}

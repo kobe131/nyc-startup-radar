@@ -63,7 +63,7 @@ A push to `main` runs [`.github/workflows/deploy.yml`](.github/workflows/deploy.
       "sources": ["https://…"],           // every URL used for this entry
       "notes": null,
       "status": "active",                 // active | retired (retired entries are hidden)
-      "added": "2026-12-01",              // drives the "New" badge (7 days)
+      "added": "2026-12-01",              // drives the "New" badge (added in the last 7 days, after the launch batch)
       "last_verified": "2026-12-01"       // last time someone re-checked the entry
     }
   ]
