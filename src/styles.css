@@ -13,7 +13,7 @@ h1{font-size:clamp(26px,4vw,40px);line-height:1.15;margin:12px 0 8px;letter-spac
 .stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;min-width:120px}
 .stat b{display:block;font-size:22px}
 .stat span{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
-.controls{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:1fr repeat(3,minmax(140px,190px)) auto;gap:10px;padding:16px 0;background:var(--bg)}
+.controls{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:1fr repeat(3,minmax(140px,190px)) auto auto auto;align-items:center;gap:10px;padding:16px 0;background:var(--bg)}
 @media (max-width:860px){.controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.controls input{grid-column:1/-1}.controls>*{min-width:0}.stat{min-width:0;flex:1 1 40%}.grid{grid-template-columns:1fr}}
 input,select,button{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:9px 12px}
 input:focus,select:focus{outline:2px solid color-mix(in srgb,var(--accent) 50%,transparent);outline-offset:1px}
@@ -53,3 +53,36 @@ th{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mute
 td.num{white-space:nowrap}
 .tablewrap{grid-column:1/-1;overflow-x:auto}
 .foot{color:var(--muted);font-size:13px;padding-bottom:40px;border-top:1px solid var(--line);padding-top:18px}
+.tabs{display:flex;gap:6px;margin-top:14px}
+.tab{padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--muted);text-decoration:none;font-weight:600;font-size:14px}
+.tab:hover{color:var(--text)}
+.tab.active{background:var(--accent);color:#04120c;border-color:transparent}
+.check{display:flex;align-items:center;gap:6px;white-space:nowrap;font-size:14px;color:var(--text);cursor:pointer}
+.check input{width:16px;height:16px;padding:0;accent-color:var(--accent)}
+.chip.hiring{background:color-mix(in srgb,var(--accent2) 18%,transparent);color:var(--accent2);border-color:color-mix(in srgb,var(--accent2) 40%,var(--line));font-weight:600}
+.chip.mba{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 40%,var(--line));font-weight:600}
+.people{font-size:13px;color:var(--text);position:relative;z-index:2}
+.people .lbl,.jobs .asof{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em;margin-right:4px}
+.person{color:var(--accent2);font-size:13px}
+.extra{color:var(--muted);font-size:11px}
+.jobs{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;border-top:1px solid var(--line);padding-top:10px;font-size:13px;position:relative;z-index:2}
+.jobs-actions{display:flex;align-items:center;gap:10px;flex:none;flex-wrap:wrap;justify-content:flex-end}
+.fit{margin-top:4px;color:var(--muted);font-size:12px}
+.btn{display:inline-block;padding:6px 14px;border-radius:10px;background:var(--accent);color:#04120c;font-weight:650;font-size:13px;text-decoration:none;position:relative;z-index:2}
+.btn:hover{filter:brightness(1.1)}
+@media (max-width:860px){.controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.controls .check{grid-column:auto}}
+.vc-controls{grid-template-columns:1fr repeat(4,minmax(130px,170px)) auto}
+.vc-metrics{grid-template-columns:repeat(3,1fr)}
+.card.vc.nyc{border-color:color-mix(in srgb,var(--accent) 60%,var(--line));box-shadow:0 0 0 1px color-mix(in srgb,var(--accent) 35%,transparent)}
+.chip.nyc{background:var(--accent);color:#04120c;border-color:transparent;font-weight:700}
+.plist{list-style:none;margin:0;padding:0;display:grid;gap:4px;font-size:13px;position:relative;z-index:2}
+.plist .role{color:var(--muted)}
+.asof{color:var(--muted);font-size:12px}
+.vc .lbl{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em;margin-right:4px}
+.jobs .lbl{color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.06em;margin-right:4px}
+@media (max-width:860px){.vc-controls{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.chip.nyc.reported{background:color-mix(in srgb,var(--accent) 18%,transparent);color:var(--accent);border:1px dashed var(--accent)}
+.more{font-size:12px;color:var(--muted);position:relative;z-index:2}
+.more summary{cursor:pointer;color:var(--accent2);width:max-content}
+.more[open]{background:var(--panel2);border-radius:8px;padding:6px 8px}
+.vc .vp{font-size:14px}

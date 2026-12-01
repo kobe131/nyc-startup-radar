@@ -38,10 +38,45 @@
         "https://www.finsmes.com/2025/03/257-raises-9-2m-in-seed-funding.html",
         "https://www.linkedin.com/company/twofiftyseven"
       ],
-      "notes": "Headcount sources conflict.",
+      "notes": "Headcount sources conflict. | Workable board returns zero jobs as of today.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Scott Rosenberg",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/scottarosenberg",
+          "x": null,
+          "website": null,
+          "source": "https://257.co/"
+        },
+        {
+          "name": "Tal Chalozin",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://www.linkedin.com/in/talchalozin",
+          "x": null,
+          "website": null,
+          "source": "https://257.co/"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/twofiftyseven",
+        "source": "https://www.linkedin.com/company/twofiftyseven",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://apply.workable.com/257/",
+        "platform": "workable",
+        "open_roles": 0,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://apply.workable.com/api/v1/widget/accounts/257"
+      }
     },
     {
       "id": "adaptive",
@@ -81,10 +116,54 @@
         "https://www.adaptive.build/careers",
         "https://www.linkedin.com/company/adaptiverealestate"
       ],
-      "notes": "Offices in NYC and Boston, in person Monday-Thursday. 750+ construction customers. Founding year conflicts (2021 or 2022).",
+      "notes": "Offices in NYC and Boston, in person Monday-Thursday. 750+ construction customers. Founding year conflicts (2021 or 2022). | Board page header said 8 open; one search snippet said 9. Most roles are Boston-based; PM and engineering in NYC.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Matt Calvano",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/mattcalvano",
+          "x": null,
+          "website": null,
+          "source": "https://www.adaptive.build/podcast"
+        },
+        {
+          "name": "Henry Bradlow",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.linkedin.com/posts/proptechbuzz_constructiontech-ai-fintech-activity-7507775726952161282-uWuN"
+        }
+      ],
+      "contact": {
+        "type": "page",
+        "label": "Contact page",
+        "value": null,
+        "url": "https://www.adaptive.build/contact",
+        "source": "https://www.adaptive.build/contact",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/Adaptive",
+        "platform": "ashby",
+        "open_roles": 8,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Product Manager",
+            "url": "https://jobs.ashbyhq.com/Adaptive"
+          },
+          {
+            "title": "Business Development Representative (BDR)",
+            "url": "https://jobs.ashbyhq.com/Adaptive"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/Adaptive"
+      }
     },
     {
       "id": "advocate",
@@ -117,10 +196,45 @@
         "https://www.prnewswire.com/news-releases/advocate-technologies-emerges-from-stealth-with-commercial-insurance-industrys-first-standardized-pricing-and-coverage-benchmarks-302841706.html",
         "https://www.advocate.app"
       ],
-      "notes": "Backers named: Vestigo Ventures, Brewer Lane, MetaProp. The source names no lead, so lead is null. Legal name Advocate Technologies.",
+      "notes": "Backers named: Vestigo Ventures, Brewer Lane, MetaProp. The source names no lead, so lead is null. Legal name Advocate Technologies. | Open roles are engineering plus an Athens-based Insurance Consultant; none NYC business roles. Founder sources are third-party (review site).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Ashwin Agarwal",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/ashwinagarwal",
+          "x": null,
+          "website": null,
+          "source": "https://insuranceagencytools.com/advocate-sales-and-renewals/"
+        },
+        {
+          "name": "Dimitris Psaropoulos",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://insuranceagencytools.com/advocate-sales-and-renewals/"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://linkedin.com/company/advocate-technologies",
+        "source": "https://linkedin.com/company/advocate-technologies",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://ats.rippling.com/advocate-technologies-inc/jobs",
+        "platform": "rippling",
+        "open_roles": 4,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://ats.rippling.com/advocate-technologies-inc/jobs"
+      }
     },
     {
       "id": "affiniti",
@@ -152,10 +266,54 @@
         "https://techcrunch.com/2025/05/20/affinitis-20-and-22-year-old-founders-raise-17m-led-by-signalfire-just-6-months-after-an-11m-seed/",
         "https://www.affiniti.ai"
       ],
-      "notes": "Raised an $11M seed six months before this round. A Dec 23, 2025 Newswire release datelined New York announced HSBC growth financing (debt, not a priced round).",
+      "notes": "Raised an $11M seed six months before this round. A Dec 23, 2025 Newswire release datelined New York announced HSBC growth financing (debt, not a priced round). | Seed homepage affiniti.ai is an unrelated UK therapy-AI company; the fintech is affiniti.com. Careers page lists NYC on-site roles but headings vs. titles are ambiguous, so the count is left null.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Aaron Bai",
+          "title": "Co-Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/aaronybai",
+          "x": null,
+          "website": null,
+          "source": "https://power100.io/affiniti-ceo-aaron-bai-unveils-americas-financial-operating-system-to-power-the-american-dream-for-independent-businesses/"
+        },
+        {
+          "name": "Sahil Phadnis",
+          "title": "Co-Founder & President",
+          "linkedin": "https://www.linkedin.com/in/sahil-phadnis/",
+          "x": null,
+          "website": null,
+          "source": "https://power100.io/affiniti-ceo-aaron-bai-unveils-americas-financial-operating-system-to-power-the-american-dream-for-independent-businesses/"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/affiniti-finance",
+        "source": "https://www.linkedin.com/company/affiniti-finance",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.affiniti.com/careers",
+        "platform": "company",
+        "open_roles": null,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Compliance & Legal Operations Analyst",
+            "url": "https://www.affiniti.com/careers"
+          },
+          {
+            "title": "Operations",
+            "url": "https://www.affiniti.com/careers"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://www.affiniti.com/careers"
+      }
     },
     {
       "id": "agentio",
@@ -195,10 +353,58 @@
         "https://www.builtinnyc.com/company/agentio/offices",
         "https://www.linkedin.com/posts/agentio-hq_were-hiring-50-nyc-based-sellers-and-activity-7456009493445832704-wjne"
       ],
-      "notes": "$340M valuation at the Series B. Planned to grow from 35 to 100+ people in 2026 and was hiring 50+ NYC sellers (May 2026).",
+      "notes": "$340M valuation at the Series B. Planned to grow from 35 to 100+ people in 2026 and was hiring 50+ NYC sellers (May 2026). | 30 of 31 roles are NYC on-site.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Arthur Leopold",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/arthurleopold",
+          "x": null,
+          "website": null,
+          "source": "https://www.linkedin.com/in/arthurleopold"
+        },
+        {
+          "name": "Jonathan Meyers",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://www.linkedin.com/in/jonathan-meyers-075a7725",
+          "x": null,
+          "website": null,
+          "source": "https://www.linkedin.com/in/jonathan-meyers-075a7725"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Agentio LinkedIn page",
+        "value": null,
+        "url": "https://www.linkedin.com/company/agentio-hq",
+        "source": "https://www.linkedin.com/company/agentio-hq",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/agentio",
+        "platform": "ashby",
+        "open_roles": 31,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Growth Marketing Lead",
+            "url": "https://jobs.ashbyhq.com/agentio/0b7e543e-4d12-4f1c-b603-8bf0c44b927d"
+          },
+          {
+            "title": "Head of Creator Growth",
+            "url": "https://jobs.ashbyhq.com/agentio"
+          },
+          {
+            "title": "Creator Partnerships Intern",
+            "url": "https://jobs.ashbyhq.com/agentio"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/agentio"
+      }
     },
     {
       "id": "alterra-labs",
@@ -232,10 +438,42 @@
         "https://www.alterralabs.com/about",
         "https://www.linkedin.com/company/alterra-labs"
       ],
-      "notes": "Founded 2025 per a LinkedIn post snippet; the 75+ figure includes clinicians, so it may include contributors.",
+      "notes": "Founded 2025 per a LinkedIn post snippet; the 75+ figure includes clinicians, so it may include contributors. | Founder title 'Co-founder' not explicitly confirmed; source shows CEO. Other roles are clinical/research.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Akash Kapoor",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.linkedin.com/company/alterra-labs"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Partnerships email",
+        "value": "partnerships@alterralabs.com",
+        "url": "https://www.alterralabs.com/",
+        "source": "https://www.alterralabs.com/",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/Alterra-Labs",
+        "platform": "ashby",
+        "open_roles": 7,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "General Interest (Non-Technical)",
+            "url": "https://jobs.ashbyhq.com/Alterra-Labs/ffa6fe62-2170-4f12-9235-a539e374338d"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/Alterra-Labs"
+      }
     },
     {
       "id": "altro-health",
@@ -268,10 +506,37 @@
         "https://altrohealth.com/news/altro-health-raises-7m-to-build-the-clinical-infrastructure-behind-the-longevity-boom",
         "https://www.linkedin.com/company/altro-health"
       ],
-      "notes": "Press release dateline New York, NY. Hiring per a founder LinkedIn post snippet.",
+      "notes": "Press release dateline New York, NY. Hiring per a founder LinkedIn post snippet. | Team page calls COO Jennifer Arnold and CTO Nick Foden operators; not confirmed as founders so omitted. Only open role is a contract Field Brand Ambassador.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Andrea Corleto",
+          "title": "Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/andreagcorleto",
+          "x": null,
+          "website": null,
+          "source": "https://altrohealth.com/team"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General",
+        "value": "hello@altrohealth.com",
+        "url": "https://altrohealth.com/contact",
+        "source": "https://altrohealth.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://apply.workable.com/altro/",
+        "platform": "workable",
+        "open_roles": 1,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://apply.workable.com/altro/"
+      }
     },
     {
       "id": "antioch",
@@ -312,10 +577,74 @@
         "https://pitchbook.com/profiles/company/1078708-42",
         "https://antioch.com"
       ],
-      "notes": "Physical-AI dev tooling; robotics-adjacent.",
+      "notes": "Physical-AI dev tooling; robotics-adjacent. | CEO sources conflict (citybiz says Langshur; Preqin says Mellsop); Colton Swingle also named as co-founder by some sources.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Alex Langshur",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.citybiz.co/article/780688/mac-venture-capital-joins-4-25m-pre-seed-round-for-antioch/"
+        },
+        {
+          "name": "Harry Mellsop",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": "https://harrymellsop.com/",
+          "source": "https://greylock.com/portfolio/antioch/"
+        },
+        {
+          "name": "Michael Calvey",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://greylock.com/portfolio/antioch/"
+        },
+        {
+          "name": "Collin Schlager",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://greylock.com/portfolio/antioch/"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Talent / careers email",
+        "value": "talent@antioch.com",
+        "url": "mailto:talent@antioch.com",
+        "source": "https://antioch.com/careers",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://antioch.com/careers",
+        "platform": "company",
+        "open_roles": 11,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Deployment Strategist",
+            "url": "https://antioch.com/apply/deployment-strategist"
+          },
+          {
+            "title": "Member of Operational Staff",
+            "url": "https://antioch.com/apply/member-of-operational-staff"
+          },
+          {
+            "title": "Operations Associate, Office & Executive Support",
+            "url": "https://antioch.com/apply/operations-associate-office-executive-support"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://antioch.com/careers"
+      }
     },
     {
       "id": "asymptote-labs",
@@ -348,10 +677,38 @@
         "https://www.thesaasnews.com/news/asymptote-labs-raises-5-5m-seed/",
         "https://www.asymptotelabs.ai"
       ],
-      "notes": "Agent governance/observability; adjacent to security but positioned as runtime infrastructure.",
+      "notes": "Agent governance/observability; adjacent to security but positioned as runtime infrastructure. | Roles: Founding DevRel Lead, Founding Engineer x2, Founding Security Researcher Lead; team of ~4.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Justin D'Souza",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.asymptotelabs.ai/blog/asymptote-labs-raises-5-5m-seed-round"
+        },
+        {
+          "name": "Shukan Shah",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.asymptotelabs.ai/blog/asymptote-labs-raises-5-5m-seed-round"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/asymptotelabs",
+        "platform": "ashby",
+        "open_roles": 4,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/asymptotelabs"
+      }
     },
     {
       "id": "avoca",
@@ -389,7 +746,51 @@
       "notes": "Series B amount not separately disclosed; 'more than $125M' is total across Seed, A and B at $1B valuation (total_raised is a floor). HQ New York City with Santa Barbara office.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Apurva Shrivastava",
+          "title": "Co-founder & Co-CEO",
+          "linkedin": "https://linkedin.com/in/apurva-shrivastava-138b19a0",
+          "x": null,
+          "website": null,
+          "source": "https://www.avoca.ai/blog/avoca-raises-125m-series-b-1b-valuation"
+        },
+        {
+          "name": "Tyson Chen",
+          "title": "Co-founder & Co-CEO",
+          "linkedin": "https://www.linkedin.com/in/tysonchen17",
+          "x": null,
+          "website": null,
+          "source": "https://www.avoca.ai/blog/avoca-raises-125m-series-b-1b-valuation"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Hello email",
+        "value": "hello@avoca.ai",
+        "url": null,
+        "source": "https://www.avoca.ai",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/avoca",
+        "platform": "ashby",
+        "open_roles": 10,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Implementation Manager",
+            "url": "https://jobs.ashbyhq.com/avoca/51481d40-e339-47de-9d6d-4927397b41bb"
+          },
+          {
+            "title": "Agent Product Manager",
+            "url": "https://jobs.ashbyhq.com/avoca/260e5ea9-87c2-4261-9fea-301f46578173"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/avoca"
+      }
     },
     {
       "id": "axle",
@@ -424,10 +825,54 @@
         "https://www.axle.insure",
         "https://www.linkedin.com/company/axle-labs"
       ],
-      "notes": "Press release is datelined New York, but Hypepotamus covers its Atlanta team and plan to double headcount, so confirm NYC HQ.",
+      "notes": "Press release is datelined New York, but Hypepotamus covers its Atlanta team and plan to double headcount, so confirm NYC HQ. | YC listing shows additional roles (e.g. Marketing Lead, Deployment Strategist) not on Ashby board at fetch time.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Cameron Duncan",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/cam-duncan",
+          "x": null,
+          "website": null,
+          "source": "https://linkedin.com/in/cam-duncan"
+        },
+        {
+          "name": "Armaan Sikand",
+          "title": "Co-founder & COO",
+          "linkedin": "https://linkedin.com/in/armaan-sikand",
+          "x": null,
+          "website": null,
+          "source": "https://linkedin.com/in/armaan-sikand"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Axle LinkedIn page",
+        "value": null,
+        "url": "https://www.linkedin.com/company/axle-labs",
+        "source": "https://linkedin.com/in/cam-duncan",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/axleinsure",
+        "platform": "ashby",
+        "open_roles": 7,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Operations Manager",
+            "url": "https://jobs.ashbyhq.com/axleinsure"
+          },
+          {
+            "title": "Implementation Specialist",
+            "url": "https://jobs.ashbyhq.com/axleinsure"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/axleinsure"
+      }
     },
     {
       "id": "baba",
@@ -460,10 +905,46 @@
         "https://www.citybiz.co/article/921569/baba-raises-40-million-series-a-to-expand-ai-powered-medicare-care-coordination/",
         "https://healthandtechnow.com/articles/baba-40m-series-a-medicare-care-navigation/"
       ],
-      "notes": null,
+      "notes": "Most open roles are contract clinical.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Connor Sweeney",
+          "title": "Founder",
+          "linkedin": "https://linkedin.com/in/connorjsweeney",
+          "x": null,
+          "website": null,
+          "source": "https://www.generalcatalyst.com/stories/seeding-the-future-with-baba"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/callbaba",
+        "source": "https://www.linkedin.com/company/callbaba",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/baba/",
+        "platform": "ashby",
+        "open_roles": 12,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Head of Finance & Revenue Operations",
+            "url": "https://jobs.ashbyhq.com/baba/82c4da6f-055a-42b8-b9e0-5622c39723df"
+          },
+          {
+            "title": "RCM Lead",
+            "url": "https://jobs.ashbyhq.com/baba/14ab0e6c-2460-4661-867d-883019f14de8"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/baba/"
+      }
     },
     {
       "id": "biotia",
@@ -502,10 +983,45 @@
         "https://www.alleywatch.com/2026/10/biotia-infectious-disease-diagnostics-uti-testing-clinical-metagenomics-niamh-ohara/",
         "https://www.linkedin.com/company/biotia"
       ],
-      "notes": "Oversubscribed extension to its Series A; lead not seen.",
+      "notes": "Oversubscribed extension to its Series A; lead not seen. | Two open lab roles (a third supervisor role marked closed); all clinical lab in Long Island City.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Niamh O'Hara, PhD",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://biotia.io/about"
+        },
+        {
+          "name": "Christopher Mason, PhD",
+          "title": "Co-founder & Global Director",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://biotia.io/about"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General",
+        "value": "info@biotia.io",
+        "url": "https://biotia.io/contact",
+        "source": "https://biotia.io/contact",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://biotia.io/careers",
+        "platform": "company",
+        "open_roles": 2,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://biotia.io/careers"
+      }
     },
     {
       "id": "blockworks",
@@ -538,10 +1054,50 @@
         "https://linkedin.com/company/the-blockworks-group",
         "https://blockworks.com"
       ],
-      "notes": "Amount undisclosed. Series A led by ParaFi and Reciprocal Ventures at a $192M valuation. Founded 2017, so only borderline startup-scale. blockworks.co redirects to blockworks.com.",
+      "notes": "Amount undisclosed. Series A led by ParaFi and Reciprocal Ventures at a $192M valuation. Founded 2017, so only borderline startup-scale. blockworks.co redirects to blockworks.com. | Role list read from search-result snapshot of the Ashby board (live page JS-rendered); sales-oriented roles only.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Jason Yanowitz",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": "https://x.com/JasonYanowitz",
+          "website": "https://www.yanowitzjason.com/",
+          "source": "https://blockworks.com/our-journey"
+        },
+        {
+          "name": "Michael Ippolito",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": "https://x.com/MikeIppolito_",
+          "website": null,
+          "source": "https://blockworks.com/our-journey"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/the-blockworks-group",
+        "source": "https://blockworks.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/blockworks",
+        "platform": "ashby",
+        "open_roles": 4,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Business Development Representative",
+            "url": "https://jobs.ashbyhq.com/blockworks"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/blockworks"
+      }
     },
     {
       "id": "boomeranghr",
@@ -575,10 +1131,61 @@
         "https://dealroom.co/news/150655-boomeranghr-lands-13-million-to-turn-ex-employees-into-a-hiring-pipeline/",
         "https://www.alleywatch.com/2026/09/the-alleywatch-startup-daily-funding-report-9-15-2026/"
       ],
-      "notes": "Dealroom describes it as New York-based.",
+      "notes": "Dealroom describes it as New York-based. | Wellfound lists 5 jobs; the 4 I could read are Toronto-based engineering/solutions roles; 5th not confirmed.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Jeff Wald",
+          "title": "Founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://boomeranghr.com/company"
+        },
+        {
+          "name": "Kanish Raajkumar",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://boomeranghr.com/company"
+        },
+        {
+          "name": "Andrei Tulai",
+          "title": "Co-founder & VP of Engineering",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://boomeranghr.com/company"
+        },
+        {
+          "name": "Mallory Meiser",
+          "title": "Co-founder & COO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://boomeranghr.com/company"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Contact page",
+        "value": null,
+        "url": "https://boomeranghr.com/contact",
+        "source": "https://boomeranghr.com/company",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://wellfound.com/company/boomeranghr/jobs",
+        "platform": "wellfound",
+        "open_roles": 5,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://wellfound.com/company/boomeranghr"
+      }
     },
     {
       "id": "brellium",
@@ -618,10 +1225,62 @@
         "https://www.linkedin.com/company/brellium",
         "https://www.brellium.com/about"
       ],
-      "notes": "Release says 'venture funding'; stage not stated, so 'Series A' is unverified.",
+      "notes": "Release says 'venture funding'; stage not stated, so 'Series A' is unverified. | Founder titles/LinkedIn taken from search snippets; About page names roles without names in extracted text.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Zach Rosen",
+          "title": "Co-Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/zach-rosen",
+          "x": null,
+          "website": null,
+          "source": "https://www.brellium.com/about"
+        },
+        {
+          "name": "Henry Kasa",
+          "title": "Co-Founder & CTO",
+          "linkedin": "https://www.linkedin.com/in/henry-kasa-1889561b6",
+          "x": null,
+          "website": null,
+          "source": "https://www.brellium.com/about"
+        },
+        {
+          "name": "Max Katzman",
+          "title": "Co-Founder",
+          "linkedin": "https://www.linkedin.com/in/max-katzman",
+          "x": null,
+          "website": null,
+          "source": "https://www.brellium.com/about"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/brellium",
+        "source": "https://www.linkedin.com/company/brellium",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/brellium",
+        "platform": "ashby",
+        "open_roles": 6,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Customer Success Manager, Enterprise Accounts",
+            "url": "https://jobs.ashbyhq.com/brellium"
+          },
+          {
+            "title": "Senior Product Manager, Enterprise",
+            "url": "https://jobs.ashbyhq.com/brellium"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/brellium"
+      }
     },
     {
       "id": "cadence",
@@ -660,10 +1319,42 @@
         "https://www.citybiz.co/article/864878/cadence-raises-100m-series-c-led-by-spark-capital-to-automate-chronic-care/",
         "https://www.linkedin.com/company/cadencerpm"
       ],
-      "notes": "Larger than typical 0-to-1 target; Series C.",
+      "notes": "Larger than typical 0-to-1 target; Series C. | Count is the Business & Technology board only; Care Delivery (clinical) has ~23 more roles. Roles are mostly remote.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Chris Altchek",
+          "title": "Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/chrisaltchek",
+          "x": null,
+          "website": null,
+          "source": "https://www.cadence.care/about/"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Partnership contact form",
+        "value": null,
+        "url": "https://cadencerpm.typeform.com/contact?typeform-source=www.cadence.care",
+        "source": "https://www.cadence.care",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.cadence.care/open-roles/business-and-tech",
+        "platform": "company",
+        "open_roles": 11,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Growth Marketing Intern",
+            "url": "https://www.cadence.care/open-roles/business-and-tech"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://www.cadence.care/open-roles/business-and-tech"
+      }
     },
     {
       "id": "capezero",
@@ -696,10 +1387,45 @@
         "https://www.businesswire.com/news/home/20250123774487/en/CapeZero-Raises-$2.6M-to-Transform-Complex-Clean-Energy-Project-Finance-with-Innovative-Software-Platform",
         "https://www.linkedin.com/company/capezero"
       ],
-      "notes": "Round stage and lead not seen; 'Seed' is an assumption. Release dateline Brooklyn.",
+      "notes": "Round stage and lead not seen; 'Seed' is an assumption. Release dateline Brooklyn. | Careers links to Workable board; a search snippet said no openings, not verified.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Manish Hebbar",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/mmh78",
+          "x": null,
+          "website": null,
+          "source": "https://www.capezero.com/about-us"
+        },
+        {
+          "name": "Sumit Chachra",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://linkedin.com/in/chachra",
+          "x": null,
+          "website": null,
+          "source": "https://www.crunchbase.com/organization/capezero"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/capezero",
+        "source": "https://www.linkedin.com/company/capezero",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.capezero.com/careers",
+        "platform": "workable",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://www.capezero.com/careers"
+      }
     },
     {
       "id": "cara",
@@ -732,10 +1458,66 @@
         "https://www.linkedin.com/company/caraai/",
         "https://www.getcara.ai"
       ],
-      "notes": "Reports seven-figure ARR within seven months of launch (press release).",
+      "notes": "Reports seven-figure ARR within seven months of launch (press release). | Roles are full-time; no internship listed.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Vic Yeh",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/vicyeh",
+          "x": null,
+          "website": null,
+          "source": "https://sriramkrishnan.substack.com/p/cara"
+        },
+        {
+          "name": "Nikhil Kansal",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://sriramkrishnan.substack.com/p/cara"
+        },
+        {
+          "name": "Jonathan Patel",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://sriramkrishnan.substack.com/p/cara"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/caraai/",
+        "source": "https://www.getcara.ai/",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/cara-ai",
+        "platform": "ashby",
+        "open_roles": 9,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Business and Revenue Operations",
+            "url": "https://jobs.ashbyhq.com/cara-ai/16593860-18e7-43ec-9d5e-fb5457030285"
+          },
+          {
+            "title": "Marketing (Founding Marketing)",
+            "url": "https://jobs.ashbyhq.com/cara-ai/49479cb8-61b6-4529-b552-3b81c05d5ca0"
+          },
+          {
+            "title": "Customer Success",
+            "url": "https://jobs.ashbyhq.com/cara-ai/5caa95d9-e3f1-4da4-bde1-bd3a2d851a45"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/cara-ai"
+      }
     },
     {
       "id": "carbonai",
@@ -775,10 +1557,38 @@
         "https://www.businesswire.com/news/home/20261015411340/en/CarbonAI-Raises-%2412M-to-Bring-AI-Agents-to-Commercial-Real-Estate-Lending",
         "https://linkedin.com/company/carboncre"
       ],
-      "notes": "Stage is undisclosed; the $12M is described as total funding. Repeat founders who sold Nativ to Built. Seven-figure ARR within six months. Overlaps with fintech.",
+      "notes": "Stage is undisclosed; the $12M is described as total funding. Repeat founders who sold Nativ to Built. Seven-figure ARR within six months. Overlaps with fintech. | No careers page on company site (404). Third-party tracker lists 3 engineering/implementation roles, not an official board.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Jeff Saul",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://carboncre.ai/about"
+        },
+        {
+          "name": "Josh Kaufman",
+          "title": "Co-founder & COO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://carboncre.ai/about"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://carboncre.ai"
+      }
     },
     {
       "id": "chamelio",
@@ -813,10 +1623,62 @@
         "https://pitchbook.com/profiles/company/720223-84",
         "https://app.dealroom.co/companies/chamelio"
       ],
-      "notes": "Press release dateline New York; Dealroom lists HQ New York City. ARR grew 4x in five months since seed (company claim).",
+      "notes": "Press release dateline New York; Dealroom lists HQ New York City. ARR grew 4x in five months since seed (company claim). | Most roles are Tel Aviv; business roles are senior and US-remote, no NYC office role or internship listed.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Alex Zilberman",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.prnewswire.com/news-releases/chamelio-raises-26m-series-a-to-replace-legacy-clm-with-ai-native-in-house-legal-operations-302886011.html"
+        },
+        {
+          "name": "Gil Banyas",
+          "title": "Co-founder & COO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.prnewswire.com/news-releases/chamelio-raises-26m-series-a-to-replace-legacy-clm-with-ai-native-in-house-legal-operations-302886011.html"
+        },
+        {
+          "name": "Gal Lellouche",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.prnewswire.com/news-releases/chamelio-raises-26m-series-a-to-replace-legacy-clm-with-ai-native-in-house-legal-operations-302886011.html"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://linkedin.com/company/chamelio",
+        "source": "https://linkedin.com/company/chamelio",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/chamelio",
+        "platform": "ashby",
+        "open_roles": 16,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Head of Channel Partnerships (US, remote)",
+            "url": "https://jobs.ashbyhq.com/chamelio/d787f9c5-5713-476e-b66c-f847408564f2"
+          },
+          {
+            "title": "Head of Demand Gen (US, remote)",
+            "url": "https://jobs.ashbyhq.com/chamelio/79d90587-a1d5-4380-88cb-c2b3d51a172f"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/chamelio"
+      }
     },
     {
       "id": "codex",
@@ -857,10 +1719,62 @@
         "https://vcnewsdaily.com/codex/venture-capital-funding/tmrvfvjpvf",
         "https://fortune.com/2026/11/17/pantera-backed-codex-30-million-asia-global-markets-stablecoins/"
       ],
-      "notes": "HQ caveat: LinkedIn says New York and VC News Daily says Brooklyn, but Fortune calls it Delaware-based (incorporation). Confirm NYC HQ before relying on it. Valued at $130M post-money.",
+      "notes": "HQ caveat: LinkedIn says New York and VC News Daily says Brooklyn, but Fortune calls it Delaware-based (incorporation). Confirm NYC HQ before relying on it. Valued at $130M post-money. | Board mostly senior/remote roles.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Haonan Li",
+          "title": "Co-Founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://codex.xyz/about"
+        },
+        {
+          "name": "Momo Ong",
+          "title": "Co-Founder",
+          "linkedin": "https://www.linkedin.com/in/momoong",
+          "x": null,
+          "website": null,
+          "source": "https://codex.xyz/about"
+        },
+        {
+          "name": "Victor Yaw",
+          "title": "Co-Founder",
+          "linkedin": "https://www.linkedin.com/in/victoryaw",
+          "x": null,
+          "website": null,
+          "source": "https://codex.xyz/about"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Contact email",
+        "value": "contact@codex.xyz",
+        "url": null,
+        "source": "https://codex.xyz",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/codex",
+        "platform": "ashby",
+        "open_roles": 6,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Senior Product Manager",
+            "url": "https://jobs.ashbyhq.com/codex"
+          },
+          {
+            "title": "Sales Lead, Latin America",
+            "url": "https://jobs.ashbyhq.com/codex"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/codex"
+      }
     },
     {
       "id": "confido-health",
@@ -893,10 +1807,45 @@
         "https://healthtechnologynet.com/2026/10/14/confido-health-expands-agentic-operating-platform-to-move-healthcare-from-systems-of-record-to-systems-of-action/",
         "https://www.linkedin.com/company/confido-health"
       ],
-      "notes": "Round is a $12.5M extension bringing total Series A to $22.5M; total raised not stated.",
+      "notes": "Round is a $12.5M extension bringing total Series A to $22.5M; total raised not stated. | Careers page loaded but roles not readable. Note jobs.ashbyhq.com/confido belongs to a different company (Confido CPG).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Chetan Reddy",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/mchetanreddy500",
+          "x": null,
+          "website": null,
+          "source": "https://www.together.fund/portfolio/confido"
+        },
+        {
+          "name": "Vichar Shroff",
+          "title": "Co-founder & CPO",
+          "linkedin": "https://linkedin.com/in/vichar-shroff",
+          "x": null,
+          "website": null,
+          "source": "https://www.together.fund/portfolio/confido"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Confido Health LinkedIn page",
+        "value": null,
+        "url": "https://www.linkedin.com/company/confido-health",
+        "source": "https://linkedin.com/in/mchetanreddy500",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.confido.health/careers",
+        "platform": "company",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://www.confido.health/careers"
+      }
     },
     {
       "id": "coral",
@@ -935,10 +1884,45 @@
         "https://www.startcoral.com/blog/coral-seed-funding-announcement",
         "https://www.linkedin.com/company/startcoral"
       ],
-      "notes": "HQ is Brooklyn per Tracxn snippet.",
+      "notes": "HQ is Brooklyn per Tracxn snippet. | No Coral (startcoral.com) careers page found; Samir's founder status inferred from CEO title.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Samir Pendse",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/samirpendse",
+          "x": null,
+          "website": null,
+          "source": "https://linkedin.com/in/samirpendse"
+        },
+        {
+          "name": "Nizar Dhamani",
+          "title": "Co-Founder & CTO",
+          "linkedin": "https://linkedin.com/in/nizardhamani",
+          "x": null,
+          "website": null,
+          "source": "https://linkedin.com/in/nizardhamani"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/startcoral",
+        "source": "https://www.linkedin.com/company/startcoral",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": null
+      }
     },
     {
       "id": "cowboy",
@@ -972,10 +1956,30 @@
         "https://www.linkedin.com/company/cowboylabs",
         "https://cowboy.inc"
       ],
-      "notes": "Exact announcement day not confirmed (Nov 2026); investors include Nebular, Compound, Semantic Ventures, Anagram; crypto-adjacent agent use cases.",
+      "notes": "Exact announcement day not confirmed (Nov 2026); investors include Nebular, Compound, Semantic Ventures, Anagram; crypto-adjacent agent use cases. | No careers page found on cowboy.inc. Note cowboy.com is an unrelated company.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Chad DePue",
+          "title": "Founder & CEO",
+          "linkedin": "https://linkedin.com/in/depue",
+          "x": null,
+          "website": "https://depue.net/bio/",
+          "source": "https://finance.yahoo.com/technology/ai/articles/cowboy-raises-5-million-seed-170000331.html"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://cowboy.inc"
+      }
     },
     {
       "id": "crew-carbon",
@@ -1015,10 +2019,50 @@
         "https://linkedin.com/company/crew-carbon",
         "https://apventures.com/news/ap-ventures-invests-in-wastewater-driven-carbon-removal-company-crew-carbon"
       ],
-      "notes": "$25M includes $19M equity and $6M grants/non-dilutive. Release dateline Brooklyn; one aggregator lists Hamden, CT, so confirm HQ.",
+      "notes": "$25M includes $19M equity and $6M grants/non-dilutive. Release dateline Brooklyn; one aggregator lists Hamden, CT, so confirm HQ. | Count includes a General Application slot. Other roles are engineering/lab.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Joachim Katchinoff",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://crewcarbon.com/team/"
+        },
+        {
+          "name": "Noah Planavsky",
+          "title": "Co-founder & Scientific Advisor",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://crewcarbon.com/team/"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General email",
+        "value": "hello@crewcarbon.com",
+        "url": "mailto:hello@crewcarbon.com",
+        "source": "https://crewcarbon.com/team/",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/crewcarbon",
+        "platform": "ashby",
+        "open_roles": 6,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Talent & People Lead",
+            "url": "https://jobs.ashbyhq.com/crewcarbon"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/crewcarbon"
+      }
     },
     {
       "id": "cubby",
@@ -1060,7 +2104,48 @@
       "notes": "Founding year: the CEO told AlleyWatch 2022, while LinkedIn says 2021. Headcount roughly doubled YoY.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Matt Engfer",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/matthewengfer",
+          "x": null,
+          "website": null,
+          "source": "https://www.cubbystorage.com/careers"
+        },
+        {
+          "name": "Adam Fleming",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.cubbystorage.com/careers"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://www.cubbystorage.com/careers",
+        "platform": "company",
+        "open_roles": 8,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Associate Product Manager (NYC)",
+            "url": "https://wellfound.com/recruit/jobs/5137717"
+          },
+          {
+            "title": "Partner Success Manager, Scale (NYC)",
+            "url": "https://wellfound.com/recruit/jobs/5035139"
+          },
+          {
+            "title": "Sales Development Representative (NYC)",
+            "url": "https://wellfound.com/l/2CB374"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://www.cubbystorage.com/careers"
+      }
     },
     {
       "id": "dandelion-health",
@@ -1099,10 +2184,58 @@
         "https://www.prweb.com/releases/dandelion-health-raises-14-million-series-a-to-advance-multimodal-clinical-ai-platform-for-life-sciences-and-ai-development-302762022.html",
         "https://www.linkedin.com/company/dandelion-health-ai"
       ],
-      "notes": "Press release dateline New York; PitchBook lists a Long Island address, so confirm NYC HQ.",
+      "notes": "Press release dateline New York; PitchBook lists a Long Island address, so confirm NYC HQ. | Both open roles are remote.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Elliott Green",
+          "title": "Co-Founder & CEO",
+          "linkedin": "https://linkedin.com/in/elliott-green-98433b2",
+          "x": null,
+          "website": null,
+          "source": "https://www.linkedin.com/pulse/people-behind-healthcare-innovation-interview-elliott-silberzahn-culte"
+        },
+        {
+          "name": "Ziad Obermeyer",
+          "title": "Co-Founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.linkedin.com/posts/elliott-green-98433b2_an-ecg-biomarker-for-sudden-cardiac-death-activity-7477178009620258816-cD2C"
+        },
+        {
+          "name": "Sendhil Mullainathan",
+          "title": "Co-Founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.linkedin.com/posts/elliott-green-98433b2_an-ecg-biomarker-for-sudden-cardiac-death-activity-7477178009620258816-cD2C"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Recruiting email",
+        "value": "recruiting@dandelionhealth.ai",
+        "url": null,
+        "source": "https://jobs.ashbyhq.com/dandelionhealth",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/dandelionhealth",
+        "platform": "ashby",
+        "open_roles": 2,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Manager, Network Strategy & Operations",
+            "url": "https://jobs.ashbyhq.com/dandelionhealth/0378ca8e-d889-441d-a925-aa0bea86c532"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/dandelionhealth"
+      }
     },
     {
       "id": "daptic",
@@ -1135,10 +2268,58 @@
         "https://www.daptic.com/resource/daptic-raises-22m-from-canvas-ventures-ia-ventures-8vc-and-others-to-bring-compliance-into-product-development/",
         "https://www.alleywatch.com/2026/10/the-alleywatch-startup-daily-funding-report-10-1-2026/"
       ],
-      "notes": "Press release dateline New York; company page lists New York (19 Fulton St.) and Tokyo offices. Series A amount per AlleyWatch; $22M is total raised per the press release title.",
+      "notes": "Press release dateline New York; company page lists New York (19 Fulton St.) and Tokyo offices. Series A amount per AlleyWatch; $22M is total raised per the press release title. | Platform is Dover. A third co-founder, Gabby Finear (COO), is named by aipressroom.com but not included.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Baptiste Bouvier",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/baptistebouvier",
+          "x": null,
+          "website": null,
+          "source": "https://yespress.io/daptic-formerly-diploai"
+        },
+        {
+          "name": "Hannah Collins",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://www.linkedin.com/in/hannah-collins-504b0213b",
+          "x": null,
+          "website": null,
+          "source": "https://yespress.io/daptic-formerly-diploai"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General inquiries",
+        "value": "contact@daptic.com",
+        "url": "https://www.daptic.com/company/",
+        "source": "https://www.daptic.com/company/",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://app.dover.com/jobs/daptic",
+        "platform": "other",
+        "open_roles": 16,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Business Operations",
+            "url": "https://jobs.dover.com/Daptic/d2535c1d-1a31-40ba-a842-b809d4f9996a?rs=76643084"
+          },
+          {
+            "title": "GTM Strategy and Operations",
+            "url": "https://jobs.dover.com/Daptic/78514028-39a4-407f-b70d-b3f53816d55a?rs=76643084"
+          },
+          {
+            "title": "Revenue Operations",
+            "url": "https://jobs.dover.com/Daptic/eb4ab35e-61ed-4b2b-b4ea-8c67a97c3f69?rs=76643084"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://app.dover.com/jobs/daptic"
+      }
     },
     {
       "id": "daytona",
@@ -1174,10 +2355,45 @@
         "https://aventure.vc/companies/daytona-new-york-city-ny-us/employees",
         "https://www.daytona.io"
       ],
-      "notes": "Series B at $1B valuation; also raised $24M Series A Feb 2026. Strong Series B-stage; one aggregator lists LinkedIn HQ as San Francisco, but Series A PR dateline and Tracxn/Aventure list New York.",
+      "notes": "Series B at $1B valuation; also raised $24M Series A Feb 2026. Strong Series B-stage; one aggregator lists LinkedIn HQ as San Francisco, but Series A PR dateline and Tracxn/Aventure list New York. | Careers page lists engineering roles; count not verified. HQ San Francisco per LinkedIn.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Ivan Burazin",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/ivanburazin",
+          "x": null,
+          "website": null,
+          "source": "https://www.daytona.io/about"
+        },
+        {
+          "name": "Vedran Jukic",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://linkedin.com/in/vedranjukic",
+          "x": null,
+          "website": null,
+          "source": "https://linkedin.com/in/vedranjukic"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://linkedin.com/company/daytonaio",
+        "source": "https://linkedin.com/company/daytonaio",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.daytona.io/careers",
+        "platform": "company",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://www.daytona.io/careers"
+      }
     },
     {
       "id": "destro-ai",
@@ -1212,10 +2428,58 @@
         "https://www.alleywatch.com/2026/09/the-alleywatch-startup-daily-funding-report-9-30-2026/",
         "https://www.crunchbase.com/organization/destro-ai"
       ],
-      "notes": "Crunchbase snippet lists Brooklyn, New York; PitchBook says founded 2024 vs AlleyWatch 2025.",
+      "notes": "Crunchbase snippet lists Brooklyn, New York; PitchBook says founded 2024 vs AlleyWatch 2025. | Applications run through a Breezy board (destro-ai.breezy.hr); 10 listed on company careers page, 10 on Breezy.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Manthan Pawar",
+          "title": "Founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.destroai.com/about"
+        },
+        {
+          "name": "Soorya Narayanan",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.linkedin.com/posts/hustlefeed_manthan-pawar-didnt-start-destro-ai-because-activity-7512035928337739776-JjBe"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General",
+        "value": "info@destroai.com",
+        "url": "https://www.destroai.com/contact",
+        "source": "https://www.destroai.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.destroai.com/careers",
+        "platform": "company",
+        "open_roles": 10,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Business Operations Lead (New York)",
+            "url": "https://destro-ai.breezy.hr/"
+          },
+          {
+            "title": "Business Development Lead (New York)",
+            "url": "https://www.destroai.com/careers/business-development-lead-ny-2026"
+          },
+          {
+            "title": "Enterprise Sales Lead (New York)",
+            "url": "https://destro-ai.breezy.hr/"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://destro-ai.breezy.hr/"
+      }
     },
     {
       "id": "dispatch",
@@ -1256,10 +2520,53 @@
         "https://www.dispatch.io",
         "https://justraised.io/rounds/3060"
       ],
-      "notes": "Just Raised lists the round as 23 Nov 2026, but the BusinessWire release and FinTech Global show it was announced 2025-09-04, which is used here.",
+      "notes": "Just Raised lists the round as 23 Nov 2026, but the BusinessWire release and FinTech Global show it was announced 2025-09-04, which is used here. | Careers page loads but lists no roles in readable text.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Rob Nance",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/robertjnance",
+          "x": null,
+          "website": null,
+          "source": "https://www.businesswire.com/news/home/20250904668804/en/Dispatch-Raises-%2418-Million-in-Series-A-Funding-to-Further-Advance-AI-Ready-Data-Infrastructure-for-Financial-Advisors"
+        },
+        {
+          "name": "Madalyn Armijo",
+          "title": "Co-founder & COO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://refreshmiami.com/news/dispatch-raises-18m-to-fix-wealth-managements-data-problem/"
+        },
+        {
+          "name": "Rafi Lurie",
+          "title": "Co-founder & CPO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://refreshmiami.com/news/dispatch-raises-18m-to-fix-wealth-managements-data-problem/"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Contact form",
+        "value": null,
+        "url": "https://www.dispatch.io/contact",
+        "source": "https://www.dispatch.io/contact",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.dispatch.io/careers",
+        "platform": "company",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://www.dispatch.io/careers"
+      }
     },
     {
       "id": "duet",
@@ -1299,10 +2606,50 @@
         "https://linkedin.com/company/joinduet",
         "https://www.layerfi.com/customer-stories/duet/"
       ],
-      "notes": "Press release says 130+ clinics in 21 states; total raised $22.5M to date.",
+      "notes": "Press release says 130+ clinics in 21 states; total raised $22.5M to date. | All 12 roles NYC hybrid. Site contact form is aimed at NPs, so company LinkedIn used.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Jonathan Goldberg",
+          "title": "Founder & CEO",
+          "linkedin": "https://linkedin.com/in/jonathanrgoldberg",
+          "x": null,
+          "website": null,
+          "source": "https://joinduet.com/about"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://linkedin.com/company/joinduet",
+        "source": "https://linkedin.com/company/joinduet",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/duet",
+        "platform": "ashby",
+        "open_roles": 12,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Chief of Staff",
+            "url": "https://jobs.ashbyhq.com/duet/3fa5ee73-c8db-4f49-9029-5d120d7eb5b3"
+          },
+          {
+            "title": "Growth Strategy & Operations Manager",
+            "url": "https://jobs.ashbyhq.com/duet/ce36bf45-a372-40ea-8e6f-70ec8c85dcb7"
+          },
+          {
+            "title": "Strategy & Operations Manager, Talent",
+            "url": "https://jobs.ashbyhq.com/duet/89295c4c-07f0-4d76-a484-680a2a1f5b9f"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/duet"
+      }
     },
     {
       "id": "earthmover",
@@ -1341,10 +2688,45 @@
         "https://www.businesswire.com/news/home/20250919639500/en/Earthmover-Raises-%247.2M-Seed-Round-to-Transform-Earth-Science-Data-Management",
         "https://www.linkedin.com/company/earthmover"
       ],
-      "notes": "Climate-data software; lead investor not seen.",
+      "notes": "Climate-data software; lead investor not seen. | Single open role (Forward-Deployed Engineer), apply by email; remote-first.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Ryan Abernathey",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/ryan-abernathey",
+          "x": null,
+          "website": null,
+          "source": "https://earthmover.io/about/"
+        },
+        {
+          "name": "Joe Hamman",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://www.linkedin.com/in/jhamman",
+          "x": null,
+          "website": null,
+          "source": "https://earthmover.io/about/"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Careers email",
+        "value": "careers@earthmover.io",
+        "url": null,
+        "source": "https://www.earthmover.io/careers",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.earthmover.io/careers",
+        "platform": "company",
+        "open_roles": 1,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://www.earthmover.io/careers"
+      }
     },
     {
       "id": "edra",
@@ -1378,10 +2760,43 @@
         "https://www.alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-17-2026/",
         "https://edra.ai"
       ],
-      "notes": "AlleyWatch 11/17/2026 lists an additional $10M extension; Series A lead per raising.fi.",
+      "notes": "AlleyWatch 11/17/2026 lists an additional $10M extension; Series A lead per raising.fi. | 14 NYC, 9 London roles. No published contact found.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Eugen Alpeza",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/eugen-alpeza",
+          "x": null,
+          "website": null,
+          "source": "https://sequoiacap.com/founder/eugen-alpeza"
+        },
+        {
+          "name": "Yannis Karamanlakis",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.startupresearcher.com/news/edra-raises-30m-from-sequoia-to-automate-business-operations"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/edra",
+        "platform": "ashby",
+        "open_roles": 23,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "AI Strategist (New York)",
+            "url": "https://jobs.ashbyhq.com/edra/5f609aea-be1a-4002-b026-e4dacf515085"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/edra"
+      }
     },
     {
       "id": "elly",
@@ -1414,10 +2829,35 @@
         "https://www.prnewswire.com/news-releases/elly-debuts-ai-native-hiring-platform-and-raises-funding-led-by-sorenson-capital-302696511.html",
         "https://www.alleywatch.com/2026/03/nyctech-week-in-review-2-22-26-2-28-26/"
       ],
-      "notes": "Press release dateline New York. Round stage not named in release; AlleyWatch calls it 'Venture', labeled Seed here as an assumption given $8M total raised.",
+      "notes": "Press release dateline New York. Round stage not named in release; AlleyWatch calls it 'Venture', labeled Seed here as an assumption given $8M total raised. | Founder status unconfirmed (CEO only). Elly may be HQ'd outside NYC (Sacramento/Austin listings); also has a Greenhouse board.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Kristen Habacht",
+          "title": "CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://app.dealroom.co/news/feed/elly-raises-8m-for-ai-native-hiring-platform-that-cuts-interview-documentation-time-by-1-75-hours"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://app.elly.ai/job-board/d37e77c0-2d03-402f-a9c4-b488e521be2f",
+        "platform": "other",
+        "open_roles": 8,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Sales Development Representative (NYC)",
+            "url": "https://app.elly.ai/job-board/d37e77c0-2d03-402f-a9c4-b488e521be2f"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://app.elly.ai/job-board/d37e77c0-2d03-402f-a9c4-b488e521be2f"
+      }
     },
     {
       "id": "encore-ai",
@@ -1451,10 +2891,37 @@
         "https://www.hpcwire.com/aiwire/2026/07/29/encore-ai-lands-30m-series-a-for-ai-that-replicates-top-sales-performers/",
         "https://www.gainencore.ai"
       ],
-      "notes": "Founded 2022 as Insait IO; relocated HQ from Israel to Manhattan with this round. ARR up 5x in <18 months per CEO (TechCrunch).",
+      "notes": "Founded 2022 as Insait IO; relocated HQ from Israel to Manhattan with this round. ARR up 5x in <18 months per CEO (TechCrunch). | Formerly Insait; careers on encr.ai via Comeet, all 4 roles sales (3 NYC). gainencore.ai careers page showed no openings.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Dvir Ginzburg",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.calcalistech.com/ctechnews/article/bj2hmdvsmg"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Contact form",
+        "value": null,
+        "url": "https://www.encr.ai/contact",
+        "source": "https://www.encr.ai/contact",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.encr.ai/careers",
+        "platform": "other",
+        "open_roles": 4,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://www.encr.ai/careers"
+      }
     },
     {
       "id": "ernesta",
@@ -1494,10 +2961,58 @@
         "https://www.prnewswire.com/news-releases/ernesta-fuels-its-next-phase-of-growth-with-a-new-manhattan-headquarters-and-two-senior-hires-302855512.html",
         "https://www.linkedin.com/company/ernesta-inc"
       ],
-      "notes": "Cofounded by Peloton founder John Foley. Revenue doubling YoY. Aug 2026: new HQ at 119 W 24th St with room for 90+ employees.",
+      "notes": "Cofounded by Peloton founder John Foley. Revenue doubling YoY. Aug 2026: new HQ at 119 W 24th St with room for 90+ employees. | 25 roles per careers page, mostly retail/production outside NYC; I read only the first part of the list. Co-founder status of Kushi/Feng comes from a 2022 press article.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "John Foley",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/johnpfoley",
+          "x": null,
+          "website": null,
+          "source": "https://www.alleywatch.com/2026/03/ernesta-custom-sized-rugs-home-furnishings-omnichannel-home-decor-interior-design-direct-to-consumer-john-foley/"
+        },
+        {
+          "name": "Hisao Kushi",
+          "title": "Chief Legal Officer (co-founder)",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.businessinsider.com/peloton-ex-ceo-john-foley-pivots-from-selling-bikes-to-custom-rugs-2022-11"
+        },
+        {
+          "name": "Yony Feng",
+          "title": "Chief Technology Officer (co-founder)",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.businessinsider.com/peloton-ex-ceo-john-foley-pivots-from-selling-bikes-to-custom-rugs-2022-11"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/ernesta-inc",
+        "source": "https://www.ernestarugs.com/careers",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.ernestarugs.com/careers",
+        "platform": "greenhouse",
+        "open_roles": 25,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Senior Manager, Performance Marketing",
+            "url": "https://www.ernestarugs.com/careers"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://www.ernestarugs.com/careers"
+      }
     },
     {
       "id": "fission",
@@ -1537,10 +3052,45 @@
         "https://linkedin.com/company/fissionxyz",
         "https://www.fission.xyz"
       ],
-      "notes": "Press release is datelined New York; LinkedIn lists HQ New York.",
+      "notes": "Press release is datelined New York; LinkedIn lists HQ New York. | No careers page found on fission.xyz or via search. Bendit's founder status not confirmed, listed by title only.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Jonathan Shaffer",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://decrypt.co/286338/fission-labs-brings-vc-to-defi-announces-1-6m-pre-seed-raise-led-by-salt-fund-kraynos-capital-launches-closed-testnet"
+        },
+        {
+          "name": "Steve Bendit",
+          "title": "Chief Revenue Officer",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.linkedin.com/company/fissionxyz"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/fissionxyz",
+        "source": "https://www.linkedin.com/company/fissionxyz",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": null
+      }
     },
     {
       "id": "flagler-health",
@@ -1580,10 +3130,51 @@
         "https://www.linkedin.com/company/flagler-health",
         "https://www.bizjournals.com/newyork/news/2026/08/12/flagler-health-raises-50m.html"
       ],
-      "notes": null,
+      "notes": "Roughly half of roles are clinical.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Albert Katz",
+          "title": "Co-Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/albertkatz",
+          "x": null,
+          "website": null,
+          "source": "https://medium.com/strtupboost/revolutionizing-patient-care-through-ai-how-flaglerhealth-io-is-changing-msk-a8873f2fb3ea"
+        },
+        {
+          "name": "Will Hu",
+          "title": "Co-Founder",
+          "linkedin": "https://www.linkedin.com/in/will-hu-7474b6a3",
+          "x": null,
+          "website": null,
+          "source": "https://www.linkedin.com/in/will-hu-7474b6a3"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/flaglerhealth",
+        "platform": "ashby",
+        "open_roles": 20,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Growth Marketing Manager",
+            "url": "https://jobs.ashbyhq.com/flaglerhealth"
+          },
+          {
+            "title": "Revops Manager",
+            "url": "https://jobs.ashbyhq.com/flaglerhealth"
+          },
+          {
+            "title": "Product Manager (Various Levels)",
+            "url": "https://jobs.ashbyhq.com/flaglerhealth"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/flaglerhealth"
+      }
     },
     {
       "id": "flint",
@@ -1618,10 +3209,50 @@
         "https://dealroom.co/companies/flint/",
         "https://www.ycombinator.com/companies/flint-2"
       ],
-      "notes": "Amount from AlleyWatch headline ('Raises $15M'); date is the report date; lead not found. Dealroom lists New York City.",
+      "notes": "Amount from AlleyWatch headline ('Raises $15M'); date is the report date; lead not found. Dealroom lists New York City. | Role list not readable on careers page; YC listing shows only Customer Success Manager (NYC); LinkedIn mentions GTM roles like Account Associate.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Sohan Choudhury",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://flintk12.com/blog/series-a"
+        },
+        {
+          "name": "Jinseo Park",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://flintk12.com/blog/series-a"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Flint LinkedIn page",
+        "value": null,
+        "url": "https://linkedin.com/company/flintk12",
+        "source": "https://linkedin.com/company/flintk12",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://flintk12.com/careers",
+        "platform": "company",
+        "open_roles": null,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Customer Success Manager",
+            "url": "https://flintk12.com/careers/customer-success-manager"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://flintk12.com/careers"
+      }
     },
     {
       "id": "fragment",
@@ -1661,10 +3292,45 @@
         "https://pitchbook.com/profiles/company/471166-30",
         "https://fragment.dev"
       ],
-      "notes": "Press release says headquartered in New York and hiring GTM and engineering. Homepage fetch rendered an error page but the domain and llms.txt link match the press release.",
+      "notes": "Press release says headquartered in New York and hiring GTM and engineering. Homepage fetch rendered an error page but the domain and llms.txt link match the press release. | Careers page shows Software Engineer role; full list not counted.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Thomas Neckel",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/thomasneckel",
+          "x": null,
+          "website": null,
+          "source": "https://techcrunch.com/2024/07/22/digital-ledger-fragment-9m-banks-balance-sheets/"
+        },
+        {
+          "name": "Omi Chowdhury",
+          "title": "Co-founder",
+          "linkedin": "https://linkedin.com/in/omichowdhury",
+          "x": null,
+          "website": null,
+          "source": "https://techcrunch.com/2024/07/22/digital-ledger-fragment-9m-banks-balance-sheets/"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://linkedin.com/company/fragmentdev",
+        "source": "https://linkedin.com/company/fragmentdev",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://fragment.dev/careers",
+        "platform": "company",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://fragment.dev/careers"
+      }
     },
     {
       "id": "grailpay",
@@ -1696,10 +3362,50 @@
         "https://app.dealroom.co/news/feed/grailpay-raises-10-5m-series-a-to-build-risk-detection-for-instant-b2b-payments",
         "https://www.grailpay.com"
       ],
-      "notes": "Dealroom shows June 2026 with no day. Serves about 30 mid-market and enterprise customers.",
+      "notes": "Dealroom shows June 2026 with no day. Serves about 30 mid-market and enterprise customers. | Two roles listed: Demand Generation Manager and Senior Account Executive.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Will Messina",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.businesswire.com/news/home/20250611494161/en/GrailPay-Raises-%246.7M-to-Build-the-Risk-and-Intelligence-Layer-for-Bank-Payments"
+        },
+        {
+          "name": "Lee Jones",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://linkedin.com/in/leejonesfl",
+          "x": null,
+          "website": null,
+          "source": "https://linkedin.com/in/leejonesfl"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Hiring / careers",
+        "value": "hiring@grailpay.com",
+        "url": "https://www.grailpay.com/career/grailpay-team",
+        "source": "https://www.grailpay.com/career/grailpay-team",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.grailpay.com/career/grailpay-team",
+        "platform": "company",
+        "open_roles": 2,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Demand Generation Manager",
+            "url": "https://www.grailpay.com/career/grailpay-team#open-roles"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://www.grailpay.com/career/grailpay-team"
+      }
     },
     {
       "id": "hatz-ai",
@@ -1733,10 +3439,43 @@
         "https://www.siliconreport.com/hatz-ai-raises-24m-series-a-led-by-nadia-partners",
         "https://www.hatz.ai"
       ],
-      "notes": "Headcount went 14 to ~60 but the period is not stated, so no growth pct set. Expanding Flatiron footprint and hiring FDEs.",
+      "notes": "Headcount went 14 to ~60 but the period is not stated, so no growth pct set. Expanding Flatiron footprint and hiring FDEs. | Ashby board shows 1 role; company About page also lists a Senior Software Engineer, Fullstack (also on hatz-ai.breezy.hr).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Jimmy Hatzell",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/hatzell/",
+          "x": null,
+          "website": null,
+          "source": "https://www.hatz.ai/en/about-us"
+        },
+        {
+          "name": "Aidan Kehoe",
+          "title": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/aidankehoe/",
+          "x": null,
+          "website": null,
+          "source": "https://www.hatz.ai/en/about-us"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/hatz-ai",
+        "platform": "ashby",
+        "open_roles": 1,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Sr. Strategic Financial Analyst",
+            "url": "https://jobs.ashbyhq.com/hatz-ai/7fd51bee-3f63-4bf9-aa79-9942c1d5cd72"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/hatz-ai"
+      }
     },
     {
       "id": "hifi",
@@ -1770,10 +3509,51 @@
         "https://www.linkedin.com/company/hifibridge",
         "https://www.antler.co/press-releases/antler-doubles-down-on-hifi-in-its-usd-37m-series-a"
       ],
-      "notes": "Founded in New York in 2022 per CEO post; Tether participated.",
+      "notes": "Founded in New York in 2022 per CEO post; Tether participated. | All 6 roles NYC on-site.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Zach Walsh",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/zachary-walsh",
+          "x": null,
+          "website": null,
+          "source": "https://www.antler.co/founder-stories/hifi"
+        },
+        {
+          "name": "Mohamed Afifi",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.founderland.ai/founder/mohamed-afifi"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/hifi",
+        "platform": "ashby",
+        "open_roles": 6,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Product Manager, Cards",
+            "url": "https://jobs.ashbyhq.com/hifi/c51ff8e5-914c-4bf4-a33f-351e119c2e06"
+          },
+          {
+            "title": "Marketing Lead",
+            "url": "https://jobs.ashbyhq.com/hifi/3d52bffc-749a-4130-b3c8-476c3215743e"
+          },
+          {
+            "title": "Account Executive, Stablecoins",
+            "url": "https://jobs.ashbyhq.com/hifi/3e23cea8-0e01-47dc-b662-41745f76fff7"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/hifi"
+      }
     },
     {
       "id": "hook",
@@ -1813,10 +3593,46 @@
         "https://techcrunch.com/2023/10/12/hook-wants-to-help-you-create-a-legal-remix-of-your-favorite-track-for-tiktok/",
         "https://www.linkedin.com/company/hookmusic"
       ],
-      "notes": "Total is 'north of $16M' per Digital Music News. Active users grew 45x in 12 months. Licensing deals with UMG, Downtown and others.",
+      "notes": "Total is 'north of $16M' per Digital Music News. Active users grew 45x in 12 months. Licensing deals with UMG, Downtown and others. | Internship roles available.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Gaurav Sharma",
+          "title": "Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/gsharma21",
+          "x": null,
+          "website": null,
+          "source": "https://techcrunch.com/2023/10/12/hook-wants-to-help-you-create-a-legal-remix-of-your-favorite-track-for-tiktok/"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Hello email",
+        "value": "hello@hookmusic.com",
+        "url": null,
+        "source": "https://www.hookmusic.com",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/hookmusic",
+        "platform": "ashby",
+        "open_roles": 8,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Product Intern (NYC)",
+            "url": "https://jobs.ashbyhq.com/hookmusic"
+          },
+          {
+            "title": "Social Media Lead (NYC)",
+            "url": "https://jobs.ashbyhq.com/hookmusic"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/hookmusic"
+      }
     },
     {
       "id": "hyphenate",
@@ -1851,10 +3667,58 @@
         "https://www.linkedin.com/company/hyphenateai",
         "https://www.hyphenate.ai"
       ],
-      "notes": "Company reports 86x revenue growth in the past 12 months. Founded 2024 per the funding article; LinkedIn lists 2025.",
+      "notes": "Company reports 86x revenue growth in the past 12 months. Founded 2024 per the funding article; LinkedIn lists 2025. | Formerly Maximor. 13 of 15 roles in NYC.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Ramnandan Krishnamurthy",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/ramnandan",
+          "x": "https://x.com/ramkris",
+          "website": null,
+          "source": "https://foundationcapital.com/ideas/always-audit-ready-how-hyphenate-s-founders-are-teaching-ai-to-run-finance"
+        },
+        {
+          "name": "Ajay Krishna Amudan",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://foundationcapital.com/ideas/always-audit-ready-how-hyphenate-s-founders-are-teaching-ai-to-run-finance"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Hyphenate LinkedIn page",
+        "value": null,
+        "url": "https://www.linkedin.com/company/hyphenateai",
+        "source": "https://www.linkedin.com/company/hyphenateai/jobs",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/Hyphenate",
+        "platform": "ashby",
+        "open_roles": 15,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Startup Generalist (New Grad)",
+            "url": "https://jobs.ashbyhq.com/Hyphenate/b75360eb-63dc-4cb0-99b7-67e25986c584"
+          },
+          {
+            "title": "Founding Sr. Product Marketing Manager",
+            "url": "https://jobs.ashbyhq.com/Hyphenate/54b457bf-dfaf-451d-9742-32021a3835b1"
+          },
+          {
+            "title": "Founding Content Marketing Manager",
+            "url": "https://jobs.ashbyhq.com/Hyphenate/da54a4bb-61f6-4693-ac42-94a60a4e475d"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/Hyphenate"
+      }
     },
     {
       "id": "jedify",
@@ -1888,10 +3752,45 @@
         "https://pulse2.com/jedify-raises-24-million-series-a-to-build-context-graphs-for-enterprise-ai-agents/",
         "https://www.jedify.com"
       ],
-      "notes": "Total is 'more than $33M' per Pulse 2 (floor). Flatiron and founding year 2023 per NY Business Journal headline/snippet.",
+      "notes": "Total is 'more than $33M' per Pulse 2 (floor). Flatiron and founding year 2023 per NY Business Journal headline/snippet. | Roles are AI Engineer, Data Scientist (Tel Aviv), AI Solutions Engineer and Account Executive (NYC).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Assaf Henkin",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.unite.ai/author/assafhenkin/"
+        },
+        {
+          "name": "Erik Shani",
+          "title": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/erikshani",
+          "x": null,
+          "website": null,
+          "source": "https://jedify.com/about/"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/jedify-com",
+        "source": "https://www.linkedin.com/company/jedify-com",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jedify.com/careers/",
+        "platform": "company",
+        "open_roles": 4,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://jedify.com/careers/"
+      }
     },
     {
       "id": "kalepa",
@@ -1925,10 +3824,54 @@
         "https://getleadwave.io/dossier/kalepa",
         "https://pitchbook.com/profiles/company/233300-62"
       ],
-      "notes": "Press release dateline New York. Says it tripled revenue and customers over the past year and plans to double headcount in 2027. Cash-flow positive 2+ years.",
+      "notes": "Press release dateline New York. Says it tripled revenue and customers over the past year and plans to double headcount in 2027. Cash-flow positive 2+ years. | Business roles are senior; no internship listed. Hillman founder status from his LinkedIn headline (Co-Founder at Kalepa).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Paul Monasterio",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/paul-monasterio-412a308",
+          "x": null,
+          "website": null,
+          "source": "https://kalepa.com/news-posts/kalepa-raises-75-million-series-b"
+        },
+        {
+          "name": "Daniel Hillman",
+          "title": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/dannyhillman",
+          "x": null,
+          "website": null,
+          "source": "https://www.linkedin.com/in/dannyhillman"
+        }
+      ],
+      "contact": {
+        "type": "page",
+        "label": "Contact page",
+        "value": null,
+        "url": "https://kalepa.com/contact",
+        "source": "https://kalepa.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://job-boards.greenhouse.io/kalepa",
+        "platform": "greenhouse",
+        "open_roles": 12,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Senior Manager, Revenue Operations (New York, hybrid)",
+            "url": "https://job-boards.greenhouse.io/kalepa/jobs/6207812004"
+          },
+          {
+            "title": "Strategic Partnerships Manager",
+            "url": "https://job-boards.greenhouse.io/kalepa/jobs/5983587004"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://job-boards.greenhouse.io/kalepa"
+      }
     },
     {
       "id": "lumaril",
@@ -1963,10 +3906,50 @@
         "https://www.wsj.com/pro/venture-capital/ai-startup-lumaril-wants-to-make-factories-the-best-version-of-themselves-b65ea83d",
         "https://pitchbook.com/profiles/company/1080835-84"
       ],
-      "notes": "Founded by ex-Palantir Foundry creators; $400M valuation. PitchBook lists corporate office at 350 7th Ave, New York. Large for a Series A but still startup-scale.",
+      "notes": "Founded by ex-Palantir Foundry creators; $400M valuation. PitchBook lists corporate office at 350 7th Ave, New York. Large for a Series A but still startup-scale. | Co-founder titles (CEO/CTO) not confirmed.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Ben Duffield",
+          "title": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/benduffield/",
+          "x": null,
+          "website": null,
+          "source": "https://www.implicator.ai/lumaril-which-develops-ai-software-optimizing-industrial/"
+        },
+        {
+          "name": "Mark Elliot",
+          "title": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/elliotm/",
+          "x": null,
+          "website": null,
+          "source": "https://www.instagram.com/p/DfQNbOMk3aL/"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Contact email",
+        "value": "contact@lumaril.com",
+        "url": "mailto:contact@lumaril.com",
+        "source": "https://lumaril.com",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.lever.co/lumaril-corporation",
+        "platform": "lever",
+        "open_roles": 5,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Operator",
+            "url": "https://jobs.lever.co/lumaril-corporation/dbb88f12-0d44-4704-a341-6526edf90868"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.lever.co/lumaril-corporation"
+      }
     },
     {
       "id": "lumesa",
@@ -2000,10 +3983,50 @@
         "https://www.founderland.ai/articles/lumesa-raises-6m-to-scale-ai-visuals-for-ecommerce-brands-mtwp5x54",
         "https://pitchbook.com/profiles/company/536040-73"
       ],
-      "notes": "Rebranded from Flock AI in 2026. Founding year 2021 is from PitchBook.",
+      "notes": "Rebranded from Flock AI in 2026. Founding year 2021 is from PitchBook. | Small board; only one NYC role. recruiting@lumesa.ai also published.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Vita (Manvitha) Mallela",
+          "title": "CEO & Founder",
+          "linkedin": "https://www.linkedin.com/in/manvitha-mallela",
+          "x": null,
+          "website": null,
+          "source": "https://www.lumesa.ai/about-us"
+        },
+        {
+          "name": "Malavika Reddy",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://www.linkedin.com/in/malavikareddy",
+          "x": null,
+          "website": null,
+          "source": "https://www.lumesa.ai/about-us"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General email",
+        "value": "hi@lumesa.ai",
+        "url": "https://www.lumesa.ai/careers-open-roles",
+        "source": "https://www.lumesa.ai/careers-open-roles",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.lumesa.ai/careers-open-roles",
+        "platform": "company",
+        "open_roles": 4,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Content & Community Strategist (NYC hybrid)",
+            "url": "https://www.lumesa.ai/careers-open-roles"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://www.lumesa.ai/careers-open-roles"
+      }
     },
     {
       "id": "luzern-risk",
@@ -2038,10 +4061,53 @@
         "https://devcuration.com/articles/luzern-risk-raises-45m-captive-insurance-platform",
         "https://pitchbook.com/profiles/company/541447-03"
       ],
-      "notes": "DevCuration describes it as a New York captive manager. It is a services-plus-software model, so more insurance operations than pure SaaS.",
+      "notes": "DevCuration describes it as a New York captive manager. It is a services-plus-software model, so more insurance operations than pure SaaS. | No readable first-party jobs board found; careers@luzernrisk.com appears on the company site.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Gabriel Weiss",
+          "title": "CEO & Co-Founder",
+          "linkedin": "https://www.linkedin.com/in/gabrielweiss1/",
+          "x": null,
+          "website": null,
+          "source": "https://www.luzernrisk.com/about"
+        },
+        {
+          "name": "Jonathan York",
+          "title": "CTO & Co-Founder",
+          "linkedin": "https://www.linkedin.com/in/jonathanryork/",
+          "x": null,
+          "website": null,
+          "source": "https://www.luzernrisk.com/about"
+        },
+        {
+          "name": "Sam Espinosa",
+          "title": "CMO & Co-Founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.luzernrisk.com/about"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Press email",
+        "value": "press@luzernrisk.com",
+        "url": null,
+        "source": "https://www.luzernrisk.com",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://builtin.com/company/luzern-risk",
+        "platform": "other",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://builtin.com/company/luzern-risk"
+      }
     },
     {
       "id": "makora",
@@ -2075,10 +4141,45 @@
         "https://exa.ai/library/organization/nkrgcxdprjd",
         "https://makora.com"
       ],
-      "notes": "Cornell Tech faculty-led startup; LinkedIn HQ New York, NY.",
+      "notes": "Cornell Tech faculty-led startup; LinkedIn HQ New York, NY. | Board states not actively hiring as of Oct 2026; lists general application plus 4 engineering roles.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Waleed Atallah",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.m13.co/article/meet-makora-unlock-peak-gpu-performance-and-reduce-ai-inference-costs-automatically"
+        },
+        {
+          "name": "Mohamed Abdelfattah",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.crunchbase.com/organization/mako-3485"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Contact form",
+        "value": null,
+        "url": "https://www.makora.com/contact",
+        "source": "https://www.makora.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.makora.com/",
+        "platform": "company",
+        "open_roles": 5,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.makora.com/"
+      }
     },
     {
       "id": "medici-brands",
@@ -2113,10 +4214,50 @@
         "https://dealroom.co/companies/medici-brands/",
         "https://www.alleywatch.com/2026/10/nyc-startup-funding-top-largest-september-2026-vc/"
       ],
-      "notes": "$2.25B valuation and more than $300M revenue expected in 2026, so it's much later-stage than the label suggests. Followed a $75M Series A in 2025. Sources disagree on the founding year (2023, 2024 and 2025).",
+      "notes": "$2.25B valuation and more than $300M revenue expected in 2026, so it's much later-stage than the label suggests. Followed a $75M Series A in 2025. Sources disagree on the founding year (2023, 2024 and 2025). | Careers page links Workable jobs; count not verified.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Peter Rahal",
+          "title": "Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/peter-rahal-037bba43",
+          "x": null,
+          "website": null,
+          "source": "https://www.events.wwd.com/catalysts26/speaker/2618161/peter-rahal"
+        },
+        {
+          "name": "Michael Tierney",
+          "title": "Co-Founder & President, HallPass",
+          "linkedin": "https://www.linkedin.com/in/michael-tierney-iii",
+          "x": null,
+          "website": null,
+          "source": "https://www.linkedin.com/in/michael-tierney-iii"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://linkedin.com/company/medici-brands",
+        "source": "https://linkedin.com/company/medici-brands",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://davidprotein.com/pages/careers",
+        "platform": "workable",
+        "open_roles": null,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Strategic Finance Associate",
+            "url": "https://apply.workable.com/j/2DBF9181B8"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://davidprotein.com/pages/careers"
+      }
     },
     {
       "id": "melius",
@@ -2150,10 +4291,62 @@
         "https://www.linkedin.com/company/meliusai",
         "https://pitchbook.com/profiles/company/1455851-17"
       ],
-      "notes": "Founded by ex-Ramp engineers. A $5M seed (General Catalyst) and the $20M A were announced together. Seven-figure run rate within two months of launch.",
+      "notes": "Founded by ex-Ramp engineers. A $5M seed (General Catalyst) and the $20M A were announced together. Seven-figure run rate within two months of launch. | The about page lists Alex Bouaziz as CEO, conflicting with the blog (Joowon Kim, CEO); went with the funding blog post.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Joowon Kim",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.melius.com/blog/melius-seed-and-series-a"
+        },
+        {
+          "name": "Arnav Ramu",
+          "title": "Co-founder & COO",
+          "linkedin": "https://www.linkedin.com/in/arnav-ramu",
+          "x": null,
+          "website": null,
+          "source": "https://www.melius.com/blog/melius-seed-and-series-a"
+        },
+        {
+          "name": "Young Kim",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.melius.com/blog/melius-seed-and-series-a"
+        }
+      ],
+      "contact": {
+        "type": "page",
+        "label": "Contact page",
+        "value": null,
+        "url": "https://www.melius.com/contact",
+        "source": "https://www.melius.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/melius",
+        "platform": "ashby",
+        "open_roles": 5,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Member of Growth Staff",
+            "url": "https://jobs.ashbyhq.com/melius/5bba2e7a-e716-4ea3-bb33-0254d69c104c"
+          },
+          {
+            "title": "Member of Creative Staff",
+            "url": "https://jobs.ashbyhq.com/melius/898ccb55-b976-4343-8223-ebd4becf99ee"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/melius"
+      }
     },
     {
       "id": "method-security",
@@ -2187,10 +4380,50 @@
         "https://www.alleywatch.com/2025/11/the-alleywatch-startup-daily-funding-report-11-20-2025/",
         "https://linkedin.com/company/method-security"
       ],
-      "notes": "Press release: $26M combined seed + Series A; HQ in New York City and Washington, D.C. ($21.5M Series A figure per AlleyWatch). Dual-HQ caveat.",
+      "notes": "Press release: $26M combined seed + Series A; HQ in New York City and Washington, D.C. ($21.5M Series A figure per AlleyWatch). Dual-HQ caveat. | Only one co-founder verified; others not identified.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Sam Jones",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/samjonesc",
+          "x": null,
+          "website": null,
+          "source": "https://www.valleycrossers.com/p/ep-88-method-security"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Sales email",
+        "value": "sales@method.security",
+        "url": "mailto:sales@method.security",
+        "source": "https://www.method.security",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/method.security",
+        "platform": "ashby",
+        "open_roles": 12,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Commercial Growth Lead",
+            "url": "https://jobs.ashbyhq.com/method.security"
+          },
+          {
+            "title": "Business Operations",
+            "url": "https://jobs.ashbyhq.com/method.security"
+          },
+          {
+            "title": "Embedded Operator",
+            "url": "https://jobs.ashbyhq.com/method.security"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/method.security"
+      }
     },
     {
       "id": "modern-industrials",
@@ -2224,10 +4457,58 @@
         "https://speedrun.a16z.com/companies/modern-industrials",
         "https://www.alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-19-2026/"
       ],
-      "notes": "Press release dateline New York, NY.",
+      "notes": "Press release dateline New York, NY. | Applications via Google Form.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Austin Mao",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/a-mao/",
+          "x": null,
+          "website": null,
+          "source": "https://www.modernindustrials.com/about"
+        },
+        {
+          "name": "Ankit Bhargava",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://www.linkedin.com/in/abharg/",
+          "x": null,
+          "website": null,
+          "source": "https://www.modernindustrials.com/about"
+        },
+        {
+          "name": "Vatsal Bhargava",
+          "title": "Co-founder & CPO",
+          "linkedin": "https://www.linkedin.com/in/vatsal-bhargava/",
+          "x": null,
+          "website": null,
+          "source": "https://www.linkedin.com/company/modern-industrials"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/modern-industrials",
+        "source": "https://www.linkedin.com/company/modern-industrials",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.modernindustrials.com/careers",
+        "platform": "company",
+        "open_roles": 2,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "GTM & Ops (NYC in person)",
+            "url": "https://www.modernindustrials.com/careers"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://www.modernindustrials.com/careers"
+      }
     },
     {
       "id": "mother-tech",
@@ -2267,10 +4548,38 @@
         "https://techfundingnews.com/mother-tech-15m-seed-gv-lerer-hippeau-degen-ai-app/",
         "https://www.linkedin.com/company/maatru"
       ],
-      "notes": "AlleyWatch calls it 'pre-seed/seed' and TFN calls it seed. Headcount is flat.",
+      "notes": "AlleyWatch calls it 'pre-seed/seed' and TFN calls it seed. Headcount is flat. | Only UX Designer and Senior Game Developer open (remote/LA).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Kelsey Falter",
+          "title": "Co-Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/kelseyfalter",
+          "x": null,
+          "website": null,
+          "source": "https://seedlist.com/startups/mother-tech"
+        },
+        {
+          "name": "Raissa Chagas",
+          "title": "Co-Founder",
+          "linkedin": "https://www.linkedin.com/in/raissa-chagas-194272299",
+          "x": null,
+          "website": null,
+          "source": "https://seedlist.com/startups/mother-tech"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://mother.tech/careers",
+        "platform": "company",
+        "open_roles": 2,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://mother.tech/careers"
+      }
     },
     {
       "id": "mural",
@@ -2305,10 +4614,50 @@
         "https://www.linkedin.com/posts/julianfialkow_mural-pay-careers-activity-7270184068066021376-qXHO",
         "https://fortune.com/2026/10/20/mural-startup-former-palantir-engineers-15-million-bid-banks-bot-economy/"
       ],
-      "notes": "SoHo from a Mural exec's LinkedIn hiring post ('lean, dynamic team in SoHo, NYC'); the post is older (Dec 2024).",
+      "notes": "SoHo from a Mural exec's LinkedIn hiring post ('lean, dynamic team in SoHo, NYC'); the post is older (Dec 2024). | Company page also lists Business Development (NYC) not on Ashby board.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Sinclair Toffa",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://muralpay.com/blog/mural-not-mural-pay"
+        },
+        {
+          "name": "Chris Fernandes",
+          "title": "Co-founder & COO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://muralpay.com/blog/mural-not-mural-pay"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Mural LinkedIn page",
+        "value": null,
+        "url": "https://www.linkedin.com/company/muralpay",
+        "source": "https://www.linkedin.com/company/muralpay",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/careers.mural",
+        "platform": "ashby",
+        "open_roles": 6,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Founding Marketing Lead",
+            "url": "https://jobs.ashbyhq.com/careers.mural"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/careers.mural"
+      }
     },
     {
       "id": "nidus",
@@ -2342,10 +4691,35 @@
         "https://www.prnewswire.com/news-releases/nidus-raises-30m-to-deploy-embodied-intelligence-in-americas-defense-factories-302934756.html",
         "https://www.alleywatch.com/2026/11/the-new-york-tech-daily-funding-report-11-10-2026/"
       ],
-      "notes": "$30M combined: pre-seed led by Costanoa plus seed led by Kleiner Perkins. Upstarts describes a Flatiron office and 'New York HQ'; founded 2026 per 'earlier this year'. >$1M bookings in four months.",
+      "notes": "$30M combined: pre-seed led by Costanoa plus seed led by Kleiner Perkins. Upstarts describes a Flatiron office and 'New York HQ'; founded 2026 per 'earlier this year'. >$1M bookings in four months. | Count includes a General Application; other roles are hardware/robotics.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Justin Sealy",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.linkedin.com/posts/roboticsbusinessnews_nidus-raises-30-million-to-scale-physical-activity-7526497757830774784-JLuF"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/nidus-technologies",
+        "platform": "ashby",
+        "open_roles": 7,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Executive Assistant & Operations Associate",
+            "url": "https://jobs.ashbyhq.com/nidus-technologies/106ae0f0-f34d-4c85-be8e-2badd0306b29"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/nidus-technologies"
+      }
     },
     {
       "id": "nimble",
@@ -2385,10 +4759,45 @@
         "https://www.linkedin.com/company/nimble-search",
         "https://www.nimbleway.com"
       ],
-      "notes": "Exact round day not confirmed; TechCrunch article dated 2026-02-24 says 'recently raised'. Team also in Tel Aviv.",
+      "notes": "Exact round day not confirmed; TechCrunch article dated 2026-02-24 says 'recently raised'. Team also in Tel Aviv. | Careers page is JS-rendered so roles could not be counted; third-party trackers show roughly 20 to 23 (unverified).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Uriel Knorovich",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/urik",
+          "x": null,
+          "website": null,
+          "source": "https://www.norwest.com/blog/making-web-search-for-ai-agents-reliable-why-were-investing-in-nimble/"
+        },
+        {
+          "name": "Menachem Salinas",
+          "title": "Co-founder & CRO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.norwest.com/blog/making-web-search-for-ai-agents-reliable-why-were-investing-in-nimble/"
+        }
+      ],
+      "contact": {
+        "type": "page",
+        "label": "Contact page",
+        "value": null,
+        "url": "https://www.nimbleway.com/contact",
+        "source": "https://www.nimbleway.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.nimbleway.com/careers",
+        "platform": "company",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://www.nimbleway.com/careers"
+      }
     },
     {
       "id": "niteshift",
@@ -2423,10 +4832,42 @@
         "https://exa.ai/library/organization/lnzf6q3ztf9",
         "https://niteshift.dev"
       ],
-      "notes": "NYC HQ per PitchBook corporate office (169 Madison Ave) and Exa; founded by two early Datadog engineers.",
+      "notes": "NYC HQ per PitchBook corporate office (169 Madison Ave) and Exa; founded by two early Datadog engineers. | Other co-founders not identified.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Sajid Mehmood",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/sajid-mehmood",
+          "x": null,
+          "website": null,
+          "source": "https://niteshift.dev/blog/introducing-niteshift"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Support email",
+        "value": "support@niteshift.dev",
+        "url": "mailto:support@niteshift.dev",
+        "source": "https://niteshift.dev",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/niteshift",
+        "platform": "ashby",
+        "open_roles": 1,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Chief of Staff",
+            "url": "https://jobs.ashbyhq.com/niteshift/2a71939d-a6d4-4617-bdc9-f57f57d5f611"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/niteshift"
+      }
     },
     {
       "id": "norbert-health",
@@ -2466,10 +4907,42 @@
         "https://www.linkedin.com/company/norbert-health",
         "https://www.citybiz.co/article/897662/norbert-health-raises-14m-to-advance-ai-powered-nursing-robots/"
       ],
-      "notes": "Press release dateline Brooklyn, N.Y.; headcount shrank YoY per LinkedIn snippet.",
+      "notes": "Press release dateline Brooklyn, N.Y.; headcount shrank YoY per LinkedIn snippet. | Breezy HR board: 9 roles across Brooklyn, Montreal, Paris; only 1 ops role. About page lists Winter as CEO/CTO; other co-founders not named.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Alexandre (Alex) Winter, PhD",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.norberthealth.com/about/"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General email",
+        "value": "info@norberthealth.com",
+        "url": "https://www.norberthealth.com/",
+        "source": "https://www.norberthealth.com/about/",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://norbert-health.breezy.hr/",
+        "platform": "other",
+        "open_roles": 9,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Deployment Operations Manager (Brooklyn)",
+            "url": "https://norbert-health.breezy.hr/p/81c316960d1f-deployment-operations-manager"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://norbert-health.breezy.hr/"
+      }
     },
     {
       "id": "notch",
@@ -2502,10 +4975,53 @@
         "https://www.notch.cx",
         "https://www.notch.cx/llm-information"
       ],
-      "notes": "Company site lists HQ at 261 Madison Ave, New York, but the company has Israeli roots, so confirm where the team sits.",
+      "notes": "Company site lists HQ at 261 Madison Ave, New York, but the company has Israeli roots, so confirm where the team sits. | Careers page loads but roles not reliably countable; many roles listed are in Israel (NYC office opened).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Rafael Broshi",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/rafael-broshi-435a77105/",
+          "x": null,
+          "website": null,
+          "source": "https://www.notch.cx/about"
+        },
+        {
+          "name": "Elool Jacoby",
+          "title": "Co-founder & CPO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.notch.cx/about"
+        },
+        {
+          "name": "Yuval Peled",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://linkedin.com/in/peledyuval",
+          "x": null,
+          "website": null,
+          "source": "https://www.caplight.com/company/notch-cx"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Book a demo",
+        "value": null,
+        "url": "https://www.notch.cx/book-a-demo",
+        "source": "https://www.notch.cx/book-a-demo",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.notch.cx/careers",
+        "platform": "company",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://www.notch.cx/careers"
+      }
     },
     {
       "id": "novella",
@@ -2540,10 +5056,51 @@
         "https://pitchbook.com/profiles/company/608762-80",
         "https://www.bynovella.com"
       ],
-      "notes": "The $21M raise includes a Series A; the Ctech article calls $21M total funding. Has an R&D office in Tel Aviv and offices in Miami and Houston.",
+      "notes": "The $21M raise includes a Series A; the Ctech article calls $21M total funding. Has an R&D office in Tel Aviv and offices in Miami and Houston. | Only generalist-type role is Operations Manager and it is in Tel Aviv; NYC roles are brokerage/engineering/recruiting. Founder titles not verified beyond co-founder.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Max Kane",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.pampam.city/series-series-M0jj7jJ3roEaDJYM9Y9e/rnjkhWHFX65osCoNNTmk"
+        },
+        {
+          "name": "Michael Tsibelman",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.pampam.city/series-series-M0jj7jJ3roEaDJYM9Y9e/rnjkhWHFX65osCoNNTmk"
+        },
+        {
+          "name": "Alex Broome",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.pampam.city/series-series-M0jj7jJ3roEaDJYM9Y9e/rnjkhWHFX65osCoNNTmk"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://ats.rippling.com/novella/jobs",
+        "platform": "rippling",
+        "open_roles": 9,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Operations Manager (Tel Aviv)",
+            "url": "https://ats.rippling.com/novella/jobs/fa6310f9-1518-4997-8024-ff0b57227773"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://ats.rippling.com/novella/jobs"
+      }
     },
     {
       "id": "overwatch-data",
@@ -2583,10 +5140,45 @@
         "https://www.linkedin.com/company/overwatchdata",
         "https://www.alleywatch.com/2026/11/nyctech-week-in-review-10-25-26-10-31-26/"
       ],
-      "notes": "Fortune calls it New York-based.",
+      "notes": "Fortune calls it New York-based. | No careers page verified.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Arjun Bisen",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/arjun-bisen",
+          "x": null,
+          "website": null,
+          "source": "https://www.overwatchdata.ai/company"
+        },
+        {
+          "name": "Zara Perumal",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://linkedin.com/in/zperumal",
+          "x": null,
+          "website": null,
+          "source": "https://www.overwatchdata.ai/company"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/overwatchdata",
+        "source": "https://www.linkedin.com/company/overwatchdata",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": null
+      }
     },
     {
       "id": "pasito",
@@ -2626,10 +5218,62 @@
         "https://tracxn.com/d/companies/pasito/__oN3VhIrfx5gR2EUtjz5xp4BY9zg_WIWSZgUcX8dYTj4",
         "https://pasito.ai"
       ],
-      "notes": "Founded 2021 per Tracxn and Latka snippets.",
+      "notes": "Founded 2021 per Tracxn and Latka snippets. | Remote-only roles; one is a talent-pool placeholder and Operations Analyst is Argentina-based.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Pauline Roteta",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/paulineroteta",
+          "x": null,
+          "website": null,
+          "source": "https://www.ycombinator.com/companies/pasito"
+        },
+        {
+          "name": "Ignacio Ampuero",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.businessinsider.com/hr-tech-startup-raised-millions-google-ycombinator-pasito-2022-10"
+        },
+        {
+          "name": "Julie Scotland",
+          "title": "Co-founder & Chief Growth Officer",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.businessinsider.com/hr-tech-startup-raised-millions-google-ycombinator-pasito-2022-10"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/pasito-ai",
+        "source": "https://www.linkedin.com/company/pasito-ai",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/pasito",
+        "platform": "ashby",
+        "open_roles": 3,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Sales Manager, Broker Partnerships",
+            "url": "https://jobs.ashbyhq.com/pasito"
+          },
+          {
+            "title": "Operations Analyst (Argentina)",
+            "url": "https://jobs.ashbyhq.com/pasito"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/pasito"
+      }
     },
     {
       "id": "passionfroot",
@@ -2669,10 +5313,43 @@
         "https://linkedin.com/company/passionfrootme",
         "https://www.linkedin.com/posts/passionfrootme_passionfroot-is-coming-to-new-york-weve-activity-7477726391397117952-1xzD"
       ],
-      "notes": "HQ caveat: built in Berlin and announced its move to New York in June 2026. LinkedIn and the Series A coverage say NYC, but Tracxn and PitchBook still list Berlin. Sources also disagree on the founding year (2021 or 2022).",
+      "notes": "HQ caveat: built in Berlin and announced its move to New York in June 2026. LinkedIn and the Series A coverage say NYC, but Tracxn and PitchBook still list Berlin. Sources also disagree on the founding year (2021 or 2022). | Count includes an unsolicited-application slot. Other co-founders not identified.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Jennifer Phan",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.citybiz.co/article/887747/passionfroot-raises-15m-to-expand-b2b-creator-marketing-in-us/"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/passionfroot",
+        "platform": "ashby",
+        "open_roles": 6,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Creator Program Manager",
+            "url": "https://www.passionfroot.me/careers/creator-program-manager-7ec071cb"
+          },
+          {
+            "title": "Head of Growth",
+            "url": "https://www.passionfroot.me/careers/head-of-growth-10a08e6d"
+          },
+          {
+            "title": "Account Executive (Creator Marketing)",
+            "url": "https://jobs.ashbyhq.com/passionfroot"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/passionfroot"
+      }
     },
     {
       "id": "pickle",
@@ -2709,7 +5386,48 @@
       "notes": "More than 200,000 items from 2,000+ brands at the time of the Series A.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Brian McMahon",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://observer.com/2026/03/pickle-brian-mcmahon-julia-omara-clothing/"
+        },
+        {
+          "name": "Julia O'Mara",
+          "title": "Co-founder & COO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://observer.com/2026/03/pickle-brian-mcmahon-julia-omara-clothing/"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/shoponpickle",
+        "platform": "ashby",
+        "open_roles": 8,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Pickle Growth Fellow",
+            "url": "https://jobs.ashbyhq.com/shoponpickle/a4b99007-abc7-4efe-9fea-53839a94c669"
+          },
+          {
+            "title": "Comms & Content Intern",
+            "url": "https://jobs.ashbyhq.com/shoponpickle/992d0fe9-4616-4620-a0f0-2a0468861008"
+          },
+          {
+            "title": "Director of Operations & Logistics",
+            "url": "https://jobs.ashbyhq.com/shoponpickle/446a87a9-ad9a-4d92-844d-ef07ca4f5486"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/shoponpickle"
+      }
     },
     {
       "id": "prosper-ai",
@@ -2749,10 +5467,58 @@
         "https://www.linkedin.com/company/prospertechnologies",
         "https://www.ycombinator.com/companies/prosper"
       ],
-      "notes": "Release says revenue grew 5x in six months.",
+      "notes": "Release says revenue grew 5x in six months. | Founder titles not stated on source; listed as Co-founder.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Xavier de Gracia",
+          "title": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/xavierdegracia",
+          "x": null,
+          "website": null,
+          "source": "https://www.getprosper.ai/blog/prosper-ai-raises-30m-from-andreessen-horowitz-to-scale-the-first-ai-platform-to-run-the-entire-patient-journey"
+        },
+        {
+          "name": "Josep Mingot",
+          "title": "Co-founder",
+          "linkedin": "https://linkedin.com/in/mingot",
+          "x": null,
+          "website": null,
+          "source": "https://www.getprosper.ai/blog/prosper-ai-raises-30m-from-andreessen-horowitz-to-scale-the-first-ai-platform-to-run-the-entire-patient-journey"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General email",
+        "value": "info@getprosper.ai",
+        "url": null,
+        "source": "https://www.getprosper.ai",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/prosper-ai",
+        "platform": "ashby",
+        "open_roles": 17,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "AI Product Manager (NYC)",
+            "url": "https://jobs.ashbyhq.com/prosper-ai"
+          },
+          {
+            "title": "Strategic GTM, Manager (NYC)",
+            "url": "https://jobs.ashbyhq.com/prosper-ai"
+          },
+          {
+            "title": "Founding GTM Recruiter (NYC)",
+            "url": "https://jobs.ashbyhq.com/prosper-ai"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/prosper-ai"
+      }
     },
     {
       "id": "rebar",
@@ -2793,10 +5559,58 @@
         "https://www.linkedin.com/company/withrebar",
         "https://feeny.ai/job/executive-assistant-to-the-founders-rebar-new-york-y8t8csyag5m6"
       ],
-      "notes": "Union Square comes from a job post ('about 50 people in Union Square'). ARR doubled in the first six weeks of 2026.",
+      "notes": "Union Square comes from a job post ('about 50 people in Union Square'). ARR doubled in the first six weeks of 2026. | 11 of 12 roles NYC on-site. Mostly senior roles.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Evan Brown",
+          "title": "CEO & Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.withrebar.ai/about"
+        },
+        {
+          "name": "Andrew Schwartz",
+          "title": "CPO & Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.withrebar.ai/about"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Rebar LinkedIn page",
+        "value": null,
+        "url": "https://www.linkedin.com/company/withrebar/",
+        "source": "https://www.remoterocketship.com/us/company/rebar-ai/",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/rebar",
+        "platform": "ashby",
+        "open_roles": 12,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Founding Revenue Operations Lead",
+            "url": "https://jobs.ashbyhq.com/rebar/c5dfd2ac-8af3-4c13-a500-3c1e4af9aae1"
+          },
+          {
+            "title": "Head of Marketing",
+            "url": "https://jobs.ashbyhq.com/rebar/804c39e8-9e33-45cf-86b3-bdf0ef38d0e6"
+          },
+          {
+            "title": "Director of Implementation & Onboarding",
+            "url": "https://jobs.ashbyhq.com/rebar/92a09758-cb5f-4619-a09f-4da61fbe7908"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/rebar"
+      }
     },
     {
       "id": "runlayer",
@@ -2833,7 +5647,63 @@
       "notes": "Nov 2025 $11M seed also counts. Launched as MCP security; now positioned as enterprise AI enablement, so security-adjacent. Lead credited jointly to Felicis and Khosla in release text.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Andrew Berman",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/aberman",
+          "x": null,
+          "website": null,
+          "source": "https://www.runlayer.com/about"
+        },
+        {
+          "name": "Vitor Balocco",
+          "title": "Founder & Chief Architect",
+          "linkedin": "https://linkedin.com/in/vitorbal",
+          "x": null,
+          "website": null,
+          "source": "https://www.runlayer.com/about"
+        },
+        {
+          "name": "Tal Peretz",
+          "title": "Founder",
+          "linkedin": "https://linkedin.com/in/talper",
+          "x": null,
+          "website": null,
+          "source": "https://www.runlayer.com/about"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/runlayer/",
+        "source": "https://www.linkedin.com/company/runlayer/",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/Runlayer",
+        "platform": "ashby",
+        "open_roles": 16,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Founding Product Manager, Control Plane",
+            "url": "https://jobs.ashbyhq.com/runlayer/89a7b99f-8242-4ed8-926f-796ec453b66d"
+          },
+          {
+            "title": "Strategic Finance Lead",
+            "url": "https://jobs.ashbyhq.com/Runlayer"
+          },
+          {
+            "title": "Revenue Operations Leader",
+            "url": "https://jobs.ashbyhq.com/Runlayer"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/Runlayer"
+      }
     },
     {
       "id": "sandstone",
@@ -2868,10 +5738,50 @@
         "https://pitchbook.com/profiles/company/894641-50",
         "https://www.alleywatch.com/2026/05/the-alleywatch-startup-daily-funding-report-5-11-2026/"
       ],
-      "notes": "Company states HQ in New York, NY. Follows $10M Sequoia-led seed (Jan 2026). AlleyWatch reported a conflicting $49.6M total from SEC filings, so total left null.",
+      "notes": "Company states HQ in New York, NY. Follows $10M Sequoia-led seed (Jan 2026). AlleyWatch reported a conflicting $49.6M total from SEC filings, so total left null. | Co-founder Jarryd (surname not found) omitted.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Nick Fleisher",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/nicholas-fleisher",
+          "x": null,
+          "website": null,
+          "source": "https://sandstone.com/blog/sandstone-release-blog"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General",
+        "value": "team@sandstone.com",
+        "url": "https://sandstone.com/contact",
+        "source": "https://sandstone.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/sandstone",
+        "platform": "ashby",
+        "open_roles": 14,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Founding Growth Marketer",
+            "url": "https://jobs.ashbyhq.com/sandstone/6a86aaf7-ced3-436b-b41c-62187a6c7ce4"
+          },
+          {
+            "title": "Customer Strategy Lead",
+            "url": "https://jobs.ashbyhq.com/sandstone/accdad85-3fb5-4c80-af1e-12e4baeb77bc"
+          },
+          {
+            "title": "Founding Product Manager",
+            "url": "https://jobs.ashbyhq.com/sandstone/361e960c-776a-4dbe-8da2-c779feb240a4"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/sandstone"
+      }
     },
     {
       "id": "sava",
@@ -2904,10 +5814,50 @@
         "https://www.axios.com/pro/fintech-deals/2026/10/28/sava-10m-seed-ai-trust-administration",
         "https://savatrustcompany.com"
       ],
-      "notes": "Emerged from stealth with the round; founders Nimit Maru (Fullstack Academy) and Rush Sadiwala.",
+      "notes": "Emerged from stealth with the round; founders Nimit Maru (Fullstack Academy) and Rush Sadiwala. | Second open role is Founding Engineer. Roles require US citizen/visa.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Nimit Maru",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/nimit",
+          "x": null,
+          "website": null,
+          "source": "https://savatrustcompany.com/about"
+        },
+        {
+          "name": "Rush Sadiwala",
+          "title": "Co-founder & COO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.prnewswire.com/news-releases/sava-raises-10-million-and-launches-sava-trust-company-an-ai-native-nevada-chartered-trust-company-302921562.html"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Contact form",
+        "value": null,
+        "url": "https://savatrustcompany.com/contact",
+        "source": "https://savatrustcompany.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.ycombinator.com/companies/sava-trust-company/jobs",
+        "platform": "yc",
+        "open_roles": 2,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Founding Product Manager",
+            "url": "https://www.ycombinator.com/companies/sava-trust-company/jobs/mFu7om9-founding-product-manager"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://www.ycombinator.com/companies/sava-trust-company/jobs"
+      }
     },
     {
       "id": "shade",
@@ -2942,10 +5892,51 @@
         "https://tracxn.com/d/companies/shade/__xVOZ1tYsR9qSnn-IfZBdqQSZSdY-o7_8hR3v8mqp2rg/funding-and-investors",
         "https://www.linkedin.com/company/shadeinc"
       ],
-      "notes": "TechCrunch doesn't name the stage; 'Series B' comes from Tracxn and F4 Fund. Founding year conflicts (TechCrunch says both 2024 and 'nearly four years old').",
+      "notes": "TechCrunch doesn't name the stage; 'Series B' comes from Tracxn and F4 Fund. Founding year conflicts (TechCrunch says both 2024 and 'nearly four years old'). | All roles NYC hybrid. Job-level URLs not captured, board URL used.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Brandon Fan",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.blocksandfiles.com/data-management/2026/04/30/shades-single-source-of-file-system-truth-for-creatives/5219062"
+        },
+        {
+          "name": "Emerson Dove",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.blocksandfiles.com/data-management/2026/04/30/shades-single-source-of-file-system-truth-for-creatives/5219062"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/shade-inc",
+        "platform": "ashby",
+        "open_roles": 9,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Founding GTM Engineer",
+            "url": "https://jobs.ashbyhq.com/shade-inc"
+          },
+          {
+            "title": "Business Development Representative",
+            "url": "https://jobs.ashbyhq.com/shade-inc"
+          },
+          {
+            "title": "Head of Finance",
+            "url": "https://jobs.ashbyhq.com/shade-inc"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/shade-inc"
+      }
     },
     {
       "id": "shopmy",
@@ -2982,7 +5973,63 @@
       "notes": "$1.5B valuation and 200% YoY revenue growth. The press release doesn't name the stage; 'Series C' comes from secondary trackers. Totals conflict across trackers ($169M-$175M), so left null.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Harry Rein",
+          "title": "Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/harry-rein-945a8835",
+          "x": null,
+          "website": null,
+          "source": "https://shopmy.us/about"
+        },
+        {
+          "name": "Tiffany Lopinsky",
+          "title": "Founder & President",
+          "linkedin": "https://www.linkedin.com/in/tiffany-lopinsky-58a76554",
+          "x": null,
+          "website": null,
+          "source": "https://shopmy.us/about"
+        },
+        {
+          "name": "Chris Tinsley",
+          "title": "Founder & Chief Business Development Officer",
+          "linkedin": "https://www.linkedin.com/in/christopher-tinsley-25288a38",
+          "x": null,
+          "website": null,
+          "source": "https://shopmy.us/about"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Brand support",
+        "value": "brandsupport@shopmy.us",
+        "url": null,
+        "source": "https://shopmy.us",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://job-boards.greenhouse.io/shopmy",
+        "platform": "greenhouse",
+        "open_roles": 34,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Client Strategy Operations Associate",
+            "url": "https://job-boards.greenhouse.io/shopmy/jobs/5493807008"
+          },
+          {
+            "title": "Associate, Client Strategy",
+            "url": "https://job-boards.greenhouse.io/shopmy/jobs/4085872008"
+          },
+          {
+            "title": "Associate, Enterprise Client Strategy",
+            "url": "https://job-boards.greenhouse.io/shopmy/jobs/5167043008"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://job-boards.greenhouse.io/shopmy"
+      }
     },
     {
       "id": "siena",
@@ -3022,10 +6069,54 @@
         "https://www.linkedin.com/company/siena-ai",
         "https://www.siena.cx"
       ],
-      "notes": "Lead investor not confirmed in fetched text.",
+      "notes": "Lead investor not confirmed in fetched text. | Careers page says 13 roles but the Ashby board (jobs.ashbyhq.com/siena) listed only 5 at fetch time. Team is remote/global.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Andrei Negrau",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.siena.cx/blog/siena-raises-17m-series-a"
+        },
+        {
+          "name": "Lisa Popovici",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.siena.cx/careers"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Careers email",
+        "value": "careers@siena.cx",
+        "url": "https://www.siena.cx/careers",
+        "source": "https://www.siena.cx/careers",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.siena.cx/careers",
+        "platform": "ashby",
+        "open_roles": 13,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Strategic Account Manager (New York, remote)",
+            "url": "https://jobs.ashbyhq.com/siena"
+          },
+          {
+            "title": "Product Manager, Agent Platform",
+            "url": "https://jobs.ashbyhq.com/siena"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://www.siena.cx/careers"
+      }
     },
     {
       "id": "snag",
@@ -3058,10 +6149,45 @@
         "https://alleywatch.com/2026/10/snag-sublets-nyc-lease-takeover-marketplace-flexible-rentals-selin-sonmez/",
         "https://speedrun.a16z.com/companies/snag"
       ],
-      "notes": "Consumer proptech. Listings growing about 30% month over month (4,500+ NYC listings) per AlleyWatch. a16z speedrun company.",
+      "notes": "Consumer proptech. Listings growing about 30% month over month (4,500+ NYC listings) per AlleyWatch. a16z speedrun company. | No careers page found.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Selin Sonmez",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/selinsonmez",
+          "x": null,
+          "website": null,
+          "source": "https://speedrun.a16z.com/companies/snag/selin-sonmez"
+        },
+        {
+          "name": "Nikos Georgantas",
+          "title": "Co-founder & CPO",
+          "linkedin": "https://linkedin.com/in/georgantasdesigns",
+          "x": null,
+          "website": null,
+          "source": "https://linkedin.com/in/georgantasdesigns"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/snagsublets",
+        "source": "https://www.linkedin.com/company/snagsublets",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": null
+      }
     },
     {
       "id": "syllo",
@@ -3096,10 +6222,58 @@
         "https://www.caplight.com/company/syllo",
         "https://www.linkedin.com/posts/jesselandry23_litigation-federaljudges-languagemodels-activity-7389399885227175937-I8y4"
       ],
-      "notes": "Stage labeled 'Series B+ growth' in a LinkedIn post and 'growth equity' by Caplight; lead per that post; total per AlleyWatch. NYC HQ per Caplight/Dealroom snippets.",
+      "notes": "Stage labeled 'Series B+ growth' in a LinkedIn post and 'growth equity' by Caplight; lead per that post; total per AlleyWatch. NYC HQ per Caplight/Dealroom snippets. | All roles listed as remote; count of 23 parsed from the board.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Jeffrey Chivers",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/jeffrey-chivers-9b1663a",
+          "x": null,
+          "website": null,
+          "source": "https://syllo.ai/our-team/"
+        },
+        {
+          "name": "Theodore Rostow",
+          "title": "Co-founder & COO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://syllo.ai/our-team/"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Sales",
+        "value": "sales@syllo.ai",
+        "url": "https://syllo.ai/contact/",
+        "source": "https://syllo.ai/contact/",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://job-boards.greenhouse.io/syllo",
+        "platform": "greenhouse",
+        "open_roles": 23,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Operations and Change Enablement Strategist",
+            "url": "https://job-boards.greenhouse.io/syllo/jobs/4374446009"
+          },
+          {
+            "title": "Senior Strategy and Corporate Development Analyst",
+            "url": "https://job-boards.greenhouse.io/syllo/jobs/4526907009"
+          },
+          {
+            "title": "Sales Enablement Manager",
+            "url": "https://job-boards.greenhouse.io/syllo/jobs/4329185009"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://job-boards.greenhouse.io/syllo"
+      }
     },
     {
       "id": "take2",
@@ -3132,10 +6306,45 @@
         "https://www.dhrmap.com/news/new-york-based-healthcare-ai-recruiting-startup-take2-raises-14m-series-a-to-automate-hiring",
         "https://www.alleywatch.com/2026/02/the-alleywatch-startup-daily-funding-report-2-11-2026/"
       ],
-      "notes": "Total from homepage ('We raised $17M'). Serves healthcare employers but the product is recruiting software (HR tech).",
+      "notes": "Total from homepage ('We raised $17M'). Serves healthcare employers but the product is recruiting software (HR tech). | All 4 open roles are engineering. Founder titles (CEO/CTO) not stated on source.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Kaushik Narasimhan",
+          "title": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/knara/",
+          "x": null,
+          "website": null,
+          "source": "https://www.take2.ai/board-of-advisors"
+        },
+        {
+          "name": "Yaniv Shimoni",
+          "title": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/yanivshimoni/",
+          "x": null,
+          "website": null,
+          "source": "https://www.take2.ai/board-of-advisors"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Sales email",
+        "value": "sales@take2.ai",
+        "url": "mailto:sales@take2.ai",
+        "source": "https://take2.ai",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/take2",
+        "platform": "ashby",
+        "open_roles": 4,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/take2"
+      }
     },
     {
       "id": "tangent-robotics",
@@ -3168,10 +6377,53 @@
         "https://www.businesswire.com/news/home/20260930237631/en/Tangent-Robotics-Raises-4.5M-in-Pre-seed-Funding-to-Advance-Fine-Motor-Skills-for-Robot-Dexterity",
         "https://www.alleywatch.com/2026/10/the-alleywatch-startup-daily-funding-report-10-1-2026/"
       ],
-      "notes": "Press release: 'NYC based company spun off from Columbia University'.",
+      "notes": "Press release: 'NYC based company spun off from Columbia University'. | Visible roles are Research Scientist (Robot Learning) and Robotics Software Engineer; page text did not allow a reliable count.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Pedro Piacenza",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/pedropiacenza",
+          "x": null,
+          "website": null,
+          "source": "https://www.tangentrobotics.ai/about/"
+        },
+        {
+          "name": "Matei Ciocarlie",
+          "title": "Co-founder & Chief Science Officer",
+          "linkedin": "https://www.linkedin.com/in/matei-ciocarlie-7561774",
+          "x": null,
+          "website": null,
+          "source": "https://www.tangentrobotics.ai/about/"
+        },
+        {
+          "name": "Ioannis Kymissis",
+          "title": "Co-founder (consultant)",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.tangentrobotics.ai/about/"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General email",
+        "value": "info@tangentrobotics.ai",
+        "url": "https://www.tangentrobotics.ai/about/",
+        "source": "https://www.tangentrobotics.ai/about/",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.tangentrobotics.ai/careers/",
+        "platform": "company",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://www.tangentrobotics.ai/careers/"
+      }
     },
     {
       "id": "teleskope",
@@ -3205,10 +6457,38 @@
         "https://www.linkedin.com/company/teleskopeai",
         "https://www.alleywatch.com/2025/11/the-alleywatch-startup-daily-funding-report-11-5-2025/"
       ],
-      "notes": "LinkedIn lists New York HQ and 51-200 size band (later than Fortune's 29).",
+      "notes": "LinkedIn lists New York HQ and 51-200 size band (later than Fortune's 29). | Roles are sales/solutions/engineering.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Elizabeth Nammour",
+          "title": "Founder & CEO",
+          "linkedin": "https://linkedin.com/in/elizabethnammour",
+          "x": null,
+          "website": null,
+          "source": "https://www.teleskope.ai/company/about"
+        },
+        {
+          "name": "Julie Trias",
+          "title": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/julietrias",
+          "x": null,
+          "website": null,
+          "source": "https://techcrunch.com/2024/04/30/a-pair-of-airbnb-alums-is-bringing-intelligence-and-automation-to-data-protection/"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/teleskope",
+        "platform": "ashby",
+        "open_roles": 8,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/teleskope"
+      }
     },
     {
       "id": "tenbin",
@@ -3242,10 +6522,37 @@
         "https://app.dealroom.co/companies/tenbin_labs",
         "https://www.tenbinlabs.xyz"
       ],
-      "notes": "NYC HQ per FinSMEs and Dealroom. tenbin.io is a parked domain; tenbinlabs.xyz is the real site.",
+      "notes": "NYC HQ per FinSMEs and Dealroom. tenbin.io is a parked domain; tenbinlabs.xyz is the real site. | No careers page found; a Growth & Marketing Lead role was promoted via LinkedIn posts. Other co-founders not verified (Tracxn lists Jake Lang but not confirmed elsewhere).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Yuki Yuminaga",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.linkedin.com/posts/therollup_yuki-yuminaga-co-founder-of-tenbin-labs-activity-7439777589252128769-MDlr"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Tenbin Labs LinkedIn page",
+        "value": null,
+        "url": "https://www.linkedin.com/company/tenbinlabs",
+        "source": "https://www.linkedin.com/company/tenbinlabs",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://venturecareers.galaxy.com/companies/tenbin-labs"
+      }
     },
     {
       "id": "texture",
@@ -3278,10 +6585,53 @@
         "https://www.eznewswire.com/newsroom/texture-raises-12-5-million-to-tackle-modern-grid-operational-complexity",
         "https://pulse2.com/texture-12-5-million-series-a/"
       ],
-      "notes": "Pulse 2.0 describes it as New York-based.",
+      "notes": "Pulse 2.0 describes it as New York-based. | Real domain is texturehq.com (seed lists texture.energy). A Gusto board showed a Chief of Staff role, unverified as current.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Sanjiv Sanghavi",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/sanjivsanghavi",
+          "x": null,
+          "website": null,
+          "source": "https://www.texturehq.com/company/about-us"
+        },
+        {
+          "name": "Nicholas Brown",
+          "title": "Co-founder & CPO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.texturehq.com/company/about-us"
+        },
+        {
+          "name": "Victor Quinn",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.texturehq.com/company/about-us"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/texturehq",
+        "source": "https://www.linkedin.com/company/texturehq",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/texture",
+        "platform": "ashby",
+        "open_roles": 4,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/texture"
+      }
     },
     {
       "id": "the-shadery",
@@ -3313,10 +6663,39 @@
         "https://theshadery.com",
         "https://www.alleywatch.com/2026/11/the-shadery-motorized-roman-shades-interchangeable-fabric-smart-home-window-treatments-matt-weiler/"
       ],
-      "notes": "Very early: launched alongside its seed round.",
+      "notes": "Very early: launched alongside its seed round. | No published contact channel found besides Instagram.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Matt Weiler",
+          "title": "Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/mhweiler",
+          "x": null,
+          "website": null,
+          "source": "https://www.businessofhome.com/articles/the-shadery-brings-a-dtc-approach-to-roman-shades"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://careers.theshadery.com/",
+        "platform": "company",
+        "open_roles": 2,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Chief of Staff (NYC, hybrid)",
+            "url": "https://careers.theshadery.com/chief-of-staff"
+          },
+          {
+            "title": "Head of Trade",
+            "url": "https://careers.theshadery.com/head-of-trade"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://careers.theshadery.com/"
+      }
     },
     {
       "id": "thesis-care",
@@ -3348,10 +6727,47 @@
         "https://www.thesiscare.com",
         "https://www.finsmes.com/2026/03/thesis-care-raises-45m-in-series-a-funding.html"
       ],
-      "notes": null,
+      "notes": "No published contact channel found. Board still under the old Trovo Health slug.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Niren Gandra, MD",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/niren-gandra-723507103",
+          "x": null,
+          "website": null,
+          "source": "https://thesiscare.com/about"
+        },
+        {
+          "name": "Aditya Pandyaram",
+          "title": "Co-founder & CPO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://thesiscare.com/about"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://job-boards.greenhouse.io/trovohealth",
+        "platform": "greenhouse",
+        "open_roles": 5,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Clinical Partnerships Lead",
+            "url": "https://job-boards.greenhouse.io/trovohealth/jobs/5427889008"
+          },
+          {
+            "title": "Clinical Agent Lead (Product)",
+            "url": "https://job-boards.greenhouse.io/trovohealth"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://job-boards.greenhouse.io/trovohealth"
+      }
     },
     {
       "id": "traversal",
@@ -3392,10 +6808,58 @@
         "https://www.linkedin.com/company/traversal-ai",
         "https://www.traversal.com"
       ],
-      "notes": "$1B valuation; ARR up 9x YTD per company. Large round, still Series B.",
+      "notes": "$1B valuation; ARR up 9x YTD per company. Large round, still Series B. | Job-level URLs not captured, board URL used. Raaz Dwivedi's title not stated beyond founder.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Anish Agarwal",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/anish-agarwal-io",
+          "x": null,
+          "website": null,
+          "source": "https://www.traversal.com/about"
+        },
+        {
+          "name": "Raaz Dwivedi",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.traversal.com/about"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://linkedin.com/company/traversal-ai",
+        "source": "https://linkedin.com/company/traversal-ai",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/traversal",
+        "platform": "ashby",
+        "open_roles": 30,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Strategy & Operations (NYC)",
+            "url": "https://jobs.ashbyhq.com/traversal"
+          },
+          {
+            "title": "Revenue Operations & Strategy (NYC)",
+            "url": "https://jobs.ashbyhq.com/traversal"
+          },
+          {
+            "title": "Product Manager (NYC)",
+            "url": "https://jobs.ashbyhq.com/traversal"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/traversal"
+      }
     },
     {
       "id": "trayd",
@@ -3429,10 +6893,45 @@
         "https://www.alleywatch.com/2026/03/trayd-construction-payroll-workforce-management-platform-funding-specialty-trade-contractors-anna-berger/",
         "https://www.alleywatch.com/2026/03/the-weekly-notable-startup-funding-report-3-30-26/"
       ],
-      "notes": "YC company. Revenue up more than 600% YoY. RXR is a new partner.",
+      "notes": "YC company. Revenue up more than 600% YoY. RXR is a new partner. | Board hosted on Gem; sales/implementation/engineering roles only.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Anna Berger",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/annajberger",
+          "x": null,
+          "website": null,
+          "source": "https://www.buildtrayd.com/story"
+        },
+        {
+          "name": "Cara Kessler",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://www.linkedin.com/in/carakessler",
+          "x": null,
+          "website": null,
+          "source": "https://www.buildtrayd.com/story"
+        }
+      ],
+      "contact": {
+        "type": "page",
+        "label": "Contact page",
+        "value": null,
+        "url": "https://www.buildtrayd.com/contact",
+        "source": "https://www.buildtrayd.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://www.buildtrayd.com/careers",
+        "platform": "other",
+        "open_roles": 5,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://www.buildtrayd.com/careers"
+      }
     },
     {
       "id": "tribal",
@@ -3466,10 +6965,38 @@
         "https://app.dealroom.co/news/note/tribal-raises-10m-seed-for-context-aware-ai-agents-in-enterprise-systems",
         "https://gotribal.ai"
       ],
-      "notes": "Dealroom lists HQ as New York City; part of team in Israel.",
+      "notes": "Dealroom lists HQ as New York City; part of team in Israel. | Greenhouse board showed no current openings. Company has Israel roots; NYC office per press release.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Yoav Kolodner",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/yoavkolodner",
+          "x": null,
+          "website": null,
+          "source": "https://linkedin.com/in/yoavkolodner"
+        },
+        {
+          "name": "Yakir Daniel",
+          "title": "Co-founder & COO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.crunchbase.com/organization/tribal-3afc"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://job-boards.greenhouse.io/tribal",
+        "platform": "greenhouse",
+        "open_roles": 0,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://job-boards.greenhouse.io/tribal"
+      }
     },
     {
       "id": "tulu",
@@ -3512,7 +7039,55 @@
       "notes": "The round is a Series A extension. Founding year is from Tracxn.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Yishai Lehavi",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/yishai-lehavi-464b38149",
+          "x": null,
+          "website": null,
+          "source": "https://tulu.io/about-us/our-team"
+        },
+        {
+          "name": "Yael Shemer",
+          "title": "Co-founder & CCO",
+          "linkedin": "https://www.linkedin.com/in/yael-shemer-2984a6141",
+          "x": null,
+          "website": null,
+          "source": "https://www.citybiz.co/article/816661/tulu-co-founder-yael-shemer-named-to-inc-s-female-founders-500/"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/tulou",
+        "source": "https://www.linkedin.com/company/tulou",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://tulu.io/about-us/careers",
+        "platform": "company",
+        "open_roles": 9,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Strategic Operations Manager",
+            "url": "https://tulu.io/jobs/strategic-operations-manager"
+          },
+          {
+            "title": "People & Business Operations Manager",
+            "url": "https://tulu.io/jobs/people-business-operations-manager"
+          },
+          {
+            "title": "Director of Growth Marketing",
+            "url": "https://tulu.io/about-us/careers"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://tulu.io/about-us/careers"
+      }
     },
     {
       "id": "uniti-ai",
@@ -3547,10 +7122,58 @@
         "https://www.techcompanynews.com/uniti-raises-12m-in-series-a-funding-led-by-pathlight/",
         "https://www.linkedin.com/company/uniti-ai"
       ],
-      "notes": "Total is approximately $16M per Tech Company News. Serves operators in more than 10 countries.",
+      "notes": "Total is approximately $16M per Tech Company News. Serves operators in more than 10 countries. | Decamilli LinkedIn profile URL not seen directly, left null.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Francesco Decamilli",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://commercialobserver.com/2025/03/uniti-ai-agents/"
+        },
+        {
+          "name": "Emre Altinok",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://commercialobserver.com/2025/03/uniti-ai-agents/"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General",
+        "value": "hello@getuniti.com",
+        "url": "https://getuniti.com/contact",
+        "source": "https://getuniti.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/uniti",
+        "platform": "ashby",
+        "open_roles": 9,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Growth Marketing Manager",
+            "url": "https://jobs.ashbyhq.com/uniti"
+          },
+          {
+            "title": "Implementation Manager",
+            "url": "https://jobs.ashbyhq.com/uniti"
+          },
+          {
+            "title": "Customer Success Manager",
+            "url": "https://jobs.ashbyhq.com/uniti"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/uniti"
+      }
     },
     {
       "id": "uranium-digital",
@@ -3585,10 +7208,45 @@
         "https://www.linkedin.com/company/uranium-digital",
         "https://www.uraniumdigital.com"
       ],
-      "notes": "HQ caveat: Dealroom and Builders in Fintech say New York, but the LinkedIn snippet lists Nassau, NY (a Long Island town). Confirm HQ.",
+      "notes": "HQ caveat: Dealroom and Builders in Fintech say New York, but the LinkedIn snippet lists Nassau, NY (a Long Island town). Confirm HQ. | No careers page found (/careers 404). Jack Rindner sourced from a low-authority aggregator; title unverified.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Alex Dymala-Dolesky",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.coindesk.com/business/2025/03/20/uranium-digital-raises-usd6-1m-to-speed-debut-of-crypto-powered-spot-market"
+        },
+        {
+          "name": "Jack Rindner",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.rootdata.com/projects/detail/uranium%20digital?k=MTU0NDU%3D"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Contact form",
+        "value": null,
+        "url": "https://www.uraniumdigital.com/contact",
+        "source": "https://www.uraniumdigital.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://www.uraniumdigital.com"
+      }
     },
     {
       "id": "verra",
@@ -3621,10 +7279,50 @@
         "https://www.finsmes.com/2026/11/verra-raises-5m-in-seed-funding.html",
         "https://verra.com"
       ],
-      "notes": "Formerly called Meridian (Evertrace); announced seed yesterday; reports seven-figure revenue.",
+      "notes": "Formerly called Meridian (Evertrace); announced seed yesterday; reports seven-figure revenue. | Roles seen: Growth and Software Engineer; full count not readable. Do not confuse with Verra carbon registry. press@verra.com also published.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Kashyap Nathan",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/kash-nathan",
+          "x": null,
+          "website": null,
+          "source": "https://thenextweb.com/news/verra-5m-seed-institutional-memory-consulting-firms"
+        },
+        {
+          "name": "Christopher Farrington",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://thenextweb.com/news/verra-5m-seed-institutional-memory-consulting-firms"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General email",
+        "value": "hello@verra.com",
+        "url": "https://verra.com/company.html",
+        "source": "https://verra.com/company.html",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://verra.com/company.html#careers",
+        "platform": "company",
+        "open_roles": null,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Growth (sales & customer success)",
+            "url": "https://verra.com/careers-growth.html"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://verra.com/careers-growth.html"
+      }
     },
     {
       "id": "vycarb",
@@ -3658,10 +7356,37 @@
         "https://www.finsmes.com/2025/10/vycarb-raises-5m-in-seed-funding.html",
         "https://profiles.crustdata.com/company/vycarb"
       ],
-      "notes": "Brooklyn-based. Total raised $5M per Crustdata snippet.",
+      "notes": "Brooklyn-based. Total raised $5M per Crustdata snippet. | Careers page lists no specific roles, only a general application form.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Garrett Boudinot",
+          "title": "Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/garrett-boudinot",
+          "x": null,
+          "website": null,
+          "source": "https://vycarb.com/about-us"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Contact email",
+        "value": "contact@vycarb.com",
+        "url": null,
+        "source": "https://vycarb.com",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://vycarb.com/careers",
+        "platform": "company",
+        "open_roles": 0,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://vycarb.com/careers"
+      }
     },
     {
       "id": "walapay",
@@ -3694,10 +7419,38 @@
         "https://www.financexmagazine.com/post/cross-border-payments-infrastructure-bets-on-stablecoin-rails-as-walapay-raises-4-6m",
         "https://www.walapay.io"
       ],
-      "notes": "Round date taken from the BusinessWire URL (20261001). Processes about $2.5B annualized TPV; funds go to licensing, banking and hiring.",
+      "notes": "Round date taken from the BusinessWire URL (20261001). Processes about $2.5B annualized TPV; funds go to licensing, banking and hiring. | No careers page found; a third-party board says not currently hiring.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Tom Borgers",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/tborgers",
+          "x": null,
+          "website": null,
+          "source": "https://www.securities.io/tom-borgers-ceo-and-co-founder-of-walapay-interview-series/"
+        },
+        {
+          "name": "Dimitri Borgers",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.securities.io/tom-borgers-ceo-and-co-founder-of-walapay-interview-series/"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://www.getonbrd.com/companies/walapay"
+      }
     },
     {
       "id": "wally-health",
@@ -3730,10 +7483,58 @@
         "https://www.finsmes.com/2026/10/wally-health-raises-25m-in-series-a-funding.html",
         "https://www.carebywally.com/blog/americas-first-great-oral-care-brand-series-a"
       ],
-      "notes": "Plans to grow from 15 to 100 locations. wallyhealth.com is a for-sale domain, so the homepage is carebywally.com.",
+      "notes": "Plans to grow from 15 to 100 locations. wallyhealth.com is a for-sale domain, so the homepage is carebywally.com. | Wellfound shows only 1 role (Austin); NYC GM roles seen on aggregators only.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Tyler Burnett",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/tyburnett",
+          "x": null,
+          "website": null,
+          "source": "https://www.carebywally.com/blog/americas-first-great-oral-care-brand-series-a"
+        },
+        {
+          "name": "Stipe Latkovic",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.crunchbase.com/organization/wally-health"
+        },
+        {
+          "name": "Chelsea Acosta Patel",
+          "title": "Co-Founder, Head of Wally Experience",
+          "linkedin": "https://linkedin.com/in/chelseaacostapatel",
+          "x": null,
+          "website": null,
+          "source": "https://linkedin.com/in/chelseaacostapatel"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General email",
+        "value": "hi@carebywally.com",
+        "url": "https://www.carebywally.com/",
+        "source": "https://www.carebywally.com/",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://wellfound.com/company/wally-health",
+        "platform": "wellfound",
+        "open_roles": 1,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Director of Strategic Finance (Austin)",
+            "url": "https://wellfound.com/jobs/5057562-director-of-strategic-finance"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://wellfound.com/company/wally-health"
+      }
     },
     {
       "id": "washwise",
@@ -3767,10 +7568,37 @@
         "https://www.linkedin.com/company/getwashwise",
         "https://pitchbook.com/profiles/company/916555-15"
       ],
-      "notes": "Investors include FJ Labs, Singh Capital and Brown Girls Invest; no lead named. Founding year is from PitchBook.",
+      "notes": "Investors include FJ Labs, Singh Capital and Brown Girls Invest; no lead named. Founding year is from PitchBook. | No careers page; founder posted on LinkedIn (Sep 2026) about hiring a Head of Community in NYC.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Maria Cabral Menezes",
+          "title": "Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/maria-cabral-menezes-65a911152",
+          "x": null,
+          "website": null,
+          "source": "https://www.businessinsider.com/citadel-jpmorgan-founder-wall-street-startup-washwise-maria-menezes-2026-8"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Team",
+        "value": "team@washwise.com",
+        "url": "https://washwise.com/pages/contact",
+        "source": "https://washwise.com/pages/contact",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://washwise.com"
+      }
     },
     {
       "id": "zip-security",
@@ -3803,10 +7631,58 @@
         "https://www.alleywatch.com/2025/07/the-alleywatch-startup-daily-funding-report-7-14-2025/",
         "https://dealroom.co/companies/zip-security/"
       ],
-      "notes": "Dealroom lists legal HQ in New York City. Date is the AlleyWatch report date.",
+      "notes": "Dealroom lists legal HQ in New York City. Date is the AlleyWatch report date. | Founder names sourced from Crunchbase; founder titles not independently confirmed on company site.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Joshua Zweig",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/zweigjoshua",
+          "x": null,
+          "website": null,
+          "source": "https://www.crunchbase.com/organization/zip-security-07c3"
+        },
+        {
+          "name": "Gabbi Merz",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.crunchbase.com/organization/zip-security-07c3"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/zipsec",
+        "source": "https://linkedin.com/in/zweigjoshua",
+        "as_of": "2026-12-01"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/Zip%20Security",
+        "platform": "ashby",
+        "open_roles": 5,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Partner Manager",
+            "url": "https://jobs.ashbyhq.com/Zip%20Security"
+          },
+          {
+            "title": "Partner Marketing Manager",
+            "url": "https://jobs.ashbyhq.com/Zip%20Security"
+          },
+          {
+            "title": "SDR (Sales Development Representative)",
+            "url": "https://jobs.ashbyhq.com/Zip%20Security"
+          }
+        ],
+        "as_of": "2026-12-01",
+        "source": "https://jobs.ashbyhq.com/Zip%20Security"
+      }
     },
     {
       "id": "zipher",
@@ -3840,10 +7716,38 @@
         "https://zipher.ai/about/",
         "https://zipher.ai"
       ],
-      "notes": "HQ caveat: company about page and press release say headquartered in New York, but most staff are in Israel and LinkedIn lists Tel Aviv; verify before featuring. $53M is seed+A combined.",
+      "notes": "HQ caveat: company about page and press release say headquartered in New York, but most staff are in Israel and LinkedIn lists Tel Aviv; verify before featuring. $53M is seed+A combined. | 14 roles, mix of Tel Aviv R&D and US-remote sales (AE, Director of Sales); I did not review every role for fit.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-01",
+      "founders": [
+        {
+          "name": "Dan Coster",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/dan-coster",
+          "x": null,
+          "website": null,
+          "source": "https://zipher.ai/about/"
+        },
+        {
+          "name": "Yoav Gill Ben Ephraim",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://zipher.ai/about/"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://zipher.ai/careers/",
+        "platform": "company",
+        "open_roles": 14,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-01",
+        "source": "https://zipher.ai/careers/"
+      }
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Daily refresh procedure
 
-The site is driven entirely by `data/startups.json`. A daily refresh is a data-only commit to `main`. The GitHub Actions workflow then validates the file and deploys to Pages automatically.
+The site is driven by `data/startups.json` (Startups tab) and `data/korean_vcs.json` (Korean VCs tab). A daily refresh is a data-only commit to `main`. The GitHub Actions workflow then validates the file and deploys to Pages automatically.
 
 **Publish policy (A, auto-publish):** once `npm run validate` passes, the daily run commits data-only changes (`data/startups.json`, `data/CHANGELOG.md`) and pushes them straight to `main`, with no pull request. Changes to code, the workflow, or this document still go through a pull request.
 
@@ -41,6 +41,28 @@ Re-check a few of the entries with the oldest `last_verified` each day (about 5)
 - **New round:** replace `last_round`, update `total_raised_usd` and `sources`, and keep the old round URL in `sources`.
 - **New headcount figure** (from a new article or LinkedIn): replace `headcount` with the new `as_of`/`source`. If both figures are sourced and at least about 6 months apart, compute `headcount_growth` as `round((new-old)/old*100)`, set `period` to the span (e.g. `"12m"`), and say in `note` which two figures you used.
 - Set `last_verified: TODAY` on every entry you re-checked, even if nothing changed.
+
+### Re-check careers links, open-role counts, and founders (every day, same ~5 oldest entries as above)
+
+For each company you re-verify, also refresh `careers` (and spot-check `founders`/`contact`):
+
+1. Open `careers.url`. If it no longer loads or redirects somewhere unrelated, find the new careers page or ATS board (Ashby, Greenhouse, Lever, Wellfound, YC Work at a Startup, Workable) from the company homepage, update `url` and `platform`, and if there is none set `url: null`, `platform: "none"`, `open_roles: null`, `mba_friendly: null`, `fit_roles: []`.
+2. Count the open roles on that board and set `open_roles` (use `null` if the board is unreadable and you cannot count; `0` if it is clearly empty). Never copy a count from a job aggregator.
+3. Set `mba_friendly: true` only if at least one open role fits an MBA / generalist / BizOps / strategy / operations / founding / chief-of-staff / growth / business-development profile (summer internships count; pure engineering, design, or clinical roles do not). List up to 3 such roles in `fit_roles` as `{title, url}`. Use `false` when roles were counted and none fit, `null` when unknown, and keep `fit_roles` empty unless `mba_friendly` is true.
+4. Set `careers.as_of` to TODAY and `careers.source` to the page you counted on.
+5. Founders: confirm names and titles still match the company's About page or a recent press source. Add or update a `linkedin`, `x`, or `website` URL **only** if you saw it on a page you fetched or in a search result; never construct a URL from a name. If a founder left, say so in `notes`.
+6. Contact: only a professional channel the company published itself (company-published mailbox such as hello@/press@/founders@, the company LinkedIn page, company X account, a contact form). Never guess email patterns, never use personal emails or phone numbers, never use data brokers (RocketReach, ZoomInfo, Apollo, Hunter). Unknown stays `null`.
+7. For a **newly added company**, fill `founders`, `contact`, and `careers` as part of step 3 (same rules); `npm run validate` rejects missing keys.
+
+Also run `npm run validate -- --check-links`: it warns about dead homepages, careers links, and LinkedIn links (LinkedIn answers 999 to bots and is treated as reachable, so it checks only that the URL shape is a profile). Fix every warning that is not a bot block.
+
+## Korean VCs page (`data/korean_vcs.json`)
+
+The Korean VC list is updated **weekly (Mondays)**, not daily, and it is also a data-only commit to main:
+
+- Re-check about 5 firms with the oldest `last_verified`: website and about page load, a US office or recent US deal is still true, leader and US-lead titles (LinkedIn URLs only if seen), the published contact, and AUM if a new figure is public. Set `as_of` on each fact you re-checked.
+- Look for new Korean VCs/CVCs with US offices or 2025-26 US deals (TechCrunch, KVCA announcements, firm press pages) and add them with every fact sourced. Remove a firm only if it closed or has no US link anymore.
+- Run `npm run validate` (it validates both data files), set the top-level `last_updated`, commit `data/`, and push.
 
 ## 5. Retire a company
 

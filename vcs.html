@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Korean VCs in the US · NYC Startup Radar</title>
+  <meta name="description" content="Korean venture firms and corporate VCs that invest in US startups or have a US office. Every fact sourced." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%23111'/><circle cx='50' cy='50' r='28' fill='none' stroke='%2334d399' stroke-width='6'/><circle cx='50' cy='50' r='8' fill='%2334d399'/></svg>" />
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="brand"><span class="dot"></span> NYC Startup Radar</div>
+      <nav class="tabs" aria-label="Pages"><a class="tab" href="index.html">Startups</a><a class="tab active" href="vcs.html" aria-current="page">Korean VCs</a></nav>
+      <h1>Korean VCs investing in the US.</h1>
+      <p class="sub">Korean venture firms and corporate VCs with a US office or recent US deals. Firms with a New York presence are highlighted. Contact channels are only ones the firm published itself.</p>
+      <div class="stats" id="stats"></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls vc-controls" aria-label="Filters">
+      <input id="q" type="search" placeholder="Search firm, 한글, portfolio, person…" aria-label="Search" />
+      <select id="office" aria-label="US office"><option value="">US office: any</option><option value="yes">US office: yes</option><option value="no">US office: no</option></select>
+      <select id="stage" aria-label="Stage"><option value="">All stages</option></select>
+      <select id="sector" aria-label="Sector"><option value="">All sectors</option></select>
+      <select id="type" aria-label="Type"><option value="">All types</option></select>
+      <label class="check"><input id="nyc" type="checkbox" /> NYC presence</label>
+    </section>
+    <p class="result-count" id="count"></p>
+    <section id="results" class="grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="wrap foot">
+    <p id="updated"></p>
+    <p>Every fact links to its source with an "as of" date. AUM is shown only when the firm or a press source published it; "n/a" means none was found. People's LinkedIn links come from public pages; contacts are published by the firm. Data: <a href="data/korean_vcs.json">korean_vcs.json</a></p>
+  </footer>
+  <script type="module" src="src/vcs.js"></script>
+</body>
+</html>

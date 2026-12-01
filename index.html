@@ -12,6 +12,7 @@
   <header class="hero">
     <div class="wrap">
       <div class="brand"><span class="dot"></span> NYC Startup Radar</div>
+      <nav class="tabs" aria-label="Pages"><a class="tab active" href="index.html" aria-current="page">Startups</a><a class="tab" href="vcs.html">Korean VCs</a></nav>
       <h1>Fast-growing New York startups, sourced.</h1>
       <p class="sub">Recently funded, NYC-headquartered companies (seed to Series C) where 0-to-1 work is still on the table. Click any company to open its site.</p>
       <div class="stats" id="stats"></div>
@@ -20,7 +21,7 @@
 
   <main class="wrap">
     <section class="controls" aria-label="Filters">
-      <input id="q" type="search" placeholder="Search company, sector, investor, keyword…" aria-label="Search" />
+      <input id="q" type="search" placeholder="Search company, founder, investor…" aria-label="Search" />
       <select id="sector" aria-label="Sector"><option value="">All sectors</option></select>
       <select id="stage" aria-label="Stage"><option value="">All stages</option></select>
       <select id="sort" aria-label="Sort">
@@ -28,10 +29,13 @@
         <option value="headcount">Sort: headcount (high → low)</option>
         <option value="headcount-asc">Sort: headcount (low → high)</option>
         <option value="growth">Sort: headcount growth</option>
+        <option value="roles">Sort: open roles</option>
         <option value="amount">Sort: round size</option>
         <option value="founded">Sort: newest founded</option>
         <option value="name">Sort: name A–Z</option>
       </select>
+      <label class="check"><input id="hiring" type="checkbox" /> Hiring</label>
+      <label class="check"><input id="mba" type="checkbox" /> MBA-friendly role</label>
       <div class="view-toggle" role="group" aria-label="View">
         <button id="view-grid" class="active" type="button">Grid</button>
         <button id="view-table" type="button">Table</button>
@@ -43,7 +47,7 @@
 
   <footer class="wrap foot">
     <p id="updated"></p>
-    <p>Every figure links to its source with an "as of" date. Headcounts marked <span class="est">est.</span> are approximations; ranges come from LinkedIn size bands; "n/a" means no public source was found. Data: <a href="data/startups.json">startups.json</a> · <a href="data/CHANGELOG.md">changelog</a></p>
+    <p>Founders link to their LinkedIn when found on a public page. Contact channels are only ones the company published itself. Open-role counts and "MBA-friendly role" (an MBA / generalist / BizOps / founding / strategy fit) come from the careers page on the date shown. Every figure links to its source with an "as of" date. Headcounts marked <span class="est">est.</span> are approximations; ranges come from LinkedIn size bands; "n/a" means no public source was found. Data: <a href="data/startups.json">startups.json</a> · <a href="data/CHANGELOG.md">changelog</a></p>
   </footer>
   <script type="module" src="src/app.js"></script>
 </body>

@@ -60,6 +60,19 @@ A push to `main` runs [`.github/workflows/deploy.yml`](.github/workflows/deploy.
         "source": "https://…"
       },
       "total_raised_usd": 31000000,       // or null
+      "founders": [                       // [] when unknown; up to 4
+        { "name": "Jane Doe", "title": "Co-founder & CEO", "linkedin": "https://www.linkedin.com/in/…", // or null; only URLs actually seen on a public page
+          "x": null, "website": null, "source": "https://…" }
+      ],
+      "contact": { "type": "email", "label": "Press email", "value": "press@acme.ai", "url": "https://acme.ai/press", "source": "https://…", "as_of": "2026-12-01" }, // or null; type: email|linkedin|x|form|page; only channels the company published itself
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/acme",   // or null when no careers page
+        "platform": "ashby",                      // company|ashby|greenhouse|lever|wellfound|yc|workable|rippling|other|none
+        "open_roles": 7,                          // counted on that page, or null
+        "mba_friendly": true,                     // an open role fits MBA / generalist / BizOps / founding / strategy; false if none; null if unknown
+        "fit_roles": [{ "title": "Founding Operations Lead", "url": "https://…" }],
+        "as_of": "2026-12-01", "source": "https://…"
+      },
       "sources": ["https://…"],           // every URL used for this entry
       "notes": null,
       "status": "active",                 // active | retired (retired entries are hidden)
@@ -81,3 +94,11 @@ Allowed sectors: AI Infrastructure, AI Applications, Developer Tools, Fintech, I
 5. Run `npm run validate`, then commit and push to `main`.
 
 The full daily procedure, including how to update and retire companies, is in [UPDATE.md](UPDATE.md).
+
+## Founders, contacts, careers
+
+Each company has `founders`, a public `contact` channel, and `careers` (link, open-role count, MBA-friendly flag, as-of date). The site shows founder names linked to LinkedIn, a **Careers** button, the open-role count, a **Hiring** badge, and an **MBA-friendly role** badge, with matching filters. The site is public, so contacts are limited to professional channels the person or company published themselves (LinkedIn, X, personal site, a company mailbox such as hello@ or press@). Email patterns are never guessed, and personal emails, phone numbers, and data-broker sources are never used. `npm run validate` enforces the shapes and rejects free-mail addresses.
+
+## Korean VCs page
+
+[`vcs.html`](vcs.html) lists Korean VC firms and corporate VCs that invest in US startups or have a US office, from [`data/korean_vcs.json`](data/korean_vcs.json): English and Korean name, website and about page, HQ, US offices, AUM when public, stage and sector focus, US portfolio companies, key people (leader and US lead), and a firm-published contact. Every fact has a source URL and an as-of date. Filters: US office yes/no, stage, sector, type, NYC presence, and search. Firms with a New York presence are highlighted and listed first. `npm run validate` validates both data files.

@@ -1,0 +1,3028 @@
+{
+  "last_updated": "2026-12-01",
+  "firms": [
+    {
+      "id": "altos-ventures",
+      "name": "Altos Ventures",
+      "name_ko": "알토스벤처스",
+      "type": "VC",
+      "website": "https://altos.vc/",
+      "about_url": "https://altos.vc/",
+      "hq": {
+        "city": "Burlingame",
+        "country": "United States",
+        "source": "https://files.adviserinfo.sec.gov/IAPD/Content/Common/crd_iapd_Brochure.aspx?BRCHR_VRSN_ID=1036510",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Burlingame",
+          "state": "CA",
+          "source": "https://files.adviserinfo.sec.gov/IAPD/Content/Common/crd_iapd_Brochure.aspx?BRCHR_VRSN_ID=1036510",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "US-headquartered (Burlingame, CA; founded 1996 in Silicon Valley) Korean-American firm with a second office in Seoul; invests in the US, South Korea and elsewhere (Form ADV, Mar 31 2026). No New York office found; NYC-based portfolio company PermitFlow only.",
+      "aum": {
+        "usd_label": "$5.4B+ (regulatory AUM)",
+        "usd": 5400000000,
+        "note": "As stated in SEC Form ADV Part 2A: more than $5.4 billion of regulatory AUM as of Dec 31, 2025. A 2025-26 podcast blurb (westpointaog.org) says 'more than $10 billion' (different basis, not used).",
+        "source": "https://files.adviserinfo.sec.gov/IAPD/Content/Common/crd_iapd_Brochure.aspx?BRCHR_VRSN_ID=1036510",
+        "as_of": "2025-12-31"
+      },
+      "stages": [
+        "Seed",
+        "Series A",
+        "Growth"
+      ],
+      "sectors": [
+        "Consumer",
+        "Enterprise/SaaS",
+        "AI"
+      ],
+      "focus_source": "https://altos.vc/",
+      "us_portfolio": [
+        {
+          "company": "AfterQuery",
+          "note": "San Francisco-based AI data company; Altos led $30M Series A (Apr 2026)",
+          "source": "https://www.thesaasnews.com/news/afterquery-raises-30m-series-a/",
+          "as_of": "2026-04-13"
+        },
+        {
+          "company": "PermitFlow",
+          "note": "New York City-HQ AI construction-permitting platform; Altos listed among Series B backers ($54M, Dec 2025)",
+          "source": "https://www.businesswire.com/news/home/20251202551013/en/PermitFlow-Raises-%2454-Million-to-Solve-Constructions-Biggest-Bottlenecks-With-AI",
+          "as_of": "2025-12-02"
+        },
+        {
+          "company": "Trellis AI",
+          "note": "San Francisco-based healthcare AI agents startup (YC W24); company site lists Altos Ventures as a backer. HQ city from vcinfo.io/swiftcruit listing, not the company page.",
+          "source": "https://careers.runtrellis.com/",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "people": [
+        {
+          "name": "Han Kim",
+          "title": "Managing Director & Co-founder",
+          "role": "leader",
+          "linkedin": "https://www.linkedin.com/in/han-kim-8a16",
+          "source": "https://www.westpointaog.org/news/doubling-down-on-investments/",
+          "as_of": "2026-12-01"
+        },
+        {
+          "name": "Ho Nam",
+          "title": "Co-Founder and Managing Director",
+          "role": "leader",
+          "linkedin": "https://www.linkedin.com/in/honam",
+          "source": "https://www.linkedin.com/in/honam",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Firm LinkedIn page",
+        "value": null,
+        "url": "https://www.linkedin.com/company/altos-ventures",
+        "source": "https://www.linkedin.com/company/altos-ventures",
+        "as_of": "2026-12-01"
+      },
+      "notes": "altos.vc publishes no email or contact page (checked home and blog). SEC Form ADV lists Burlingame phone 650-234-9771 (not used as contact). Seoul office exists (ADV, LinkedIn) but no street address sourced. Anthony P. Lee is a principal owner per ADV; no LinkedIn URL seen. The previous 'Han Kim' source was Dealroom; replaced with West Point AOG page naming him Managing Director and Co-founder.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "kb-investment",
+      "name": "KB Investment",
+      "name_ko": "KB인베스트먼트",
+      "type": "CVC",
+      "website": "http://www.kbic.co.kr/",
+      "about_url": "http://www.kbic.co.kr/main/about",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "http://www.kbic.co.kr/main/network",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Cambridge",
+          "state": "MA",
+          "source": "http://www.kbic.co.kr/main/network",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "Boston-area branch (1 Main Street, Suite #1150, Cambridge, MA) opened in 2023 to source US biotech deals directly; overseas assets ~30% of portfolio. KB Financial Group subsidiary. No New York presence found.",
+      "aum": {
+        "usd_label": "~KRW 3 trillion",
+        "usd": null,
+        "note": "As stated by Asia Business Daily: 'a 3 trillion won asset house with 45 funds' (KRW; no USD figure published)",
+        "source": "https://www.asiae.co.kr/en/article/2026082622092866005",
+        "as_of": "2026-08-31"
+      },
+      "stages": [
+        "Seed",
+        "Series A",
+        "Series B",
+        "Growth"
+      ],
+      "sectors": [
+        "Health/Bio",
+        "Deep Tech",
+        "AI",
+        "Semiconductors/Hardware",
+        "Enterprise/SaaS",
+        "Consumer"
+      ],
+      "focus_source": "https://www.asiae.co.kr/en/article/2026082622092866005",
+      "us_portfolio": [
+        {
+          "company": "Odyssey Therapeutics",
+          "note": "Boston-HQ biotech (now Nasdaq-listed); KB Investment named among Series C investors (Dec 2023); cited as Boston-branch example by Asia Business Daily",
+          "source": "https://odysseytx.com/odyssey-therapeutics-announces-101-million-series-c-financing/",
+          "as_of": "2023-12-05"
+        },
+        {
+          "company": "Hyku Biosciences",
+          "note": "US biotech; KB Investment joined $56M seed round led by RA Capital (Sep 2023). US HQ per theguru.co.kr ('미국 생명공학기업'), city not verified",
+          "source": "https://www.racap.com/rapport/why-we-are-stuck-on-hyku-biosciences",
+          "as_of": "2023-09-19"
+        },
+        {
+          "company": "Pathalys Pharma",
+          "note": "Research Triangle Park, NC-HQ kidney-disease biopharma; KB Investment in Series A round (listed in NC Biotech coverage of $105M Series B, 2024)",
+          "source": "https://www.ncbiotech.org/news/pathalys-pharma-secures-105m-financing-finalize-clinical-trials",
+          "as_of": "2024-06-20"
+        }
+      ],
+      "people": [
+        {
+          "name": "Bob Nyol Yoon (윤법렬)",
+          "title": "CEO",
+          "role": "leader",
+          "linkedin": "https://linkedin.com/in/bob-nyol-yoon-%EC%9C%A4%EB%B2%95%EB%A0%AC-00b53947",
+          "source": "http://www.kbic.co.kr/main/team",
+          "as_of": "2026-12-01"
+        },
+        {
+          "name": "Chan Woo (Lambert) Kuk (국찬우)",
+          "title": "CIO; leads KB Investment's Korea and Boston bio teams",
+          "role": "us_lead",
+          "linkedin": "https://linkedin.com/in/lambert-chanwoo-kuk-aa68318",
+          "source": "https://www.thebell.co.kr/front/newsview.asp?code=0303&key=202506230731204640104968",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General inquiries (Seoul); Boston: boston@kbinvestment.com",
+        "value": "kbinvestment@kbinvestment.com",
+        "url": "http://www.kbic.co.kr/main/network",
+        "source": "http://www.kbic.co.kr/main/network",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Type changed from VC to CVC (subsidiary of KB Financial Group; KB Investment is a captive-affiliated VC). Removed Xpanner (press release dateline is Santa Fe Springs, CA and Seoul; founded in Korea, HQ not clearly US). Bright Peak Therapeutics (named in thebell, KB in Series C per Silverwood) and Crystalys Therapeutics (Ethan Shin LinkedIn post) not listed: US HQ not verified. Ethan Shin (Managing Director, Cambridge MA, LinkedIn linkedin.com/in/ethan-shin-5797b881) works in Boston but no source says he heads it. Kuk's us_lead role: thebell says he leads the Korea and Boston bio teams; his LinkedIn says he commutes between Korea and Boston; team page lists him as CIO.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "atinum-investment",
+      "name": "Atinum Investment",
+      "name_ko": "아티넘인베스트먼트",
+      "type": "VC",
+      "website": "https://www.atinuminvest.co.kr/en/home-en",
+      "about_url": "https://www.atinuminvest.co.kr/en/team-en",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "https://www.atinuminvest.co.kr/en/contact-en",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [],
+      "us_presence_note": "No operating US office yet. Thebell (Nov 17, 2026, paywalled; snippet read) reports a 100%-owned Delaware subsidiary 'Atinum Investment US' formed May 13, 2026 with no local base; NewsTop (Jul 29, 2026) says a first US branch is being set up, location undisclosed. No New York office, though portfolio company LinqAlpha is NYC-headquartered.",
+      "aum": {
+        "usd_label": "$1.4B+",
+        "usd": 1400000000,
+        "note": "As stated on firm site: '$1.4B+ Current AUM'",
+        "source": "https://www.atinuminvest.co.kr/en/home-en",
+        "as_of": "2026-12-01"
+      },
+      "stages": [
+        "Series B",
+        "Series C+",
+        "Growth"
+      ],
+      "sectors": [
+        "Enterprise/SaaS",
+        "Health/Bio",
+        "Semiconductors/Hardware",
+        "AI",
+        "Deep Tech",
+        "Consumer"
+      ],
+      "focus_source": "https://www.atinuminvest.co.kr/en/home-en",
+      "us_portfolio": [
+        {
+          "company": "Subtle Medical",
+          "note": "US-based AI medical-imaging software company; Atinum announced investment Jul 9, 2025",
+          "source": "https://www.asiae.co.kr/en/article/2025070915240696042",
+          "as_of": "2025-07-09"
+        },
+        {
+          "company": "LinqAlpha",
+          "note": "AI research platform for hedge funds, now New York-headquartered; Atinum co-led $22M Series A (Jul 2026) after co-leading its 2024 round",
+          "source": "https://techfundingnews.com/linqalpha-raises-22m-avp-ai-research-platform/",
+          "as_of": "2026-07-02"
+        },
+        {
+          "company": "Apptronik",
+          "note": "US humanoid-robot developer; Atinum among Korean VCs joining its $403M round (Mar 2025). City not stated in the source.",
+          "source": "https://www.kedglobal.com/venture-capital/newsView/ked202503190002",
+          "as_of": "2025-03-19"
+        }
+      ],
+      "people": [
+        {
+          "name": "Ki Chun Shin (신기천)",
+          "title": "CEO / Vice Chairman",
+          "role": "leader",
+          "linkedin": null,
+          "source": "https://www.atinuminvest.co.kr/en/team-en",
+          "as_of": "2026-12-01"
+        },
+        {
+          "name": "Seung Yong Lee",
+          "title": "CEO (leads overseas investment; MIT and UC Berkeley Haas)",
+          "role": "leader",
+          "linkedin": null,
+          "source": "https://www.atinuminvest.co.kr/en/team-en",
+          "as_of": "2026-12-01"
+        },
+        {
+          "name": "Doo-Jin Maeng (맹두진)",
+          "title": "CEO / President, Deep Tech, SW & Service",
+          "role": "leader",
+          "linkedin": null,
+          "source": "https://www.atinuminvest.co.kr/en/team-en",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General inquiries (Seoul)",
+        "value": "admin@atinuminvest.co.kr",
+        "url": "https://www.atinuminvest.co.kr/en/contact-en",
+        "source": "https://www.atinuminvest.co.kr/en/contact-en",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Firm team page lists three CEO-titled leaders; Shin is CEO/Vice Chairman. No leader LinkedIn URL seen unambiguously (two different 'DooJin Maeng' profiles appear in search with differing titles, so none is recorded). Firm company LinkedIn page: https://kr.linkedin.com/company/atinum-investment (seen in search). Apptronik and Subtle Medical are on the firm's portfolio page; Apptronik investment confirmed by KED Global.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "samsung-ventures",
+      "name": "Samsung Ventures",
+      "name_ko": "삼성벤처투자",
+      "type": "CVC",
+      "website": "https://www.samsungventures.com/en/main.do",
+      "about_url": "https://www.samsungventures.com/en/company.do",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "https://www.samsungventures.com/en/company.do",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Silicon Valley",
+          "state": "CA",
+          "source": "https://www.samsungventures.com/en/company.do",
+          "as_of": "2026-12-01"
+        },
+        {
+          "city": "Boston",
+          "state": "MA",
+          "source": "https://www.samsungventures.com/en/main.do",
+          "as_of": "2026-12-01"
+        },
+        {
+          "city": "Menlo Park",
+          "state": "CA",
+          "source": "https://www.linkedin.com/company/samsung-venture-investment-america",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "Firm site lists Seoul, Silicon Valley, Boston and Tel Aviv in its global network; history page says the Silicon Valley office opened in 2004 as its first overseas office. LinkedIn page for the US arm (Samsung Ventures America) shows Menlo Park, CA. No New York office listed by the firm.",
+      "aum": {
+        "usd_label": "~$3.7B",
+        "usd": 3700000000,
+        "note": "'AUM (Billion $) 3.7' on the firm's company page; history page says 3 trillion KRW AUM reached in 2022. Note: the home page of the same site sometimes served a '2.4' figure (cached/older version).",
+        "source": "https://www.samsungventures.com/en/company.do",
+        "as_of": "2026-12-01"
+      },
+      "stages": [
+        "Seed",
+        "Series A",
+        "Series B",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Health/Bio",
+        "Deep Tech",
+        "Semiconductors/Hardware",
+        "Climate/Mobility",
+        "Enterprise/SaaS",
+        "Consumer"
+      ],
+      "focus_source": "https://www.samsungventures.com/en/company.do",
+      "us_portfolio": [
+        {
+          "company": "Amperon",
+          "note": "Houston, TX-based AI energy-forecasting company; announced investment from Samsung Venture Investment Corporation (Jan 14, 2026)",
+          "source": "https://www.amperon.co/newsroom/amperon-secures-investment-from-samsung-ventures-to-advance-energy-forecasting-technology",
+          "as_of": "2026-01-14"
+        },
+        {
+          "company": "Anthropic",
+          "note": "Bay Area AI lab (HQ per SF Business Times coverage); on the firm's portfolio page; Samsung Venture's SVIC No. 59 fund invested in 2023 per Financial News (Nov 30, 2026)",
+          "source": "https://www.fnnews.com/news/202611300821211787",
+          "as_of": "2026-11-30"
+        },
+        {
+          "company": "BigHat Biosciences",
+          "note": "San Mateo, CA antibody-discovery biotech; Samsung Ventures listed among investors in its $45M Series B extension; also on the firm's portfolio page (HQ per LinkedIn post by Matthew Gibbs seen in search)",
+          "source": "https://www.samsungventures.com/en/portfolio.do",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "people": [
+        {
+          "name": "Jonghyuk Lee (이종혁)",
+          "title": "CEO",
+          "role": "leader",
+          "linkedin": "https://kr.linkedin.com/in/jong-hyuk-lee-a2207a393",
+          "source": "https://www.samsungventures.com/en/company.do",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Samsung Ventures LinkedIn page (US arm; the Korea site lists only a Seoul phone, 02-2255-0299)",
+        "value": null,
+        "url": "https://www.linkedin.com/company/samsung-venture-investment-america",
+        "source": "https://www.linkedin.com/company/samsung-venture-investment-america",
+        "as_of": "2026-12-01"
+      },
+      "notes": "The firm runs two mirror domains (samsungventures.com and samsungventure.co.kr) with the same content. Firm site names CEO Jonghyuk Lee (appointed 2025); fnnews (Nov 30, 2026) reports his term was extended. US-team people seen on LinkedIn in search (Michael Pachos, Managing Director; Siddharth Gupta, Managing Director; Jihong Kim, VP/MD Samsung Ventures America) were not added because no source states who heads the US team; Sung Hoon Yang's LinkedIn says he led the Menlo Park office but now appears as Head of Deep Tech Investment Office at HQ. Portfolio HQ cities for Anthropic not stated on firm pages.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "lg-technology-ventures",
+      "name": "LG Technology Ventures",
+      "name_ko": "LG테크놀로지벤처스",
+      "type": "CVC",
+      "website": "https://www.lgtechventures.com/",
+      "about_url": "https://www.lgtechventures.com/",
+      "hq": {
+        "city": "Santa Clara",
+        "country": "United States",
+        "source": "https://www.lgtechventures.com/en/contact",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Santa Clara",
+          "state": "CA",
+          "source": "https://www.lgtechventures.com/en/contact",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "US-based LG Group CVC (founded 2018, 'headquartered in Silicon Valley' per firm site; office at 2755 Great America Way, Suite 425, Santa Clara, CA per its contact page). The contact page lists only the California office; no New York office found.",
+      "aum": null,
+      "stages": [
+        "Seed",
+        "Series A",
+        "Series B",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Health/Bio",
+        "Climate/Mobility",
+        "Enterprise/SaaS",
+        "Deep Tech",
+        "Consumer"
+      ],
+      "focus_source": "https://www.lgtechventures.com/",
+      "us_portfolio": [
+        {
+          "company": "May Mobility",
+          "note": "Ann Arbor, MI-based autonomous-vehicle company; LG Technology Ventures named among investors in its $111M Series C (Jul 2022); also on the firm's homepage",
+          "source": "https://www.prnewswire.com/news-releases/may-mobility-closes-111-million-series-c-funding-begins-preliminary-development-on-toyotas-next-generation-mobility-platform-301584751.html",
+          "as_of": "2022-07-12"
+        },
+        {
+          "company": "Figure AI",
+          "note": "California humanoid-robotics company; LG Technology Ventures publicly announced support for its $1B+ Series C at $39B valuation (Sep 2025)",
+          "source": "https://www.linkedin.com/posts/lgtechventures_lgtechnologyventures-portfolio-figure-activity-7373831559193468928--iMa",
+          "as_of": "2025-09-16"
+        },
+        {
+          "company": "Inworld AI",
+          "note": "Mountain View, CA-based AI character/voice platform; LG Tech Ventures listed among its investors (company site); on firm's homepage",
+          "source": "https://inworld.ai/resources/what-is-inworld-ai",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "people": [
+        {
+          "name": "Dong-Su Kim, Ph.D.",
+          "title": "CEO",
+          "role": "leader",
+          "linkedin": "https://linkedin.com/in/dong-su-kim-97617",
+          "source": "https://www.lgtechventures.com/team",
+          "as_of": "2026-12-01"
+        },
+        {
+          "name": "Taejoon Park",
+          "title": "VP, Head of Investments, Managing Director",
+          "role": "leader",
+          "linkedin": "https://linkedin.com/in/taejoon-park-2984571b",
+          "source": "https://www.lgtechventures.com/team",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General enquiries",
+        "value": "contact@lgtechventures.com",
+        "url": "https://www.lgtechventures.com/en/contact",
+        "source": "https://www.lgtechventures.com/en/contact",
+        "as_of": "2026-12-01"
+      },
+      "notes": "AUM left null: no firm-published figure. Dong-Su Kim's LinkedIn headline says '$425M AUM'; an Ayna Insights podcast blurb (Sep 15, 2025) says 'nearly $900M'; neither is firm or press-verified. Claroty (previously listed) removed: source describes it as an Israeli company. Figure AI's HQ city is not stated in the cited source (KoreaJoongAng Daily says its HQ is in California). Firm's US HQ is the Santa Clara office; the firm site says 'Silicon Valley'.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "lotte-ventures",
+      "name": "Lotte Ventures",
+      "name_ko": "롯데벤처스",
+      "type": "CVC",
+      "website": "https://lotteventures.com/en",
+      "about_url": "https://lotteventures.com/en/about/member",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "https://lotteventures.com/en",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "San Francisco",
+          "state": "CA",
+          "source": "https://www.lotteventures.us/",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "Lotte Ventures U.S. (595 Pacific Ave., 4th Floor, San Francisco, CA 94133) opened in 2023 and focuses on seed to Series A (LinkedIn page); firm site lists US, Japan and Vietnam bases. Head of U.S. Leo Ahn left for Octen AI (his LinkedIn post, Sep 2026). No New York office; several portfolio companies are NYC-based.",
+      "aum": {
+        "usd_label": "KRW 300B+",
+        "usd": null,
+        "note": "'3,000+억원' (KRW 300B+) managed assets, as shown on the firm's Korean home page; no USD figure published",
+        "source": "https://lotteventures.com/",
+        "as_of": "2026-12-01"
+      },
+      "stages": [
+        "Seed",
+        "Series A"
+      ],
+      "sectors": [
+        "Health/Bio",
+        "AI",
+        "Deep Tech",
+        "Consumer",
+        "Commerce"
+      ],
+      "focus_source": "https://www.lotteventures.us/",
+      "us_portfolio": [
+        {
+          "company": "Aniai",
+          "note": "New York-based kitchen-robotics company (PR Newswire, Jan 2026); listed on Lotte Ventures' portfolio under the LOTTE-KDB Open Innovation Fund",
+          "source": "https://lotteventures.com/en/investment/portfolio/aniai",
+          "as_of": "2026-12-01"
+        },
+        {
+          "company": "Lawfully",
+          "note": "New York-based immigration-process tracker for US immigrants and lawyers; on Lotte Ventures' portfolio page (seed round 2022). HQ city from third-party databases (VCBacked/Gaebler), not the firm page.",
+          "source": "https://lotteventures.com/en/investment/portfolio/lawfully",
+          "as_of": "2026-12-01"
+        },
+        {
+          "company": "Market Stadium",
+          "note": "New York City-based real-estate analysis platform; Lotte Ventures joined its pre-Series A (Aug 2024) per Dealroom/Wowtale",
+          "source": "https://app.dealroom.co/news/feed/market-stadium-secures-1-1m-pre-series-a-funding",
+          "as_of": "2024-08-12"
+        }
+      ],
+      "people": [
+        {
+          "name": "Kim Seung-wook (김승욱)",
+          "title": "CEO",
+          "role": "leader",
+          "linkedin": "https://kr.linkedin.com/in/%EC%8A%B9%EC%9A%B1-%EA%B9%80-b5188034b",
+          "source": "https://lotteventures.com/en/about/member",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General / startup inquiries (Seoul). US office: admin@lotteventures.us",
+        "value": "startup@lotte.net",
+        "url": "https://lotteventures.com/en/about/member",
+        "source": "https://lotteventures.com/en/about/member",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Previous CEO Jeon Young-min was replaced; firm team page lists Kim Seung-wook as CEO (also GCV Powerlist 2025). Contact emails: Seoul startup@lotte.net (firm footer); US admin@lotteventures.us (US site footer). Nuvig Therapeutics (listed by Gaebler) excluded: the press release is from Lotte Holdings' (Japan) CVC, not Lotte Ventures Korea. Lotte Ventures US team members other than Leo Ahn were not found.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "hanwha-asset-management-usa",
+      "name": "Hanwha Asset Management USA",
+      "name_ko": "한화자산운용 미주법인",
+      "type": "Growth/PE",
+      "website": "https://www.hamventuresusa.com/",
+      "about_url": "https://www.hamventuresusa.com/about",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "https://www.hanwhafund.co.kr/en/global-network",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "San Francisco",
+          "state": "CA",
+          "source": "https://www.hamventuresusa.com/contact",
+          "as_of": "2026-12-01"
+        },
+        {
+          "city": "New York",
+          "state": "NY",
+          "source": "https://www.hamventuresusa.com/contact",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "US arm of Seoul-based Hanwha Asset Management (SEC-registered adviser Hanwha Asset Management (USA) Ltd.). Offices: 300 Grant Ave., 4th floor, San Francisco, CA 94108 and 410 Park Ave #1530, New York, NY 10022 (firm contact page). Hanwha Life, Hanwha General Insurance and Hanwha Asset Management also opened the Hanwha AI Center in San Francisco in Dec 2024 (Korea Times).",
+      "aum": {
+        "usd_label": "~$1B+ (AUM / assets under advisement, venture platform)",
+        "usd": 1000000000,
+        "note": "As stated on the firm's About page: '~$1B+ assets under management / assets under advisement', all figures as of September 1, 2026. Some portfolio positions are advised (AUA), not discretionary.",
+        "source": "https://www.hamventuresusa.com/about",
+        "as_of": "2026-09-01"
+      },
+      "stages": [
+        "Series A",
+        "Series B",
+        "Series C+",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Deep Tech",
+        "Semiconductors/Hardware",
+        "Fintech"
+      ],
+      "focus_source": "https://www.hamventuresusa.com/portfolio",
+      "us_portfolio": [
+        {
+          "company": "Physical Intelligence",
+          "note": "San Francisco-based robot foundation-model company (The Robot Report); named on the firm's portfolio page",
+          "source": "https://www.hamventuresusa.com/portfolio",
+          "as_of": "2026-12-01"
+        },
+        {
+          "company": "Kalshi",
+          "note": "New York-based regulated prediction market (company press release, Dec 2025); named on the firm's portfolio page",
+          "source": "https://www.hamventuresusa.com/portfolio",
+          "as_of": "2026-12-01"
+        },
+        {
+          "company": "Mercor",
+          "note": "San Francisco-based AI hiring/expert-network startup (HQ per SiliconValleyInvestClub); named on the firm's portfolio page and listed among its investors by Airframe",
+          "source": "https://www.hamventuresusa.com/portfolio",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "people": [
+        {
+          "name": "Howard Kim",
+          "title": "Co-CEO",
+          "role": "leader",
+          "linkedin": "https://www.linkedin.com/in/howard-dy-kim-cfa-a8245243",
+          "source": "https://www.hamventuresusa.com/team",
+          "as_of": "2026-12-01"
+        },
+        {
+          "name": "Aram Ko",
+          "title": "Co-CEO",
+          "role": "leader",
+          "linkedin": "https://www.linkedin.com/in/aram-ko-1020b867/",
+          "source": "https://www.hamventuresusa.com/team",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General inquiries",
+        "value": "team@hanwha.nyc",
+        "url": "https://www.hamventuresusa.com/contact",
+        "source": "https://www.hamventuresusa.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Reclassified from the prior thin entry: the firm site has real content (about, portfolio of 50+ names, team, contact). The portfolio page footnote says some names (Impulse Space, Radiant, Shield AI, ACS, Havoc, etc.) are assets under advisement, and OpenAI exposure is via an SPV; the three companies listed here are not in that AUA list. Company HQ cities come from the outside sources named in each note, not the firm page. Firm-reported US investment platform; parent Hanwha Asset Management is a Korean asset manager (broader than venture), so it is classed Growth/PE.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "quantum-prime-ventures",
+      "name": "Quantum Prime Ventures (Quantum Ventures Korea)",
+      "name_ko": "퀀텀벤처스코리아",
+      "type": "VC",
+      "website": "http://www.quantumepk.com/index_en.php",
+      "about_url": "http://www.quantumepk.com/index_en.php",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "http://www.quantumepk.com/index_en.php",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Sunnyvale",
+          "state": "CA",
+          "source": "https://www.mk.co.kr/en/business/11465694",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "Quantum Prime Ventures (QPV), launched Sep 2025 in Silicon Valley (Sunnyvale per Maeil Business and Business Korea) with Quantum Ventures Korea; invests at pre-seed/seed in AI-native US companies and plans a US fund. Managing Partner Bumsoo Kim's LinkedIn shows San Francisco. QPV's own site (qprime.vc) is a 'Launching Soon' page with a contact form. No New York presence found.",
+      "aum": null,
+      "stages": [
+        "Pre-seed",
+        "Seed",
+        "Series A"
+      ],
+      "sectors": [
+        "AI",
+        "Deep Tech",
+        "Enterprise/SaaS",
+        "Health/Bio"
+      ],
+      "focus_source": "https://www.linkedin.com/in/bumsoo-kim",
+      "us_portfolio": [],
+      "people": [
+        {
+          "name": "Kim Hak-kyun (김학균)",
+          "title": "CEO, Quantum Ventures Korea (founder; also VC Association chairman)",
+          "role": "leader",
+          "linkedin": "https://kr.linkedin.com/in/hakkyoon-kim-33b49829",
+          "source": "https://www.fntimes.com/html/view.php?ud=202604190800314989dd55077bc2_18",
+          "as_of": "2026-12-01"
+        },
+        {
+          "name": "Bumsoo Kim",
+          "title": "Managing Partner, Quantum Prime Ventures",
+          "role": "us_lead",
+          "linkedin": "https://www.linkedin.com/in/bumsoo-kim",
+          "source": "https://www.thebell.co.kr/front/newsview.asp?key=202509121242055920104119",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Quantum Prime Ventures website contact form",
+        "value": null,
+        "url": "https://qprime.vc/",
+        "source": "https://qprime.vc/",
+        "as_of": "2026-12-01"
+      },
+      "notes": "No US portfolio company could be sourced; QPV is under a year old and only a LinkedIn bio (and a testimonial page) describe its focus. AUM left null: Korean press gives only targets (KRW 600B for 2026, KRW 1T by FY2030; fntimes Apr 2026), not a published current figure. The Korea parent's site lists no email. 'Quantum Prime Ventures' is distinct from unrelated LinkedIn pages such as QuantumPrime (space hardware). Kim Hak-kyun's LinkedIn match is by name and title (CEO of Quantum Ventures Korea since Oct 2017).",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "primer-sazze-partners",
+      "name": "Primer Sazze Partners",
+      "name_ko": "프라이머사제파트너스",
+      "type": "VC",
+      "website": "https://www.sazze.vc/",
+      "about_url": "https://www.sazze.vc/team",
+      "hq": {
+        "city": "Burlingame",
+        "country": "United States",
+        "source": "https://www.sazze.vc/contact",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Burlingame",
+          "state": "CA",
+          "source": "https://www.sazze.vc/contact",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "US-headquartered (Silicon Valley, Burlingame CA) with a Seoul office; invests across East Asia and North America. No New York office found; it held a Korean-founders lunch in Manhattan with KSEA NY (Mar 2026 LinkedIn post) and an NY Tech Week luncheon (2023).",
+      "aum": null,
+      "stages": [
+        "Seed",
+        "Series A"
+      ],
+      "sectors": [
+        "AI",
+        "Climate/Mobility",
+        "Consumer"
+      ],
+      "focus_source": "https://www.sazze.vc/portfolio",
+      "us_portfolio": [
+        {
+          "company": "Pascal",
+          "note": "Watertown, MA solid-refrigerant startup; $8.5M funding round co-led by Sazze Partners and LB Investment (Oct 2026)",
+          "source": "https://pascal.cool/articles/pascal-secures-9-3m-commercial-deployments",
+          "as_of": "2026-10-21"
+        },
+        {
+          "company": "Nitra",
+          "note": "New York-based AI operating platform for healthcare practices; Sazze Partners named among Series A/B equity investors ($187M financing announced Mar 2026)",
+          "source": "https://pulse2.com/nitra-187-million-raised-for-ai-native-healthcare-practice-operating-platform/",
+          "as_of": "2026-03-10"
+        },
+        {
+          "company": "Paraform",
+          "note": "San Francisco Bay Area recruiting-marketplace startup; early investor (first deal led by former Sazze principal), later $20M Series A led by Felicis (Jun 2025); sources vary on HQ (SF vs Redwood City)",
+          "source": "https://www.linkedin.com/posts/kaseyroh_paraform-sazzepartners-felicis-activity-7343320708543877122-u64d",
+          "as_of": "2025-06-24"
+        }
+      ],
+      "people": [
+        {
+          "name": "Kiha Lee",
+          "title": "Founding Partner",
+          "role": "leader",
+          "linkedin": "https://linkedin.com/in/kiha-lee",
+          "source": "https://linkedin.com/in/kiha-lee",
+          "as_of": "2026-12-01"
+        },
+        {
+          "name": "Greg Kwangrog Kim",
+          "title": "Partner (listed as Co-Founder & Managing Partner on NFX Signal)",
+          "role": "leader",
+          "linkedin": "https://linkedin.com/in/gregkim",
+          "source": "https://www.sazze.vc/team",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "page",
+        "label": "Firm contact page",
+        "value": null,
+        "url": "https://www.sazze.vc/contact",
+        "source": "https://www.sazze.vc/contact",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Site team page (https://www.sazze.vc/team) lists Kiha Lee and Greg Kwangrog Kim as Partners; 'Founding Partner' is from Kiha Lee's LinkedIn. BacklotCars (on Sazze's portfolio page; Kansas City MO, since acquired by OPENLANE) dropped from the list in favor of Nitra and the others. Nitra is a New York startup (PRNewswire dateline NEW YORK) - a New York link via portfolio only. Stages inferred from NFX Signal investment range ($500K-$3.0M), not firm-published. SEC Form ADV aggregators (vccatalog, yantacaw) show ~$380M private-fund gross assets as of Oct 2026; not used as AUM because only seen via aggregators. A third-party page shows info@primersazze.com but it is not firm-published here, so not used. The firm's own site title states offices in Silicon Valley and Seoul.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "smilegate-investment-next-pacific",
+      "name": "Smilegate Investment / Next Pacific Ventures",
+      "name_ko": "스마일게이트인베스트먼트",
+      "type": "CVC",
+      "website": "https://www.smilegateinvestment.com/",
+      "about_url": "https://nextpacific.vc/",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "https://www.smilegateinvestment.com/en/contact.html",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "San Jose",
+          "state": "CA",
+          "source": "https://www.businesskorea.co.kr/news/articleView.html?idxno=252954",
+          "as_of": "2025-09-24"
+        },
+        {
+          "city": "Menlo Park",
+          "state": "CA",
+          "source": "https://www.thebell.co.kr/front/newsview.asp?key=202609160950234640106996",
+          "as_of": "2026-09-16"
+        },
+        {
+          "city": "San Francisco",
+          "state": "CA",
+          "source": "https://nextpacific.vc/",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "Smilegate Investment US (est. Aug 2025, San Jose per Business Korea) operates as Next Pacific Ventures, its US investment platform; $40M Next Pacific AI Fund (initial close Jun 2026) targets US pre-seed/seed. thebell interviewed the US head in Menlo Park (3-person local team); Principal Dan Lee is 'based in San Francisco' per nextpacific.vc. No New York presence found.",
+      "aum": {
+        "usd_label": "~$585M",
+        "usd": 585000000,
+        "note": "approx. KRW 900 billion in assets managed (Tech in Asia, 23 Jun 2026); Smilegate group page cites KRW 1.2 trillion of funds managed since 2000 (undated)",
+        "source": "https://www.techinasia.com/news/south-korean-smilegate-hits-40m-initial-close-ai-fund",
+        "as_of": "2026-06-23"
+      },
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "sectors": [
+        "AI",
+        "Deep Tech",
+        "Semiconductors/Hardware"
+      ],
+      "focus_source": "https://app.dealroom.co/news/feed/smilegate-hits-40m-initial-close-for-ai-fund-targeting-us-startups",
+      "us_portfolio": [
+        {
+          "company": "Katalyst Space Technologies",
+          "note": "US satellite-servicing robotics startup (Flagstaff, AZ / Broomfield, CO); listed as a Next Pacific investment; Smilegate/Next Pacific overseen by Harry Nam",
+          "source": "https://nextpacific.vc/",
+          "as_of": "2026-12-01"
+        },
+        {
+          "company": "micro1",
+          "note": "San Francisco Bay Area AI training-data startup; listed on Next Pacific portfolio page",
+          "source": "https://nextpacific.vc/",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "people": [
+        {
+          "name": "Baek In-su (백인수)",
+          "title": "CEO, Smilegate Investment",
+          "role": "leader",
+          "linkedin": null,
+          "source": "https://www.thebell.co.kr/front/newsview.asp?key=202604301457107520105573",
+          "as_of": "2026-05-04"
+        },
+        {
+          "name": "Harry Nam (Nam Hun-gon)",
+          "title": "Managing Partner, Next Pacific Ventures (Smilegate Investment US)",
+          "role": "us_lead",
+          "linkedin": "https://linkedin.com/in/harry-nam-3752872b",
+          "source": "https://nextpacific.vc/",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Smilegate Investment general contact (Seoul)",
+        "value": "siv2@smilegate.com",
+        "url": "https://www.smilegateinvestment.com/en/contact.html",
+        "source": "https://www.smilegateinvestment.com/en/contact.html",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Type set to CVC because Smilegate Investment is the venture arm of the gaming group Smilegate (also a long-running independent-style VC since 1999). nextpacific.vc lists 16 portfolio companies; only those with a US HQ I could confirm are kept (HQs of micro1 vary by source: San Francisco vs Palo Alto; Katalyst per press release Broomfield CO, FinSMEs says Flagstaff AZ). Higgsfield, Appcharge etc. omitted because US HQ not confirmed. Baek In-su succeeded Nam Ki-moon as CEO in April 2026 (thebell); his LinkedIn URL not confirmed. Smilegate US team/stage focus from Harry Nam's LinkedIn post and Dealroom/Tech in Asia.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "sparklabs-group",
+      "name": "SparkLabs Group",
+      "name_ko": "스파크랩",
+      "type": "Accelerator",
+      "website": "https://www.sparklabsgroup.com/",
+      "about_url": "https://www.sparklabsgroup.com/network",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "https://www.sparklabsgroup.com/network",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Silicon Valley",
+          "state": "CA",
+          "source": "https://www.sparklabsgroup.com/network/ai-fund",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "SparkLabs AI Fund (launched Mar 2026) is based in Silicon Valley (early-stage AI; partnership with Arizona State University); SparkLabs Global Ventures also backs US companies. Exact street address not found on firm pages. No New York presence found.",
+      "aum": null,
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "sectors": [
+        "AI",
+        "Deep Tech",
+        "Enterprise/SaaS"
+      ],
+      "focus_source": "https://www.sparklabsgroup.com/network/ai-fund",
+      "us_portfolio": [
+        {
+          "company": "Nitra",
+          "note": "New York-based AI operating platform for healthcare practices; SparkLabs Global Ventures listed as investor; Series B $50M and Series A $22M announced Mar 2026",
+          "source": "https://www.sparklabsgroup.com/portfolio",
+          "as_of": "2026-12-01"
+        },
+        {
+          "company": "Vectara",
+          "note": "Enterprise generative-AI search platform, Santa Clara, CA; SparkLabs Global Ventures in $28.5M seed (May 2023)",
+          "source": "https://www.sparklabsgroup.com/portfolio/vectara",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "people": [
+        {
+          "name": "Bernard Moon",
+          "title": "Co-founder & Managing Partner, SparkLabs Group",
+          "role": "leader",
+          "linkedin": "https://linkedin.com/in/bernardmoon",
+          "source": "https://www.sparklabsgroup.com/who-we-are/bernard-moon",
+          "as_of": "2026-12-01"
+        },
+        {
+          "name": "Brian Behlendorf",
+          "title": "Managing Partner, SparkLabs AI Fund",
+          "role": "us_lead",
+          "linkedin": "https://www.linkedin.com/in/brianbehlendorf",
+          "source": "https://www.sparklabsgroup.com/network/ai-fund",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "SparkLabs Group general (partnerships, press)",
+        "value": "info@sparklabsglobal.com",
+        "url": "https://www.sparklabsgroup.com/contact",
+        "source": "https://www.sparklabsgroup.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Group of regional accelerators/funds, not a single fund. 'Seoul' HQ reflects SparkLabs Korea listed first on the network page; the group page does not state a headquarters. Group-level stats: 600+ startups since 2013 (firm). Selected portfolio also lists OpenAI, SpaceX, xAI, Anthropic (via SparkLabs Global Capital) but those were not individually verified here. Earlier address info@sparklabs.co.kr not found on the Korea contact page, so replaced with the group contact email. Brian Behlendorf's LinkedIn URL seen in search results (profile page title 'Brian Behlendorf - San Francisco Bay Area').",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "kakao-ventures",
+      "name": "Kakao Ventures",
+      "name_ko": "카카오벤처스",
+      "type": "CVC",
+      "website": "https://www.kakao.vc/",
+      "about_url": "https://www.kakao.vc/",
+      "hq": {
+        "city": "Seongnam (Pangyo)",
+        "country": "South Korea",
+        "source": "https://www.kakao.vc/en/contact",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [],
+      "us_presence_note": "No US office found. Invests in US startups from Korea: seed investments in US deep-tech startups Oligo Space and Tzafon (May 2025). No New York presence found.",
+      "aum": {
+        "usd_label": "KRW 430B+",
+        "usd": null,
+        "note": "Firm homepage shows 4300+ (unit: 100 million KRW) assets under management, i.e. KRW 430+ billion; not converted to USD",
+        "source": "https://www.kakao.vc/",
+        "as_of": "2026-12-01"
+      },
+      "stages": [
+        "Pre-seed",
+        "Seed",
+        "Series A"
+      ],
+      "sectors": [
+        "Deep Tech",
+        "AI",
+        "Health/Bio",
+        "Gaming/Media",
+        "Consumer"
+      ],
+      "focus_source": "https://www.kakao.vc/",
+      "us_portfolio": [
+        {
+          "company": "Oligo Space",
+          "note": "US space-tech startup (MIT/NASA JPL team); Kakao Ventures seed investment announced May 2025",
+          "source": "https://www.businesskorea.co.kr/news/articleView.html?idxno=243478",
+          "as_of": "2025-05-29"
+        },
+        {
+          "company": "Tzafon",
+          "note": "US multi-agent AI infrastructure startup; Kakao Ventures seed investment announced May 2025",
+          "source": "https://www.businesskorea.co.kr/news/articleView.html?idxno=243478",
+          "as_of": "2025-05-29"
+        }
+      ],
+      "people": [
+        {
+          "name": "Kim Ki-jun",
+          "title": "CEO | Partner",
+          "role": "leader",
+          "linkedin": "https://kr.linkedin.com/in/junkimvc",
+          "source": "https://www.kakao.vc/en/team/kimkijun",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Contact / business plan submission form (email address obfuscated on the page)",
+        "value": null,
+        "url": "https://www.kakao.vc/en/contact",
+        "source": "https://www.kakao.vc/en/contact",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Largely Korea-focused; homepage lists focus areas deep tech, services, digital healthcare and games. Stages inferred from 'early-stage' descriptions (Global Venturing Powerlist 2026 calls it the early-stage VC arm of Kakao), not a firm-published stage list. Business Korea describes Oligo Space and Tzafon as U.S. startups; HQ cities not confirmed. Contact emails on the firm's site are hidden behind email protection, so none recorded. Firm site lists HQ at Kakao Pangyo Agit, Seongnam-si.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "sk-telecom-americas",
+      "name": "SK Telecom Americas (SKTA)",
+      "name_ko": "SK텔레콤 아메리카스",
+      "type": "CVC",
+      "website": "https://www.skta.com/",
+      "about_url": "https://www.skta.com/",
+      "hq": {
+        "city": "Santa Clara",
+        "country": "United States",
+        "source": "https://www.skta.com/",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Santa Clara",
+          "state": "CA",
+          "source": "https://www.skta.com/",
+          "as_of": "2026-12-01"
+        },
+        {
+          "city": "New York",
+          "state": "NY",
+          "source": "https://linkedin.com/in/suhwansimonkim",
+          "as_of": "2026-12-01",
+          "evidence": "reported",
+          "evidence_note": "one team member's public LinkedIn profile; no firm-published New York office"
+        }
+      ],
+      "us_presence_note": "US-based corporate venture arm of SK Telecom (4151 Burton Dr, Santa Clara, CA per firm site). New York: only a team member's LinkedIn profile (Simon Kim, 'leading early stage deep tech investments ... in new york'); no firm-published New York office. Note SK Square Americas (a different SK entity) has a NYC office at 75 Rockefeller Plaza per eng.sk.com.",
+      "aum": null,
+      "stages": [
+        "Seed",
+        "Series A",
+        "Series B",
+        "Series C+"
+      ],
+      "sectors": [
+        "AI",
+        "Semiconductors/Hardware",
+        "Deep Tech",
+        "Enterprise/SaaS",
+        "Climate/Mobility"
+      ],
+      "focus_source": "https://www.skta.com/",
+      "us_portfolio": [
+        {
+          "company": "Anthropic",
+          "note": "San Francisco-based AI company; SK Telecom invested $100M (Aug 2023); listed in SKTA Spotlight Portfolios (investing entity in press is parent SK Telecom)",
+          "source": "https://www.koreaherald.com/article/3191077",
+          "as_of": "2023-08-13"
+        },
+        {
+          "company": "Perplexity",
+          "note": "US AI search startup; SK Telecom invested $10M (Jun 2024); listed in SKTA Spotlight Portfolios",
+          "source": "https://en.yna.co.kr/view/AEN20240613002900320",
+          "as_of": "2024-06-13"
+        },
+        {
+          "company": "Together AI",
+          "note": "San Francisco-founded US AI cloud startup; SK Telecom strategic investment (Mar 2025); listed in SKTA Spotlight Portfolios",
+          "source": "https://pulse.mk.co.kr/news/english/11271730",
+          "as_of": "2025-03-24"
+        }
+      ],
+      "people": [
+        {
+          "name": "Jaejoon Lee",
+          "title": "President, SK Telecom Americas",
+          "role": "leader",
+          "linkedin": "https://www.linkedin.com/in/jaejoon-lee-14b93a44",
+          "source": "https://www.linkedin.com/in/jaejoon-lee-14b93a44",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General inquiries (Santa Clara)",
+        "value": "info@skta.com",
+        "url": "https://www.skta.com/",
+        "source": "https://www.skta.com/",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Firm site (skta.com) lists 17 spotlight portfolio companies as logos linking to company sites (Anthropic, Perplexity, Together AI, Moloco, Inworld, Lambda, SiFive, Twelve Labs, Pindrop, SambaNova, IonQ, GGWP, others) with sector filters; deal-level details come from the cited press, where the investor named is usually SK Telecom itself. Press and aggregator sources disagree on city (Santa Clara per firm site and SK Telecom reports; Sunnyvale/Mountain View on LinkedIn aggregators). Jaejoon Lee's title is from his LinkedIn profile (President since Jan 2024); no firm page names him. Stages inferred from portfolio round labels, not firm-published.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "woori-venture-partners",
+      "name": "Woori Venture Partners",
+      "name_ko": "우리벤처파트너스",
+      "type": "CVC",
+      "website": "https://www.woorivp.com/",
+      "about_url": "https://www.woorivp.us/copy-of-about",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "https://www.woorivp.com/home/en/contact/contact.do",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Palo Alto",
+          "state": "CA",
+          "source": "https://www.woorivp.us/contact-8",
+          "as_of": "2026-12-01"
+        },
+        {
+          "city": "San Francisco",
+          "state": "CA",
+          "source": "https://www.woorivp.com/home/en/contact/contact.do",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "Woori Venture Partners US (350 Cambridge Ave, Palo Alto) is the US investment arm; parent site lists a 'Palo Alto' office tab with a San Francisco address (1 California St). thebell (Sep 2026) says the US entity makes ~5-6 US investments a year (~$25M deployed last year). No New York presence found.",
+      "aum": {
+        "usd_label": "KRW 1.497T (active fund size)",
+        "usd": null,
+        "note": "Firm site: 14 active funds with total fund size KRW 1,497B, 297 portfolio companies, as of 2026-10-31; CEO told Money Today (Feb 2026) AUM is ~KRW 1.4 trillion",
+        "source": "https://www.woorivp.com/",
+        "as_of": "2026-10-31"
+      },
+      "stages": [
+        "Seed",
+        "Series A",
+        "Series B",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Enterprise/SaaS",
+        "Health/Bio",
+        "Consumer",
+        "Climate/Mobility"
+      ],
+      "focus_source": "https://www.woorivp.us/copy-of-about",
+      "us_portfolio": [
+        {
+          "company": "Commonwealth Fusion Systems",
+          "note": "Devens, MA private fusion company; Woori Venture Partners joined Series B2 ($863M, Aug 2025)",
+          "source": "https://biz.chosun.com/en/en-finance/2025/08/29/LKI5JZD66BDI5KLRD3N3RWWTLI/",
+          "as_of": "2025-08-29"
+        },
+        {
+          "company": "Loft Orbital",
+          "note": "Silicon Valley satellite startup; Woori invested $7M in $150M Series C (Oct 2024) after $3M in 2021 Series B, sourced via its US entity",
+          "source": "https://www.sedaily.com/NewsView/2DFOJJA61F",
+          "as_of": "2024-10-23"
+        }
+      ],
+      "people": [
+        {
+          "name": "Kim Chang-gyu (김창규)",
+          "title": "CEO, Woori Venture Partners",
+          "role": "leader",
+          "linkedin": null,
+          "source": "https://www.mt.co.kr/index.php/future/2026/02/11/2026021020074330504",
+          "as_of": "2026-02-11"
+        },
+        {
+          "name": "Eunjung (Angela) Choi",
+          "title": "CEO, Woori Venture Partners US",
+          "role": "us_lead",
+          "linkedin": "https://www.linkedin.com/in/eun-jung-angela-choi-514149140",
+          "source": "https://www.woorivp.us/",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Woori VP US",
+        "value": "info@woorivp.us",
+        "url": "https://www.woorivp.us/contact-8",
+        "source": "https://www.woorivp.us/contact-8",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Type set to CVC: the firm is part of Woori Financial Group (acquired 2023) but also runs as a conventional VC. Sectors/stages for the US arm are from its own text (IT, tech-enabled healthcare, consumer) and thebell (AI-related, early stage); stages inferred. Angela Choi's LinkedIn URL was seen in a search result (profile lists 'CFO, Woori Venture Partners US, Dec 2020-present' and Partner at ACVC Partners), so the title may differ from the site's 'CEO'. thebell also names Moloco and BreezeBio as US portfolio but their HQs were not confirmed here. Korean parent contact webmaster@woorivp.com is a webmaster address, not used.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "hashed",
+      "name": "Hashed",
+      "name_ko": "해시드",
+      "type": "VC",
+      "website": "https://www.hashed.com/",
+      "about_url": "https://www.hashed.com/about",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "https://www.hashed.com/team/simon-kim/",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "San Francisco",
+          "state": "CA",
+          "source": "https://www.hashed.com/team/simon-kim/",
+          "as_of": "2026-12-01"
+        },
+        {
+          "city": "New York",
+          "state": "NY",
+          "source": "https://www.linkedin.com/posts/seojoonkim_joining-hashed-activity-7491144150361194496-4Kdd",
+          "as_of": "2026-08-06",
+          "evidence": "reported",
+          "evidence_note": "CEO LinkedIn post says the US venture team works from New York and San Francisco; no published address"
+        }
+      ],
+      "us_presence_note": "San Francisco office at 535 Mission St, 16th Floor (firm site footer). New York: CEO Simon Kim's LinkedIn post (6 Aug 2026) says Gurnoor Narula will lead US venture investments 'from New York and San Francisco' with Baek Kyoum Kim; no New York street address published by the firm.",
+      "aum": null,
+      "stages": [
+        "Pre-seed",
+        "Seed",
+        "Series A"
+      ],
+      "sectors": [
+        "AI",
+        "Crypto/Web3"
+      ],
+      "focus_source": "https://www.hashed.com/",
+      "us_portfolio": [
+        {
+          "company": "Aptos",
+          "note": "Layer-1 blockchain (Location: United States on Hashed's portfolio page)",
+          "source": "https://www.hashed.com/portfolio/",
+          "as_of": "2026-12-01"
+        },
+        {
+          "company": "Berachain",
+          "note": "EVM L1 blockchain (Location: United States on Hashed's portfolio page)",
+          "source": "https://www.hashed.com/portfolio/",
+          "as_of": "2026-12-01"
+        },
+        {
+          "company": "Ceramic",
+          "note": "Decentralized data network (Location: United States on Hashed's portfolio page)",
+          "source": "https://www.hashed.com/portfolio/",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "people": [
+        {
+          "name": "Simon Seojoon Kim",
+          "title": "CEO & Managing Partner",
+          "role": "leader",
+          "linkedin": "https://kr.linkedin.com/in/seojoonkim/ko",
+          "source": "https://www.hashed.com/team/simon-kim/",
+          "as_of": "2026-12-01"
+        },
+        {
+          "name": "Baek Kyoum Kim",
+          "title": "Partner (co-leads US venture investments, San Francisco)",
+          "role": "us_lead",
+          "linkedin": "https://www.linkedin.com/in/baekkyoumkim",
+          "source": "https://www.linkedin.com/posts/seojoonkim_joining-hashed-activity-7491144150361194496-4Kdd",
+          "as_of": "2026-08-06"
+        },
+        {
+          "name": "Gurnoor Singh Narula",
+          "title": "Investment lead for US venture investments (New York / San Francisco); listed as Investment Associate on firm team page",
+          "role": "us_lead",
+          "linkedin": null,
+          "source": "https://www.linkedin.com/posts/seojoonkim_joining-hashed-activity-7491144150361194496-4Kdd",
+          "as_of": "2026-08-06"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General contact (Seoul office)",
+        "value": "contact@hashed.com",
+        "url": "https://www.hashed.com/team/simon-kim/",
+        "source": "https://www.hashed.com/team/simon-kim/",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Crypto-focused VC that also backs AI and robotics (e.g. RLWRLD, Korea). US portfolio entries are taken from Hashed's own portfolio page (Location field); round details/dates were not verified. Aggregator AUM figures (e.g. ~$324M, privateequitylist) not used. Baek Kim's firm title is shown as Partner on the team page; the search snippet that labels the CFO role is nav text from the team list.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "crit-ventures",
+      "name": "CRIT Ventures",
+      "name_ko": "크릿벤처스",
+      "type": "CVC",
+      "website": "https://www.crit.vc/",
+      "about_url": "https://www.crit.vc/about",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "https://www.crit.vc/about",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Los Angeles",
+          "state": "CA",
+          "source": "https://www.businesskorea.co.kr/news/articleView.html?idxno=252954",
+          "as_of": "2025-09-24"
+        },
+        {
+          "city": "Palo Alto",
+          "state": "CA",
+          "source": "https://www.businesskorea.co.kr/news/articleView.html?idxno=252954",
+          "as_of": "2025-09-24"
+        }
+      ],
+      "us_presence_note": "Crit Ventures USA (US subsidiary of Com2uS-affiliated CRIT Ventures) has an LA branch (blockchain focus) and a Palo Alto branch (early-stage tech) per Business Korea; Korea Daily (Nov 2025) confirms a Palo Alto office following Los Angeles. CEO calls the US the core 2026 strategy (thebell, Jan 2026). No New York office found, but two recent portfolio companies are New York-based.",
+      "aum": {
+        "usd_label": "KRW 340B",
+        "usd": null,
+        "note": "Firm about page: AUM KRW 340 billion (3,400억 원) since founding in Aug 2020; page undated",
+        "source": "https://www.crit.vc/about",
+        "as_of": "2026-12-01"
+      },
+      "stages": [
+        "Seed",
+        "Series A",
+        "Series B"
+      ],
+      "sectors": [
+        "Gaming/Media",
+        "AI",
+        "Deep Tech",
+        "Crypto/Web3",
+        "Consumer",
+        "Health/Bio"
+      ],
+      "focus_source": "https://www.crit.vc/about",
+      "us_portfolio": [
+        {
+          "company": "Ology Group (Ologie)",
+          "note": "New York-based K-medical-beauty platform; CRIT Ventures investment announced Mar 2026",
+          "source": "https://www.asiae.co.kr/en/article/2026030310241231233",
+          "as_of": "2026-03-03"
+        },
+        {
+          "company": "Sopo (Kkini)",
+          "note": "Korean fast-casual brand HQ'd in Delaware with its first store in Manhattan; CRIT Ventures investment announced Mar 2026",
+          "source": "https://www.asiae.co.kr/en/article/2026030310241231233",
+          "as_of": "2026-03-03"
+        }
+      ],
+      "people": [
+        {
+          "name": "Jaejoon Song (송재준)",
+          "title": "Founder & CEO (대표이사)",
+          "role": "leader",
+          "linkedin": "https://kr.linkedin.com/in/songjaejoon",
+          "source": "https://www.crit.vc/team/",
+          "as_of": "2026-12-01"
+        },
+        {
+          "name": "Lee Jong-hyuk (이종혁)",
+          "title": "Director (이사), heads the Palo Alto branch",
+          "role": "us_lead",
+          "linkedin": null,
+          "source": "https://www.businesskorea.co.kr/news/articleView.html?idxno=252954",
+          "as_of": "2025-09-24"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General contact (Seoul)",
+        "value": "contact@crit.vc",
+        "url": "https://www.crit.vc/about",
+        "source": "https://www.crit.vc/about",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Firm site names the US companies via its portfolio page too (e.g. Early Health, Remix, OpenLedger, Lo:Tech) but only Ology and Sopo have a source I read stating US location. Type kept as CVC (Com2uS affiliate, founder is Com2uS Global CIO). Artue (Habitus Associates) is a strategic investment by Crit Ventures USA but the company's HQ was not confirmed to be in the US. Stages from firm text (Seed to Series B).",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "strong-ventures",
+      "name": "Strong Ventures",
+      "name_ko": "스트롱벤처스",
+      "type": "VC",
+      "website": "https://strongvc.com/",
+      "about_url": "https://strongvc.super.site/",
+      "hq": {
+        "city": "Los Angeles",
+        "country": "United States",
+        "source": "https://www.linkedin.com/company/strong-ventures",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Los Angeles",
+          "state": "CA",
+          "source": "https://strongvc.super.site/",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "Based in Los Angeles and Seoul (firm site); seed-to-pre-A investor in US and Korean startups. LA address 3435 Wilshire Blvd per Private Equity International profile. No New York office found.",
+      "aum": null,
+      "stages": [
+        "Seed"
+      ],
+      "sectors": [
+        "Enterprise/SaaS",
+        "Consumer"
+      ],
+      "focus_source": "https://strongvc.super.site/",
+      "us_portfolio": [
+        {
+          "company": "LeadIQ",
+          "note": "San Francisco sales-prospecting SaaS; Strong Ventures joined the $30M Series B (Oct 2021). Also on Strong's portfolio page",
+          "source": "https://www.prnewswire.com/news-releases/leadiq-raises-30m-series-b-led-by-cathay-innovation-to-make-sales-teams-hyper-efficient-301390049.html",
+          "as_of": "2021-10-01"
+        },
+        {
+          "company": "AuditBoard (now Optro)",
+          "note": "Los Angeles-area compliance software company (HQ per TechCrunch 2018); listed on Strong's portfolio page as exit",
+          "source": "https://strongvc.notion.site/",
+          "as_of": "2026-12-01"
+        },
+        {
+          "company": "ChannelMeter",
+          "note": "San Francisco YouTube analytics software (HQ per PitchBook profile); listed on Strong's portfolio page",
+          "source": "https://strongvc.notion.site/",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "people": [
+        {
+          "name": "Kihong Bae",
+          "title": "Managing Partner",
+          "role": "leader",
+          "linkedin": "https://www.linkedin.com/in/kihongbae",
+          "source": "https://www.privateequityinternational.com/institution-profiles/strong-ventures.html",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Pitch / general inquiries",
+        "value": "info@strongvc.com",
+        "url": "https://strongvc.super.site/",
+        "source": "https://strongvc.super.site/",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Co-founder John Nahm's LinkedIn shows he left Strong Ventures in Jan 2023 (still listed as Co-Founder and Managing Partner by PEI), so not listed as a current person. Kihong Bae LinkedIn URL seen in search result (shows Managing Partner, current). Brandboom removed: HQ not verified. No AUM published. Firm site says initial checks $100K-$1M, 270+ portfolio companies, $150M+ invested.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "sbva",
+      "name": "SBVA",
+      "name_ko": "SBVA (소프트뱅크벤처스아시아)",
+      "type": "VC",
+      "website": "https://sbvacorp.com/en",
+      "about_url": "https://sbvacorp.com/en/company",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "https://sbvacorp.com/en",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [],
+      "us_presence_note": "Firm site lists a USA office but gives no city. Invests in US startups (ImpriMed, Tacta Systems, You.com); Aug 2026 press: venture partner Kaz Yoshimaru to lead advisory/structuring for a new fund focused on US startups. No New York presence found.",
+      "aum": {
+        "usd_label": "$2B+",
+        "usd": 2000000000,
+        "note": "Firm history: 'Reached USD 2 billion AUM' (2022); site also says it has invested over $2 billion in 300+ startups over 20 years",
+        "source": "https://sbvacorp.com/en/company",
+        "as_of": "2022"
+      },
+      "stages": [
+        "Seed",
+        "Series A",
+        "Series B",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Enterprise/SaaS",
+        "Health/Bio",
+        "Deep Tech"
+      ],
+      "focus_source": "https://sbvacorp.com/en/company",
+      "us_portfolio": [
+        {
+          "company": "ImpriMed",
+          "note": "Mountain View, CA AI precision-medicine company; SBVA led $23M Series A (Dec 2023)",
+          "source": "https://www.imprimedicine.com/press/imprimed-raises-23-million-series-a-round",
+          "as_of": "2023-12-19"
+        },
+        {
+          "company": "Tacta Systems",
+          "note": "Palo Alto, CA robotics company; SBVA co-led $64M Series A (June 2025)",
+          "source": "https://www.siliconlegal.com/sls-client-tacta-systems-raises-75mm-round-from-americas-frontier-fund-sbva-and-others/",
+          "as_of": "2025-06-27"
+        },
+        {
+          "company": "You.com",
+          "note": "US AI search startup; SBVA participated in $50M Series B (Sept 2024)",
+          "source": "https://www.kedglobal.com/us/venture-capital/newsView/ked202410230008",
+          "as_of": "2024-10-23"
+        }
+      ],
+      "people": [
+        {
+          "name": "JP Lee",
+          "title": "CEO",
+          "role": "leader",
+          "linkedin": "https://www.linkedin.com/in/jplee01",
+          "source": "https://sbvacorp.com/en",
+          "as_of": "2026-12-01"
+        },
+        {
+          "name": "Kaz Yoshimaru",
+          "title": "Venture Partner (US investing; to lead structuring of new US-startup fund)",
+          "role": "us_lead",
+          "linkedin": "https://www.linkedin.com/in/kaz-yoshimaru-8743a1187",
+          "source": "https://www.prnewswire.com/news-releases/sbva-appoints-two-global-investment-veterans-as-venture-partners-to-strengthen-portfolio-growth-support-302860264.html",
+          "as_of": "2026-08-26"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Investment inquiries form",
+        "value": null,
+        "url": "https://sbvacorp.com/en",
+        "source": "https://sbvacorp.com/en",
+        "as_of": "2026-12-01"
+      },
+      "notes": "www.sbva.vc has an SSL error; sbvacorp.com/en and sbva.vc load. JP Lee's title on the Korean site is 대표이사 (CEO) and the 2026 press release calls him CEO (earlier pass said 'CEO and Managing Partner', not seen). Kaz Yoshimaru is a Venture Partner, not a head of a US office; his LinkedIn search result still shows a SoftBank title, so the URL is from search only. Earlier KRW 3 trillion AUM figure (FN, Aug 2026) not re-confirmed from the article text, so replaced with the firm-published $2B (2022).",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "name_ko": "삼성넥스트",
+      "about_url": "https://www.samsungnext.com/",
+      "us_offices": [
+        {
+          "city": "Mountain View",
+          "state": "CA",
+          "source": "https://www.samsungnext.com/team",
+          "as_of": "2026-12-01"
+        },
+        {
+          "city": "New York",
+          "state": "NY",
+          "source": "https://www.linkedin.com/company/samsung-next",
+          "as_of": "2026-12-01",
+          "evidence": "reported",
+          "evidence_note": "LinkedIn company page and a Samsung Research America locations page list New York; no firm-published address"
+        }
+      ],
+      "us_presence_note": "US-based corporate venture arm of Samsung Electronics (Mountain View). LinkedIn company page lists a New York office (30 W 26th St per Samsung Research America locations page); a New York on-site Investor role was posted June 24, 2026 (VC Tavern). Site cites 4 global offices without naming cities.",
+      "aum": null,
+      "stages": [
+        "Pre-seed",
+        "Seed",
+        "Series A",
+        "Series B",
+        "Series C+",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Health/Bio",
+        "Deep Tech",
+        "Crypto/Web3",
+        "Gaming/Media",
+        "Semiconductors/Hardware",
+        "Climate/Mobility"
+      ],
+      "us_portfolio": [
+        {
+          "company": "Apptronik",
+          "note": "Austin, TX humanoid robotics company (HQ per Reuters, Feb 2026); named on Samsung Next homepage under Robotics",
+          "source": "https://www.samsungnext.com/",
+          "as_of": "2026-12-01"
+        },
+        {
+          "company": "Base Power",
+          "note": "Austin, TX home-battery energy company (HQ per Business Wire, Apr 2025); Samsung Next published 'Why we invested in Base Power' on LinkedIn",
+          "source": "https://www.linkedin.com/posts/samsung-next_why-we-invested-in-base-power-creating-the-activity-7381821405966938112-Hm5R",
+          "as_of": "2025-10"
+        }
+      ],
+      "people": [
+        {
+          "name": "David Lee",
+          "title": "Head of Samsung Next",
+          "role": "leader",
+          "linkedin": "https://www.linkedin.com/in/davidlee10",
+          "source": "https://www.samsungnext.com/team",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Pitch us",
+        "value": "pitch@samsungnext.com",
+        "url": "https://www.samsungnext.com/contact",
+        "source": "https://www.samsungnext.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Site: 350+ companies backed, investing since 2012, invests across all stages as a minority non-lead partner, checks $50K-$25MM; $2.4B invested figure from earlier pass not re-seen, AUM not published. Jonathan Machado (earlier listed as NYC lead) removed: not on the current team page and his LinkedIn headline now reads 'Stealth VC'. Perplexity left out (HQ not verified).",
+      "id": "samsung-next",
+      "name": "Samsung Next",
+      "type": "CVC",
+      "website": "https://www.samsungnext.com/",
+      "hq": {
+        "city": "Mountain View",
+        "country": "United States",
+        "source": "https://www.samsungnext.com/team",
+        "as_of": "2026-12-01"
+      },
+      "focus_source": "https://www.samsungnext.com/",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "name_ko": "네이버 D2SF",
+      "about_url": "https://d2sf.naver.com/en",
+      "us_offices": [
+        {
+          "city": "Redwood City",
+          "state": "CA",
+          "source": "https://www.linkedin.com/company/naverd2sf",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "NAVER D2SF US opened in the SF Bay Area in Oct 2024 (opening reception in Palo Alto) to invest in US early-stage AI, consumer and enterprise software; LinkedIn lists a Redwood City, CA office. No New York office found (NAVER's separate US vehicle, NAVER Ventures, was announced for Silicon Valley in June 2025).",
+      "aum": null,
+      "stages": [
+        "Seed",
+        "Series A"
+      ],
+      "sectors": [
+        "AI",
+        "Deep Tech",
+        "Health/Bio",
+        "Climate/Mobility",
+        "Enterprise/SaaS",
+        "Consumer"
+      ],
+      "us_portfolio": [
+        {
+          "company": "Summer Robotics",
+          "note": "California-based machine-vision startup; D2SF invested in its Series A led by Applied Ventures (Oct 2025)",
+          "source": "https://en.wowtale.net/2025/10/15/232465/",
+          "as_of": "2025-10-15"
+        },
+        {
+          "company": "Rembrand",
+          "note": "Silicon Valley-based in-scene advertising startup (HQ per PEI); D2SF joined $23M Series A (Jan 2025); D2SF portfolio tags it SF Bay Area",
+          "source": "https://d2sf.naver.com/en/story/12",
+          "as_of": "2025-01-13"
+        }
+      ],
+      "people": [
+        {
+          "name": "Sanghwan Yang",
+          "title": "Head of NAVER D2SF",
+          "role": "leader",
+          "linkedin": "https://linkedin.com/in/sanghwan-yang-9966239a",
+          "source": "https://finance.yahoo.com/technology/articles/naver-d2sf-invests-f4ge-defense-003000092.html",
+          "as_of": "2026-08-25"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "NAVER D2SF LinkedIn company page",
+        "value": null,
+        "url": "https://www.linkedin.com/company/naverd2sf",
+        "source": "https://www.linkedin.com/company/naverd2sf",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Firm site says it invests mainly Seed to Series A in AI, robotics, autonomous driving, healthcare, AR/VR. YJ Park (Head of US, Oct 2024) removed: he later became GP of NAVER Ventures, per Global Venturing. No contact email found on the D2SF site (/en/contact is 404). Yang's LinkedIn URL seen via search; the headline reads 'Founder & Head of D2SF'. Claythis and YesPlz (2024) not verified as US HQ so omitted.",
+      "id": "naver-d2sf",
+      "name": "NAVER D2SF",
+      "type": "CVC",
+      "website": "https://d2sf.naver.com/en",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "https://www.linkedin.com/company/naverd2sf",
+        "as_of": "2026-12-01"
+      },
+      "focus_source": "https://d2sf.naver.com/en",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "name_ko": "SK하이닉스 벤처스",
+      "about_url": "https://www.skhynix.com/ventures/UI-FR-VT01/",
+      "us_offices": [
+        {
+          "city": "San Jose",
+          "state": "CA",
+          "source": "https://www.skhynix.com/ventures/UI-FR-VT01/",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "Venture team of SK hynix with 11 listed members in San Jose, CA and 6 in Shanghai (firm page). CVC brand 'SK hynix Ventures' launched Sept 17-18, 2026 at an event in Silicon Valley; CVC activity since 2015. No New York presence found.",
+      "aum": null,
+      "stages": [
+        "Seed",
+        "Series A",
+        "Series B",
+        "Series C+"
+      ],
+      "sectors": [
+        "AI",
+        "Semiconductors/Hardware",
+        "Deep Tech"
+      ],
+      "us_portfolio": [
+        {
+          "company": "Fabric8Labs",
+          "note": "San Diego, CA electrochemical additive manufacturing company; SK hynix joined $50M round led by NEA and Intel Capital (Nov 2025)",
+          "source": "https://www.fabric8labs.com/fabric8labs-funding-nov-2025/",
+          "as_of": "2025-11-13"
+        },
+        {
+          "company": "Avicena",
+          "note": "Sunnyvale, CA microLED optical-interconnect company; SK hynix Ventures joined $100M+ Series C (Nov 2026)",
+          "source": "https://aipressroom.com/avicena-100m-ai-interconnects/",
+          "as_of": "2026-11-24"
+        },
+        {
+          "company": "Etched",
+          "note": "US AI-chip startup (listed on firm portfolio page); SK hynix joined Series C announced July 2026",
+          "source": "https://www.globenewswire.com/news-release/2026/07/23/3332366/0/en/etched-raises-300m-at-a-10-3-billion-valuation-to-scale-production-of-frontier-scale-inference-hardware.html",
+          "as_of": "2026-07-23"
+        }
+      ],
+      "people": [
+        {
+          "name": "Heejin Chung",
+          "title": "SVP and Head of Venture Investment, SK hynix (Sr. VP, SK hynix Ventures America, San Jose)",
+          "role": "leader",
+          "linkedin": null,
+          "source": "https://news.skhynix.com/en/skhynix-ventures-story/",
+          "as_of": "2026-10-02"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "SK hynix Ventures",
+        "value": "skhynixventures@skhynix.com",
+        "url": "https://www.skhynix.com/ventures/UI-FR-VT01/",
+        "source": "https://www.skhynix.com/ventures/UI-FR-VT01/",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Parent SK hynix is HQ'd in Icheon, South Korea; the venture team's published base is San Jose. Heejin Chung LinkedIn URL not seen (only aggregator profiles), so left null. Firm page lists portfolio names without HQs; HQs above come from the cited company/press pages (Etched HQ only described as 'US-based' by TechRadar). Fabric8Labs entry was previously sourced to PitchBook only; now sourced to the company's own release.",
+      "id": "sk-hynix-ventures",
+      "name": "SK hynix Ventures",
+      "type": "CVC",
+      "website": "https://www.skhynix.com/ventures/UI-FR-VT01/",
+      "hq": {
+        "city": "San Jose",
+        "country": "United States",
+        "source": "https://www.skhynix.com/ventures/UI-FR-VT01/",
+        "as_of": "2026-12-01"
+      },
+      "focus_source": "https://news.skhynix.com/en/sk-hynix-ventures/",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "name_ko": "크래프톤",
+      "about_url": "https://www.krafton.com/en/",
+      "us_offices": [
+        {
+          "city": "El Segundo",
+          "state": "CA",
+          "source": "https://job-boards.greenhouse.io/kraftonamericas",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "Game publisher with strategic startup investments, not a dedicated VC. KRAFTON Americas (El Segundo, CA) is its operating office for publishing, creative and general operations, not an investing office. Only one US startup deal confirmed: Neon Commerce Series A, July 2026 (described by Seedtable as Krafton's first US investment). No New York office found.",
+      "aum": null,
+      "stages": [
+        "Seed",
+        "Series A",
+        "Series B"
+      ],
+      "sectors": [
+        "Gaming/Media",
+        "AI",
+        "Fintech"
+      ],
+      "us_portfolio": [
+        {
+          "company": "Neon Commerce",
+          "note": "San Francisco game-commerce infrastructure startup (HQ per Tracxn); Krafton joined $13M Series A as strategic investor, July 2026",
+          "source": "https://gamesbeat.com/neon-raises-13m-series-a-to-expand-direct-to-consumer-commerce-for-games-exclusive/",
+          "as_of": "2026-07-22"
+        }
+      ],
+      "people": [
+        {
+          "name": "Changhan Kim",
+          "title": "CEO, KRAFTON Inc.",
+          "role": "leader",
+          "linkedin": "https://kr.linkedin.com/in/changhan-kim-58964310a",
+          "source": "https://www.krafton.com/en/news/press/the-wall-street-journal/",
+          "as_of": "2026-09-08"
+        }
+      ],
+      "contact": null,
+      "notes": "Weak fit: Krafton is a game company that invests strategically; no investor contact or investing team page found on krafton.com. Seedtable (third party) lists 11 deals, stages Seed to Series D (3 Seed, 5 Series A, 2 Series B, 1 Series D) and shows Neon as the first US cheque. Only 1 sourced US portfolio company, so kept but flagged. Chairman Chang Byung-gyu is also named on the site; CEO shown as leader. Changhan Kim LinkedIn URL seen in a search result.",
+      "id": "krafton",
+      "name": "Krafton (strategic investments)",
+      "type": "CVC",
+      "website": "https://www.krafton.com/en/",
+      "hq": {
+        "city": "Seongnam (Bundang-gu)",
+        "country": "South Korea",
+        "source": "https://seedtable.com/companies/krafton/investments",
+        "as_of": "2026-12-01"
+      },
+      "focus_source": "https://seedtable.com/companies/krafton/investments",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "kdb-silicon-valley",
+      "name": "KDB Silicon Valley",
+      "name_ko": "KDB실리콘밸리",
+      "type": "CVC",
+      "website": "https://www.kdb.co.kr/BZCOWS00N01.act?wcmsPath=/hmp/ch/gm/sv/CHGMSV1101.html&GmBrnId=SV&_mnuId=IHIHGM2127&GmMlngTc=en&jobNotice=Y",
+      "about_url": "https://www.kdb.co.kr/BZCOWS00N01.act?wcmsPath=/hmp/ch/gm/sv/CHGMSV1102.html&GmBrnId=SV&_mnuId=IHIHGM2128&GmMlngTc=en&jobNotice=Y",
+      "hq": {
+        "city": "Mountain View",
+        "country": "United States",
+        "source": "https://www.kdb.co.kr/BZCOWS00N01.act?wcmsPath=/hmp/ch/gm/sv/CHGMSV1105.html&GmBrnId=SV&_mnuId=IHIHGM2130&GmMlngTc=en&jobNotice=Y",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Mountain View",
+          "state": "CA",
+          "source": "https://www.kdb.co.kr/BZCOWS00N01.act?wcmsPath=/hmp/ch/gm/sv/CHGMSV1105.html&GmBrnId=SV&_mnuId=IHIHGM2130&GmMlngTc=en&jobNotice=Y",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "KDB Silicon Valley LLC is a US-based venture capital subsidiary of Korea Development Bank, established 2021 in Mountain View (888 Villa Street, 5th Floor). Makes direct startup investments and indirect fund investments. No New York office found (portfolio company Amogy is Brooklyn-based).",
+      "aum": null,
+      "stages": [
+        "Seed",
+        "Series A",
+        "Series B"
+      ],
+      "sectors": [
+        "Climate/Mobility",
+        "Health/Bio",
+        "Deep Tech"
+      ],
+      "focus_source": "https://www.caplight.com/investor/kdb-co-kr",
+      "us_portfolio": [
+        {
+          "company": "Amogy",
+          "note": "Brooklyn, NY ammonia-to-power company; round led by Korea Development Bank and KDB Silicon Valley LLC, $23M extension (July 2025)",
+          "source": "https://techcrunch.com/2025/07/15/amogy-raises-80m-to-power-ships-and-data-centers-with-ammonia/",
+          "as_of": "2025-07-15"
+        },
+        {
+          "company": "ImpriMed",
+          "note": "Mountain View, CA AI precision-medicine company; KDB Silicon Valley participated in $23M Series A (Dec 2023)",
+          "source": "https://www.imprimedicine.com/press/imprimed-raises-23-million-series-a-round",
+          "as_of": "2023-12-19"
+        },
+        {
+          "company": "Pascal",
+          "note": "Watertown, MA solid-state refrigerant startup (HQ per RecodeX); KDB Silicon Valley participated in $8.5M venture round (Oct 2026)",
+          "source": "https://recodex.pro/pascal-raises-9-3m-to-test-solid-state-refrigerants-as-hfc-cooling-alternative/",
+          "as_of": "2026-10-22"
+        }
+      ],
+      "people": [
+        {
+          "name": "Youn Kyu Park",
+          "title": "CEO (signs the CEO Message on the firm site)",
+          "role": "leader",
+          "linkedin": null,
+          "source": "https://www.kdb.co.kr/BZCOWS00N01.act?wcmsPath=/hmp/ch/gm/sv/CHGMSV1102.html&GmBrnId=SV&_mnuId=IHIHGM2128&GmMlngTc=en&jobNotice=Y",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "KDB Silicon Valley",
+        "value": "kdb_sv@kdb.co.kr",
+        "url": "https://www.kdb.co.kr/BZCOWS00N01.act?wcmsPath=/hmp/ch/gm/sv/CHGMSV1105.html&GmBrnId=SV&_mnuId=IHIHGM2130&GmMlngTc=en&jobNotice=Y",
+        "source": "https://www.kdb.co.kr/BZCOWS00N01.act?wcmsPath=/hmp/ch/gm/sv/CHGMSV1105.html&GmBrnId=SV&_mnuId=IHIHGM2130&GmMlngTc=en&jobNotice=Y",
+        "as_of": "2026-12-01"
+      },
+      "notes": "HQ corrected to Mountain View (the firm is the US subsidiary; parent KDB is in Seoul). Firm site states no stages or sectors; stages/sectors inferred from the portfolio deals above and a Caplight description (early-stage, cross-sector, Korean founders or connections). Youn Kyu Park's title is only given as the CEO Message signatory and no LinkedIn profile was identified (a 'Yoon Kyu Park' search hit is a different CoreWeave person, not used). Bank-owned; also invests in VC funds.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "korea-investment-partners",
+      "name": "Korea Investment Partners",
+      "name_ko": "한국투자파트너스",
+      "type": "VC",
+      "website": "https://partners.koreainvestment.com/",
+      "about_url": "https://partners.koreainvestment.com/about",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "https://partners.koreainvestment.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Sunnyvale",
+          "state": "CA",
+          "source": "https://partners.koreainvestment.com/about",
+          "as_of": "2026-12-01"
+        },
+        {
+          "city": "Los Altos",
+          "state": "CA",
+          "source": "https://partners.koreainvestment.com/contact",
+          "as_of": "2026-12-01"
+        },
+        {
+          "city": "Santa Clara",
+          "state": "CA",
+          "source": "https://www.thebell.co.kr/front/newsview.asp?key=202609111529139800102026",
+          "as_of": "2026-09-11"
+        }
+      ],
+      "us_presence_note": "KIP US opened in Sunnyvale in 2016 (firm site); David Suh named head of KIP US in March 2026; invests in US mostly through Korean-domiciled funds, no separate US fund as of March 2026 (topdaily). No New York presence found.",
+      "aum": {
+        "usd_label": "~$3.35B",
+        "usd": 3350000000,
+        "note": "'about US$3.35 billion' total AUM, ~70 funds, per firm's LinkedIn company page (data build 2026-11-12)",
+        "source": "https://www.linkedin.com/company/kipvc",
+        "as_of": "2026-11-12"
+      },
+      "stages": [
+        "Series A",
+        "Series B",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Semiconductors/Hardware",
+        "Health/Bio",
+        "Gaming/Media",
+        "Fintech",
+        "Consumer"
+      ],
+      "focus_source": "https://partners.koreainvestment.com/about",
+      "us_portfolio": [
+        {
+          "company": "Anthropic",
+          "note": "Early investor (Aug 2024 per Smartkarma est. $10M); HQ San Francisco",
+          "source": "https://en.topdaily.kr/articles/11957",
+          "as_of": "2026-03-04"
+        },
+        {
+          "company": "Phantom AI",
+          "note": "Autonomous-driving software, ~4.3x return per press; HQ Mountain View, CA",
+          "source": "https://en.topdaily.kr/articles/11957",
+          "as_of": "2026-03-04"
+        },
+        {
+          "company": "Auris Health",
+          "note": "US surgical robotics; exited at ~3x per press",
+          "source": "https://en.topdaily.kr/articles/11957",
+          "as_of": "2026-03-04"
+        }
+      ],
+      "people": [
+        {
+          "name": "Mahnsoon Hwang",
+          "title": "Chief Executive Officer",
+          "role": "leader",
+          "linkedin": null,
+          "source": "https://partners.koreainvestment.com/team",
+          "as_of": "2026-12-01"
+        },
+        {
+          "name": "David Suh",
+          "title": "Managing Director, Head of KIP US",
+          "role": "us_lead",
+          "linkedin": "https://www.linkedin.com/in/ddj316",
+          "source": "https://partners.koreainvestment.com/team",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Contact form (firm site)",
+        "value": null,
+        "url": "https://partners.koreainvestment.com/contact",
+        "source": "https://partners.koreainvestment.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "notes": "US city is inconsistent across sources: Los Altos (firm contact page), Sunnyvale (firm history), Santa Clara (thebell Sep 2026), 'San Francisco' (LinkedIn company page). David Suh LinkedIn URL taken from a link on his roundfunded.com profile (verify). Firm LinkedIn page https://www.linkedin.com/company/kipvc. Xpanner (KIP-led $18M bridge May 2026) removed from portfolio because its US HQ vs Seoul base is unclear. Hwang LinkedIn not found.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "mirae-asset-venture-investment",
+      "name": "Mirae Asset Venture Investment",
+      "name_ko": "미래에셋벤처투자",
+      "type": "VC",
+      "website": "http://venture.miraeasset.co.kr/en/",
+      "about_url": "http://venture.miraeasset.co.kr/company.jsp",
+      "hq": {
+        "city": "Seongnam (Pangyo)",
+        "country": "South Korea",
+        "source": "http://venture.miraeasset.co.kr/contact.jsp",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [],
+      "us_presence_note": "KOSDAQ-listed Mirae Asset group VC; no own US office (Seoul branch and Pangyo HQ only). Invests in US startups directly and via Global Unicorn funds; group US affiliates listed on firm site.",
+      "aum": {
+        "usd_label": "~KRW 1.9T",
+        "usd": null,
+        "note": "KRW 1,904.0 billion AUM and 44 funds as of 2026-06-30 (firm site); USD not stated",
+        "source": "http://venture.miraeasset.co.kr/company.jsp",
+        "as_of": "2026-06-30"
+      },
+      "stages": [
+        "Series A",
+        "Series B",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Health/Bio",
+        "Semiconductors/Hardware",
+        "Gaming/Media",
+        "Fintech"
+      ],
+      "focus_source": "http://venture.miraeasset.co.kr/company.jsp",
+      "us_portfolio": [
+        {
+          "company": "Moloco",
+          "note": "Invested KRW 13B in US AI ad-tech firm (Silicon Valley), per press",
+          "source": "https://www.seoulfn.com/news/articleView.html?idxno=452494",
+          "as_of": "2022-04-15"
+        },
+        {
+          "company": "Erebor",
+          "note": "Mirae Asset Venture Investment and Mirae Asset Capital joined ~$350M round led by Lux Capital (Feb 2026); US national bank",
+          "source": "https://en.bloomingbit.io/feed/news/108083",
+          "as_of": "2026-03-17"
+        }
+      ],
+      "people": [
+        {
+          "name": "Eung-suk Kim",
+          "title": "Vice Chairman & CEO (대표이사 부회장)",
+          "role": "leader",
+          "linkedin": null,
+          "source": "http://venture.miraeasset.co.kr/company.jsp",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General inquiries (published on firm site)",
+        "value": "miraeventure@miraeasset.com",
+        "url": "http://venture.miraeasset.co.kr/contact.jsp",
+        "source": "http://venture.miraeasset.co.kr/ourworks.jsp",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Corrected: earlier entry pointed at miraeasset.us, which is Mirae Asset Global Investments (USA) (separate firm entry). Firm site portfolio also lists Woebot, Ensoma, Aktis Oncology, Casma Therapeutics (US HQ not verified here). No NYC presence for the venture arm itself; group affiliates (Mirae Asset Securities NY investment corp, Global X) are in New York. Korean-language site is the primary one; HQ is Pangyo, Seongnam (Seoul branch in Gangnam).",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "samsung-catalyst-fund",
+      "name": "Samsung Catalyst Fund",
+      "name_ko": "삼성 카탈리스트 펀드",
+      "type": "CVC",
+      "website": "https://samsungcatalyst.com/",
+      "about_url": "https://samsungcatalyst.com/about/",
+      "hq": {
+        "city": "San Jose",
+        "country": "United States",
+        "source": "https://samsungcatalyst.com/",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "San Jose",
+          "state": "CA",
+          "source": "https://samsungcatalyst.com/",
+          "as_of": "2026-12-01"
+        },
+        {
+          "city": "Menlo Park",
+          "state": "CA",
+          "source": "https://www.linkedin.com/company/samsungcatalystfund",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "U.S.-based fund fully owned by Samsung Electronics (HQ 3655 N 1st St, San Jose per firm site; also Seoul and Tel Aviv). No New York office; lead investment in NYC-based Normal Computing (Mar 2026).",
+      "aum": null,
+      "stages": [
+        "Seed",
+        "Series A",
+        "Series B",
+        "Series C+"
+      ],
+      "sectors": [
+        "AI",
+        "Enterprise/SaaS",
+        "Deep Tech",
+        "Semiconductors/Hardware"
+      ],
+      "focus_source": "https://samsungcatalyst.com/about/",
+      "us_portfolio": [
+        {
+          "company": "Normal Computing",
+          "note": "Led $50M strategic round, Mar 2026; New York, NY",
+          "source": "https://www.prnewswire.com/news-releases/normal-computing-raises-50m-led-by-samsung-catalyst-to-accelerate-silicon-design-and-solve-ai-hardware-energy-crisis-302724819.html",
+          "as_of": "2026-03-25"
+        },
+        {
+          "company": "OXMIQ Labs",
+          "note": "Co-led $35M Series A, Jul 2026; Campbell, CA",
+          "source": "https://oxmiq.ai/blog-oxmiq-raises-35m-series-a",
+          "as_of": "2026-07-01"
+        },
+        {
+          "company": "Eliyan",
+          "note": "Co-led $60M Series B with Tiger Global, Mar 2024; Santa Clara, CA",
+          "source": "https://eliyan.com/press-release/eliyan-closes-60-million-series-b-funding-round/",
+          "as_of": "2024-03-25"
+        }
+      ],
+      "people": [
+        {
+          "name": "David (Dede) Goldschmidt",
+          "title": "Senior Vice President, Managing Director and Head of Samsung Catalyst Fund",
+          "role": "leader",
+          "linkedin": "https://linkedin.com/in/david-dede-goldschmidt-21244",
+          "source": "https://samsungcatalyst.com/team/david-dede-goldschmidt/",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Firm LinkedIn page",
+        "value": null,
+        "url": "https://www.linkedin.com/company/samsungcatalystfund",
+        "source": "https://samsungcatalyst.com/",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Anthropic removed from portfolio: Anthropic's Series H release names 'Samsung' as a strategic partner, not Catalyst Fund specifically. Menlo Park office is from the LinkedIn company snippet only. Firm site shows locations in San Jose, Seoul and Tel Aviv (Goldschmidt's bio photo caption cites both San Jose HQ and Tel Aviv offices); no separate us_lead named. catalyst@samsung.com appears only on third-party directories, not confirmed on firm pages fetched, so not used.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "naver-ventures",
+      "name": "NAVER Ventures",
+      "name_ko": "네이버 벤처스",
+      "type": "CVC",
+      "website": "https://www.naverventures.com/",
+      "about_url": "https://www.naverventures.com/",
+      "hq": {
+        "city": "Redwood City",
+        "country": "United States",
+        "source": "https://www.linkedin.com/jobs/view/naver-ventures-investment-analyst-at-naver-u-hub-4482026338",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Redwood City",
+          "state": "CA",
+          "source": "https://www.linkedin.com/jobs/view/naver-ventures-investment-analyst-at-naver-u-hub-4482026338",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "US-based investment subsidiary of NAVER Corp, launched in Silicon Valley (event in Palo Alto, June 2025) to invest in US startups. No NYC office found, but portfolio includes NYC-based Rain.",
+      "aum": null,
+      "stages": [
+        "Series A",
+        "Series B",
+        "Series C+",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Semiconductors/Hardware",
+        "Gaming/Media",
+        "Fintech",
+        "Deep Tech",
+        "Enterprise/SaaS"
+      ],
+      "focus_source": "https://www.naverventures.com/",
+      "us_portfolio": [
+        {
+          "company": "TwelveLabs",
+          "note": "Co-led $100M Series B with NEA (Jul 2026); San Francisco",
+          "source": "https://www.citybiz.co/article/869212/twelvelabs-raises-100m-to-expand-enterprise-video-ai-platform/",
+          "as_of": "2026-07-02"
+        },
+        {
+          "company": "Rain",
+          "note": "Participated in $250M Series C (Jan 2026); New York-based stablecoin card infrastructure",
+          "source": "https://www.alphabiz.co.kr/news/articleView.html?idxno=163973",
+          "as_of": "2026-07-14"
+        },
+        {
+          "company": "Path Robotics",
+          "note": "Participated in $300M Series E led by Georgian (Nov 2026); Columbus, OH",
+          "source": "https://www.path-robotics.com/news/path-robotics-announces-300-million-series-e-led-by-georgian",
+          "as_of": "2026-11-10"
+        }
+      ],
+      "people": [
+        {
+          "name": "Namsun Kim",
+          "title": "Managing Partner",
+          "role": "leader",
+          "linkedin": "https://www.linkedin.com/in/namsun-kim-8a3a882",
+          "source": "https://www.naverventures.com/team",
+          "as_of": "2026-12-01"
+        },
+        {
+          "name": "Yong-Jung (YJ) Park",
+          "title": "General Partner",
+          "role": "us_lead",
+          "linkedin": "https://www.linkedin.com/in/yjpark7/",
+          "source": "https://www.naverventures.com/team",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Firm LinkedIn page",
+        "value": null,
+        "url": "https://www.linkedin.com/company/naver-ventures",
+        "source": "https://www.linkedin.com/company/naver-ventures",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Redwood City location is from a NAVER Ventures LinkedIn job listing (naverventures.com has no address/contact page; /about and /contact 404). Park is described as appointed general partner of the new unit (Global Corporate Venturing, Jun 2025). Namsun Kim is also President of Investments at NAVER Corp. Firm's first North American investment was TwelveLabs (Korean press, Jun 2025). Firm site portfolio logos are undated; portfolio entries here use dated press.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "hyundai-cradle",
+      "name": "Hyundai CRADLE",
+      "name_ko": "현대 크래들",
+      "type": "CVC",
+      "website": "https://www.cradleinc.com/",
+      "about_url": "https://www.cradleinc.com/",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "https://www.cradleinc.com/",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Mountain View",
+          "state": "CA",
+          "source": "https://www.cradleinc.com/",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "Hyundai Motor Group's global open-innovation and venture arm; Silicon Valley hub at 1335 Terra Bella Ave, Mountain View (firm site) hosts the annual Mobility Innovators Forum in San Francisco. Also acts as anchor LP (with Kia) in Factorial Funds' $200M Fund II (Menlo Park, May 2025). No New York office.",
+      "aum": null,
+      "stages": [
+        "Seed",
+        "Series A",
+        "Series B"
+      ],
+      "sectors": [
+        "Climate/Mobility",
+        "AI",
+        "Deep Tech",
+        "Semiconductors/Hardware"
+      ],
+      "focus_source": "https://globalventuring.com/corporate/heo-promoted-at-hyundai/",
+      "us_portfolio": [
+        {
+          "company": "SoundHound",
+          "note": "Voice-AI company, US-based; Hyundai joined $100M round May 2018; named as Hyundai CRADLE portfolio company",
+          "source": "https://globalventuring.com/corporate/heo-promoted-at-hyundai/",
+          "as_of": "2023-02-28"
+        },
+        {
+          "company": "Solid Power",
+          "note": "Louisville, CO solid-state battery maker; Hyundai CRADLE in $20M Series A (Sep 2018)",
+          "source": "https://www.privateequityinternational.com/solid-power-racks-up-20-mln-series-a/",
+          "as_of": "2018-09-12"
+        },
+        {
+          "company": "Perceptive Automata",
+          "note": "Somerville, MA; Hyundai CRADLE investment in Series A, Sep/Oct 2018",
+          "source": "https://www.hyundai.news/uk/articles/press-releases/hyundai-cradle-invests-in-perceptive-automata.html",
+          "as_of": "2018-09-10"
+        }
+      ],
+      "people": [
+        {
+          "name": "Brendon Kim",
+          "title": "Managing Director, Head of Hyundai CRADLE Silicon Valley",
+          "role": "us_lead",
+          "linkedin": "https://linkedin.com/in/brendonkim",
+          "source": "https://www.plugandplaytechcenter.com/press/hyundai-cradle-partner",
+          "as_of": "2025-09-11"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General inquiries (firm site)",
+        "value": "mail@cradleinc.com",
+        "url": "https://www.cradleinc.com/",
+        "source": "https://www.cradleinc.com/",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Dated portfolio: the sourced US deals are 2018-era; no 2024-2026 US startup deal naming CRADLE was found (its 2024-25 deals Xnergy, CuspAI, Genomines are in Singapore, UK, France). Stages inferred from third-party profiles; CRADLE publishes no stage mandate or fund size. Firm's /about and /contact pages return 403 to the fetcher; the homepage lists offices and email. Brendon Kim's title is from a Plug and Play press release seen in search results; his page appears first on the firm's Silicon Valley team list. A LinkedIn profile for Henry Chung shows him as head of Silicon Valley since 2020, so verify who currently leads. No global leader named on the firm site. Firm LinkedIn page: https://www.linkedin.com/company/hyundai-cradle.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "mirae-asset-global-investments-usa",
+      "name": "Mirae Asset Global Investments (USA) – Venture & Growth",
+      "name_ko": "미래에셋글로벌인베스트먼트 미국법인",
+      "type": "Growth/PE",
+      "website": "https://investments.miraeasset.us/venture-capital/",
+      "about_url": "https://investments.miraeasset.us/venture-capital/",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "https://investments.miraeasset.us/contact/",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "New York",
+          "state": "NY",
+          "source": "https://investments.miraeasset.us/contact/",
+          "as_of": "2026-12-01"
+        },
+        {
+          "city": "Los Angeles",
+          "state": "CA",
+          "source": "https://investments.miraeasset.us/contact/",
+          "as_of": "2026-12-01"
+        },
+        {
+          "city": "San Francisco",
+          "state": "CA",
+          "source": "https://www.linkedin.com/posts/mirae-asset-global-investments-usa_welcometotheteam-magi-usventure-activity-7508463752481017857-r4Zt",
+          "as_of": "2026-09-23"
+        }
+      ],
+      "us_presence_note": "US arm of Mirae Asset (venture and growth equity since 2016). New York office confirmed on firm contact page; first San Francisco Bay Area office being established under Brentt Baltimore (Sept 2026 post).",
+      "aum": {
+        "usd_label": "$9B+ (global venture practice)",
+        "usd": 9000000000,
+        "note": "'more than $9 billion in aggregate AUM' for the global venture practice; 200+ companies, 40+ exits",
+        "source": "https://www.linkedin.com/posts/mirae-asset-global-investments-usa_welcometotheteam-magi-usventure-activity-7508463752481017857-r4Zt",
+        "as_of": "2026-09-23"
+      },
+      "stages": [
+        "Series C+",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Enterprise/SaaS",
+        "Fintech",
+        "Deep Tech",
+        "Crypto/Web3"
+      ],
+      "focus_source": "https://www.linkedin.com/posts/mirae-asset-global-investments-usa_welcometotheteam-magi-usventure-activity-7508463752481017857-r4Zt",
+      "us_portfolio": [
+        {
+          "company": "Databricks",
+          "note": "Selected company, San Francisco",
+          "source": "https://investments.miraeasset.us/venture-capital/",
+          "as_of": "2026-12-01"
+        },
+        {
+          "company": "d-Matrix",
+          "note": "Selected company, Santa Clara, CA",
+          "source": "https://investments.miraeasset.us/venture-capital/",
+          "as_of": "2026-12-01"
+        },
+        {
+          "company": "FalconX",
+          "note": "Selected company, San Mateo, CA",
+          "source": "https://investments.miraeasset.us/venture-capital/",
+          "as_of": "2026-12-01"
+        },
+        {
+          "company": "Apeel",
+          "note": "Selected company, Goleta, CA",
+          "source": "https://investments.miraeasset.us/venture-capital/",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "people": [
+        {
+          "name": "Brentt Baltimore",
+          "title": "Investment Partner, leading U.S. Venture Capital and Growth Equity",
+          "role": "us_lead",
+          "linkedin": null,
+          "source": "https://www.linkedin.com/posts/mirae-asset-global-investments-usa_welcometotheteam-magi-usventure-activity-7508463752481017857-r4Zt",
+          "as_of": "2026-09-23"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Contact form (New York and Los Angeles offices)",
+        "value": null,
+        "url": "https://investments.miraeasset.us/contact/",
+        "source": "https://investments.miraeasset.us/contact/",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Subsidiary of Mirae Asset Global Investments (asset manager), not a standalone VC: also runs ETFs, real estate, public markets. Venture practice is growth-stage (SpaceX, xAI, Databricks) plus a new early-stage fund-of-funds 'Prism' (edaily Jun 2026). Group-level SpaceX/xAI gains from KED article not used as portfolio source. No group-level leader named on venture page.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "solasta-ventures",
+      "name": "Solasta Ventures (AJU IB Investment US)",
+      "name_ko": "아주IB투자",
+      "type": "VC",
+      "website": "https://solasta-ventures.com/",
+      "about_url": "https://solasta-ventures.com/our-approach",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "https://www.ajuib.co.kr/aboutus/history",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Boston",
+          "state": "MA",
+          "source": "https://solasta-ventures.com/contact",
+          "as_of": "2026-12-01"
+        },
+        {
+          "city": "San Francisco",
+          "state": "CA",
+          "source": "https://solasta-ventures.com/team",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "Solasta Ventures, Inc. is the wholly owned Boston-based US subsidiary of Korea's AJU IB Investment (US office opened Boston 2013, incorporated 2019; Silicon Valley branch 2019, later converted to Solasta Nexus, Inc. in 2024 per AJU IB history). Boston address: 800 Boylston St, Suite 2510. No New York office found.",
+      "aum": {
+        "usd_label": "KRW 2T+ (AJU IB group)",
+        "usd": null,
+        "note": "AJU IB Investment AUM passed KRW 2 trillion in 2021 per firm history page; not a current or US-only figure",
+        "source": "https://www.ajuib.co.kr/aboutus/history",
+        "as_of": "2021-12-31"
+      },
+      "stages": [
+        "Series A",
+        "Series B",
+        "Series C+"
+      ],
+      "sectors": [
+        "Health/Bio"
+      ],
+      "focus_source": "https://solasta-ventures.com/our-approach",
+      "us_portfolio": [
+        {
+          "company": "Arcellx",
+          "note": "Series B 2019 plus follow-ons; Solasta on board; HQ Redwood City, CA; Gilead agreed to acquire it Feb 2026",
+          "source": "https://www.asiae.co.kr/en/article/2025122214393581447",
+          "as_of": "2025-12-22"
+        },
+        {
+          "company": "Arvinas",
+          "note": "Listed on Solasta portfolio page; New Haven, CT",
+          "source": "https://solasta-ventures.com/portfolio-main",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "people": [
+        {
+          "name": "Derek Yoon",
+          "title": "President & CEO",
+          "role": "leader",
+          "linkedin": "https://www.linkedin.com/in/derek-yoon-975a304",
+          "source": "https://solasta-ventures.com/team",
+          "as_of": "2026-12-01"
+        },
+        {
+          "name": "Michael Jeon",
+          "title": "Managing Partner, San Francisco Office",
+          "role": "us_lead",
+          "linkedin": "https://linkedin.com/in/mjeon",
+          "source": "https://solasta-ventures.com/team",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "page",
+        "label": "Contact page (Boston office address)",
+        "value": null,
+        "url": "https://solasta-ventures.com/contact",
+        "source": "https://solasta-ventures.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Kymera Therapeutics removed (not on the firm's current portfolio page). Arcellx entry is based on a press article, Arvinas on the firm's logo list. Michael Jeon's LinkedIn now shows him as CEO and Managing Partner of Solasta Nexus (SF frontier-tech/AI arm), so the SF office may be a separate entity from the biotech-focused Solasta Ventures. Derek Yoon is the US-based head (Boston); the Korean parent leader was not researched. Firm LinkedIn page: https://linkedin.com/company/solasta-ventures.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "doosan-investment",
+      "name": "Doosan Investment",
+      "name_ko": "두산인베스트먼트",
+      "type": "CVC",
+      "website": "https://www.doosaninvest.com/eng/",
+      "about_url": "https://www.doosaninvest.com/eng/",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "https://www.doosaninvest.com/eng/sub/contact.html",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [],
+      "us_presence_note": "Wholly owned CVC of Doosan Corp (founded July 2023, Seoul); no US office found. Invests in US startups from Seoul, e.g. Contoro Robotics (Austin), Flexcompute (Boston), Path Robotics (Columbus). No New York presence.",
+      "aum": null,
+      "stages": [
+        "Seed",
+        "Series A",
+        "Series B"
+      ],
+      "sectors": [
+        "AI",
+        "Semiconductors/Hardware",
+        "Deep Tech",
+        "Climate/Mobility"
+      ],
+      "focus_source": "https://www.doosaninvest.com/eng/",
+      "us_portfolio": [
+        {
+          "company": "Contoro Robotics",
+          "note": "Participated in $12M Series A, Mar 2025; Austin, TX",
+          "source": "https://www.globenewswire.com/news-release/2025/03/25/3049120/0/en/contoro-robotics-secures-12m-series-a-to-bring-ai-powered-trailer-unloading-to-scale.html/",
+          "as_of": "2025-03-25"
+        },
+        {
+          "company": "Flexcompute",
+          "note": "Named as Doosan Investment portfolio company (Korean press, Oct 2026); HQ Boston, MA per company press release",
+          "source": "https://www.greened.kr/news/articleView.html?idxno=352324",
+          "as_of": "2026-10-19"
+        },
+        {
+          "company": "Path Robotics",
+          "note": "Listed on Doosan Investment portfolio page; Columbus, OH (per Path press release, Nov 2026)",
+          "source": "https://www.doosaninvest.com/eng/sub/portfolio.html",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "people": [
+        {
+          "name": "Tae Sik Kim",
+          "title": "CEO",
+          "role": "leader",
+          "linkedin": null,
+          "source": "https://www.doosaninvest.com/eng/",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General inquiries (firm contact page)",
+        "value": "dsi@doosan.com",
+        "url": "https://www.doosaninvest.com/eng/sub/contact.html",
+        "source": "https://www.doosaninvest.com/eng/sub/contact.html",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Stages are inferred from deals (Contoro Series A, Uniqconn Series B, Invisix seed per third-party trackers); the firm states no stage focus. Sectors are stated by the firm (robotics, automation, semiconductor, AI, green energy). Portfolio page is an undated name list. Firm LinkedIn page seen in search: https://kr.linkedin.com/company/doosan-investment. Leader's LinkedIn not found.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "storm-ventures",
+      "name": "Storm Ventures",
+      "name_ko": "스톰벤처스",
+      "type": "VC",
+      "website": "https://www.stormventures.com/",
+      "about_url": "https://www.stormventures.com/",
+      "hq": {
+        "city": "Palo Alto",
+        "country": "United States",
+        "source": "https://www.stormventures.com/team-members/tae-hea-nahm",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Palo Alto",
+          "state": "CA",
+          "source": "https://www.stormventures.com/team-members/tae-hea-nahm",
+          "as_of": "2026-12-01"
+        },
+        {
+          "city": "Menlo Park",
+          "state": "CA",
+          "source": "https://www.stormventures.com/team-members/tae-hea-nahm",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "US-headquartered early-stage B2B venture firm in Silicon Valley with a Korean-born co-founder (Tae Hea Nahm) and a Seoul-based partner (Minjoo Kim); portfolio includes Com2uS. Korea-linked, not Korean-owned. No New York office found.",
+      "aum": null,
+      "stages": [
+        "Seed",
+        "Series A"
+      ],
+      "sectors": [
+        "AI",
+        "Enterprise/SaaS"
+      ],
+      "focus_source": "https://www.stormventures.com/",
+      "us_portfolio": [
+        {
+          "company": "Compa",
+          "note": "Newport Beach, CA compensation-data startup; Storm Ventures led $10M Series A (Jan 2024)",
+          "source": "https://www.ocbj.com/oc-homepage/fair-compensation-firm-compa-gets-10m-boost/",
+          "as_of": "2024-02-12"
+        },
+        {
+          "company": "Kenkou AI",
+          "note": "AI customer-intelligence platform; Storm Ventures led investment (Oct 2025). HQ city not confirmed in source.",
+          "source": "https://www.stormventures.com/blog-posts-and-rts/storm-ventures-invests-in-kenkou-ai-to-redefine-customer-success-in-the-age-of-ai",
+          "as_of": "2025-10-17"
+        }
+      ],
+      "people": [
+        {
+          "name": "Tae Hea Nahm",
+          "title": "Co-founding Managing Director",
+          "role": "leader",
+          "linkedin": "https://www.linkedin.com/in/tnahm",
+          "source": "https://www.stormventures.com/team-members/tae-hea-nahm",
+          "as_of": "2026-12-01"
+        },
+        {
+          "name": "Minjoo Kim",
+          "title": "Partner (South Korea)",
+          "role": "leader",
+          "linkedin": "https://www.linkedin.com/in/minjoo-kim-777494107/",
+          "source": "https://www.stormventures.com/team-members/minjoo-kim",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Let's Talk (website form)",
+        "value": null,
+        "url": "https://stormventures.typeform.com/to/H6I1Qq?typeform-source=www.stormventures.com",
+        "source": "https://www.stormventures.com/",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Kenkou AI HQ not verified (portfolio entry kept because round was led by Storm, but flag if the site requires US-HQ only). Korea link: Nahm born in Seoul (Storm bio), former Com2uS board member per Hankyung newsletter (2021, https://stibee.com/api/v1.0/emails/share/hNmoK_Zo1M_V7FTUWCqnxPhg-dt_IA==). Individual partner emails exist on bio pages but were not used as contact. AUM not found current (2021 Hankyung figure ~$953M not used).",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "big-basin-capital",
+      "name": "Big Basin Capital",
+      "name_ko": "빅베이슨캐피탈",
+      "type": "VC",
+      "website": "https://www.bigbasincapital.com/",
+      "about_url": "https://www.bigbasincapital.com/",
+      "hq": {
+        "city": "Cupertino",
+        "country": "United States",
+        "source": "https://www.bigbasincapital.com/",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Cupertino",
+          "state": "CA",
+          "source": "https://www.bigbasincapital.com/",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "Cupertino-based early-stage fund investing in Korea and the US, with a Seoul office; founded by Korean-American Phil (Pilgu) Yoon. No New York office found.",
+      "aum": null,
+      "stages": [
+        "Seed",
+        "Series A"
+      ],
+      "sectors": [
+        "Enterprise/SaaS",
+        "Consumer",
+        "Health/Bio",
+        "Gaming/Media"
+      ],
+      "focus_source": "https://www.bigbasincapital.com/",
+      "us_portfolio": [
+        {
+          "company": "GoodTime",
+          "note": "San Francisco interview-scheduling SaaS; Big Basin co-led $2M seed (2017)",
+          "source": "https://techcrunch.com/2017/08/21/goodtime-nabs-2m-to-match-job-applicants-with-interviewers-to-save-time-and-build-rapport/",
+          "as_of": "2017-08-21"
+        }
+      ],
+      "people": [
+        {
+          "name": "Phil Yoon",
+          "title": "Managing Partner",
+          "role": "leader",
+          "linkedin": null,
+          "source": "https://www.bigbasincapital.com/",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "page",
+        "label": "Website contact section (email invited; address not captured)",
+        "value": null,
+        "url": "https://www.bigbasincapital.com/",
+        "source": "https://www.bigbasincapital.com/",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Site lists Cupertino (10080 N Wolfe Rd SW3-200) and Seoul (Seocho-gu). Only one dated US portfolio item verified (2017); recent US deal activity not confirmed. Korea link via founder per Hankyung newsletter (2021). AUM not published.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "gs-futures",
+      "name": "GS Futures",
+      "name_ko": "GS퓨처스",
+      "type": "CVC",
+      "website": "https://www.gsfutures.vc/",
+      "about_url": "https://www.gsfutures.vc/about",
+      "hq": {
+        "city": "San Mateo",
+        "country": "United States",
+        "source": "https://biz.heraldcorp.com/article/2393783",
+        "as_of": "2020-08-14"
+      },
+      "us_offices": [
+        {
+          "city": "San Mateo",
+          "state": "CA",
+          "source": "https://biz.heraldcorp.com/article/2393783",
+          "as_of": "2020-08-14"
+        }
+      ],
+      "us_presence_note": "Corporate VC of South Korea's GS Group, set up in San Mateo, CA in 2020 as GS's first overseas venture entity; targets early-stage US and European startups.",
+      "aum": null,
+      "stages": [
+        "Seed",
+        "Series A",
+        "Series B"
+      ],
+      "sectors": [
+        "AI",
+        "Climate/Mobility",
+        "Deep Tech",
+        "Consumer"
+      ],
+      "focus_source": "https://www.gsfutures.vc/about",
+      "us_portfolio": [
+        {
+          "company": "AiFi",
+          "note": "Santa Clara, CA autonomous-checkout company; listed on GS Futures portfolio page (Collective Fund I). HQ from company press release.",
+          "source": "https://www.gsfutures.vc/portfolio",
+          "as_of": "2026-12-01"
+        },
+        {
+          "company": "Amogy",
+          "note": "US ammonia-to-power startup; listed on GS Futures portfolio page (Collective Fund I). US status per Renewables Now.",
+          "source": "https://renewablesnow.com/news/gs-ec-invests-usd-15m-in-us-ammonia-to-power-start-up-amogy-1285274/",
+          "as_of": "2025-11-19"
+        }
+      ],
+      "people": [
+        {
+          "name": "Taehong Huh",
+          "title": "Managing Partner",
+          "role": "leader",
+          "linkedin": "https://www.linkedin.com/in/taehonghuh",
+          "source": "https://globalventuring.com/people/powerlist-2026-taehong-huh-gs-futures/",
+          "as_of": "2026-06-22"
+        },
+        {
+          "name": "Aaron Toppston",
+          "title": "Managing Partner (Construction & Real Estate)",
+          "role": "leader",
+          "linkedin": null,
+          "source": "https://builtworlds.com/news/aaron-toppston-joins-gs-futures-managing-partner-new-70m-construction-fund/",
+          "as_of": "2022-12-06"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Website contact form (team page)",
+        "value": null,
+        "url": "https://www.gsfutures.vc/team",
+        "source": "https://www.gsfutures.vc/team",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Firm AUM not published; GS Collective Fund I raised $155M per Form D (formds.com/issuers/gs-collective-fund-i-llc) and a $70M Future Construction Fund was launched in 2022 (BuiltWorlds), but these are fund sizes, not AUM. Current office address not on site; San Mateo from 2020 press and Form D filing. No New York office found.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "mirae-asset-capital-life-science",
+      "name": "Mirae Asset Capital Life Science",
+      "name_ko": "미래에셋캐피탈 라이프사이언스",
+      "type": "VC",
+      "website": "https://www.lifesci.miraeasset.com/",
+      "about_url": "https://www.lifesci.miraeasset.com/",
+      "hq": {
+        "city": "Boston",
+        "country": "United States",
+        "source": "https://www.lifesci.miraeasset.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Boston",
+          "state": "MA",
+          "source": "https://www.lifesci.miraeasset.com/contact",
+          "as_of": "2026-12-01"
+        },
+        {
+          "city": "San Francisco",
+          "state": "CA",
+          "source": "https://www.lifesci.miraeasset.com/contact",
+          "as_of": "2026-12-01"
+        },
+        {
+          "city": "Menlo Park",
+          "state": "CA",
+          "source": "https://www.lifesci.miraeasset.com/team",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "US life-science venture affiliate of Mirae Asset Financial Group (Korea), formed 2023 as a joint venture of Mirae Asset Capital and Mirae Asset Global Investments. Team in Boston and the Bay Area; legal/administrative support in New York (not an investment office). Separate from the already-covered Mirae Asset Global Investments USA venture page.",
+      "aum": {
+        "usd_label": "$50M (inaugural fund)",
+        "usd": 50000000,
+        "note": "Inception I, LP, $50M; this is fund size, not total AUM",
+        "source": "https://www.businesswire.com/news/home/20240118292619/en/Mirae-Asset-Capital-Life-Science-Emerges-from-Stealth-with-%2450M-Fund",
+        "as_of": "2024-01-18"
+      },
+      "stages": [
+        "Seed",
+        "Series A",
+        "Series B",
+        "Series C+"
+      ],
+      "sectors": [
+        "Health/Bio"
+      ],
+      "focus_source": "https://www.businesswire.com/news/home/20240118292619/en/Mirae-Asset-Capital-Life-Science-Emerges-from-Stealth-with-%2450M-Fund",
+      "us_portfolio": [
+        {
+          "company": "Aktis Oncology",
+          "note": "Boston, MA radiopharmaceutical biotech (Nasdaq: AKTS); listed on Mirae LS portfolio page; firm cited supporting its IPO",
+          "source": "https://www.lifesci.miraeasset.com/portfolio",
+          "as_of": "2026-12-01"
+        },
+        {
+          "company": "Crossbow Therapeutics",
+          "note": "Cambridge, MA TCR-mimetic antibody biotech; listed on Mirae LS portfolio page; $77M Series B Mar 2026",
+          "source": "https://www.lifesci.miraeasset.com/portfolio",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "people": [
+        {
+          "name": "Naveen M. Krishnan, MD, MPhil",
+          "title": "Managing Director",
+          "role": "leader",
+          "linkedin": null,
+          "source": "https://www.businesswire.com/news/home/20240118292619/en/Mirae-Asset-Capital-Life-Science-Emerges-from-Stealth-with-%2450M-Fund",
+          "as_of": "2024-01-18"
+        }
+      ],
+      "contact": {
+        "type": "page",
+        "label": "Contact page (Boston address)",
+        "value": null,
+        "url": "https://www.lifesci.miraeasset.com/contact",
+        "source": "https://www.lifesci.miraeasset.com/contact",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Portfolio page labels Aktis/Crossbow under 'Mirae Asset Affiliates' (group-wide), so attribution to this entity specifically is not certain; Krishnan's current tenure not re-verified after Jan 2024. Sector-specific (biotech only). NYC: administrative support only. Boston address: 131 Dartmouth St, Fl 3.",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "mobis-ventures-silicon-valley",
+      "name": "Mobis Ventures Silicon Valley (Hyundai Mobis)",
+      "name_ko": "현대모비스 모비스벤처스 실리콘밸리",
+      "type": "CVC",
+      "website": "https://www.mobis.com/en/tech/innovation.do",
+      "about_url": "https://www.mobis.com/en/tech/innovation.do",
+      "hq": {
+        "city": "Seoul",
+        "country": "South Korea",
+        "source": "https://www.mobis.com/en/tech/innovation.do",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Sunnyvale",
+          "state": "CA",
+          "source": "https://www.mobis.com/en/tech/innovation.do",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "Corporate venture arm of Hyundai Mobis with a Silicon Valley hub (185 N Wolfe Rd, Sunnyvale) that runs the annual Mobis Mobility Day (Sunnyvale, May 2026). Invests Series A to pre-IPO with a global mandate. No New York office found.",
+      "aum": null,
+      "stages": [
+        "Series A",
+        "Series B",
+        "Series C+",
+        "Growth"
+      ],
+      "sectors": [
+        "AI",
+        "Climate/Mobility",
+        "Semiconductors/Hardware",
+        "Deep Tech"
+      ],
+      "focus_source": "https://www.mobis.com/en/tech/innovation.do",
+      "us_portfolio": [
+        {
+          "company": "Zendar",
+          "note": "Berkeley, CA automotive radar startup; Hyundai Mobis bought a minority stake in its Series B (Jan 2022)",
+          "source": "https://www.prnewswire.com/news-releases/automotive-industry-endorsement-for-zendars-software-defined-radar-as-hyundai-mobis-joins-start-ups-series-b-funding-round-301469710.html",
+          "as_of": "2022-01-27"
+        }
+      ],
+      "people": [
+        {
+          "name": "Mitchell Yun",
+          "title": "Head of Mobis Ventures Silicon Valley (Investment Manager)",
+          "role": "us_lead",
+          "linkedin": "https://www.linkedin.com/in/mitchellyun",
+          "source": "https://www.prnewswire.com/news-releases/hyundai-mobis-seeks-open-innovation-opportunities-for-mobility-in-detroit-302424065.html",
+          "as_of": "2025-04-10"
+        }
+      ],
+      "contact": {
+        "type": "page",
+        "label": "Mobis Ventures open-innovation page (locations)",
+        "value": null,
+        "url": "https://www.mobis.com/en/tech/innovation.do",
+        "source": "https://www.mobis.com/en/tech/innovation.do",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Hyundai Mobis said it invested close to KRW 2 trillion directly in startups over five years (Sept 2023 PR) but no AUM is published. Only one US portfolio company verified in this pass; the Mobis portfolio page renders logos only. Hyundai Motor's CRADLE is covered separately. Mobis page also lists Seoul and China hubs and a phone number (not used).",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "id": "valon-capital",
+      "name": "Valon Capital",
+      "name_ko": "밸런캐피탈",
+      "type": "VC",
+      "website": "https://valoncap.com/",
+      "about_url": "https://valoncap.com/team/",
+      "hq": {
+        "city": "Burlingame",
+        "country": "United States",
+        "source": "https://aum13f.com/fund/valon-capital-fund-i-lp",
+        "as_of": "2026-12-01"
+      },
+      "us_offices": [
+        {
+          "city": "Burlingame",
+          "state": "CA",
+          "source": "https://aum13f.com/fund/valon-capital-fund-i-lp",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "us_presence_note": "Silicon Valley fund led by Sendbird co-founder John (Dong Shin) Kim; named by Korea's Ministry of SMEs and Startups in July 2026 to run the ASQ Pioneer Fund, the first overseas-Korean K-Founder fund (about KRW 100B, backed by Korea's fund of funds).",
+      "aum": {
+        "usd_label": "$23M (Fund I, Form D)",
+        "usd": 23000000,
+        "note": "Fund I size from SEC Form D as aggregated by vcspine; ASQ Pioneer Fund (target KRW 100B+) not yet sized for Valon",
+        "source": "https://vcspine.com/firms/valon-capital",
+        "as_of": "2021-09-30"
+      },
+      "stages": [
+        "Pre-seed",
+        "Seed"
+      ],
+      "sectors": [
+        "AI",
+        "Enterprise/SaaS",
+        "Deep Tech",
+        "Health/Bio"
+      ],
+      "focus_source": "https://www.linkedin.com/in/doshkim",
+      "us_portfolio": [],
+      "people": [
+        {
+          "name": "John (Dong Shin) Kim",
+          "title": "Founder; Co-founder & CEO of Sendbird",
+          "role": "leader",
+          "linkedin": "https://www.linkedin.com/in/doshkim",
+          "source": "https://valoncap.com/team/",
+          "as_of": "2026-12-01"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General inquiries",
+        "value": "hello@valoncap.com",
+        "url": "https://valoncap.com/",
+        "source": "https://valoncap.com/",
+        "as_of": "2026-12-01"
+      },
+      "notes": "Portfolio left empty: no first-party or press-sourced list of Valon Capital investments found (do not confuse with Valon, the NYC mortgage-servicing startup, which is unrelated). Burlingame address comes from SEC Form D aggregator, not the firm site. Sources: sedaily.com/article/20071489 (Korean) for the K-Founder/ASQ Pioneer Fund role.",
+      "last_verified": "2026-12-01"
+    }
+  ]
+}

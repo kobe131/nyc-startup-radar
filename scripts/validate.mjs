@@ -3,6 +3,9 @@ import { readFileSync } from "node:fs";
 const SECTORS = ["AI Infrastructure", "AI Applications", "Developer Tools", "Fintech", "Insurtech", "Crypto/Web3", "Health & Bio", "Climate & Energy", "Commerce & Consumer", "Media & Creator", "PropTech & Construction", "Legal & Compliance", "HR & Future of Work", "Security", "Vertical SaaS", "Robotics & Hardware", "Other"];
 const STAGES = ["Pre-seed", "Seed", "Series A", "Series B", "Series C", "Series D", "Undisclosed"];
 const STATUSES = ["active", "retired"];
+const FREEMAIL = /@(gmail|googlemail|yahoo|hotmail|outlook|live|icloud|me|aol|proton|protonmail|qq|naver|daum|hanmail)\./i;
+const ROLE_MAILBOX = /^(founders?|hello|hi|press|media|info|contact|team|careers|jobs|hiring|recruiting|talent|support|sales|partnerships?|inquiries|general|business|brand[a-z]*|investors?|ir)@/i;
+const CAREER_PLATFORMS = ["company", "ashby", "greenhouse", "lever", "wellfound", "yc", "workable", "rippling", "other", "none"];
 const file = process.argv.slice(2).find((a) => !a.startsWith("--")) ?? "data/startups.json";
 const checkLinks = process.argv.includes("--check-links");
 const errors = [];
@@ -12,6 +15,15 @@ const today = new Date().toISOString().slice(0, 10);
 const isDate = (s, partial = false) => typeof s === "string" && (partial ? /^\d{4}-\d{2}(-\d{2})?$/ : /^\d{4}-\d{2}-\d{2}$/).test(s) && !Number.isNaN(Date.parse(s.length === 7 ? s + "-01" : s));
 const isUrl = (s) => { try { return ["http:", "https:"].includes(new URL(s).protocol); } catch { return false; } };
 const isNum = (n) => typeof n === "number" && Number.isFinite(n) && n >= 0;
+
+const pooled = async (tasks, limit = 8) => {
+  const out = [];
+  let next = 0;
+  await Promise.all(Array.from({ length: limit }, async () => {
+    while (next < tasks.length) { const i = next++; out[i] = await tasks[i](); }
+  }));
+  return out;
+};
 
 let data;
 try { data = JSON.parse(readFileSync(file, "utf8")); } catch (e) { console.error(`✗ ${file} is not valid JSON: ${e.message}`); process.exit(1); }
@@ -73,6 +85,46 @@ for (const [i, c] of (data.companies ?? []).entries()) {
   }
   if (c.total_raised_usd != null && !isNum(c.total_raised_usd)) err("total_raised_usd must be a number or null");
   if (c.total_raised_usd != null && r?.amount_usd != null && c.total_raised_usd < r.amount_usd) warnings.push(`${at}: total_raised_usd is smaller than last round`);
+  if (!Array.isArray(c.founders)) err("founders must be an array (empty when unknown)");
+  else for (const [j, f] of c.founders.entries()) {
+    const fe = (m) => err(`founders[${j}]: ${m}`);
+    if (typeof f?.name !== "string" || !f.name.trim()) fe("name is required");
+    if (typeof f?.title !== "string" || !f.title.trim()) fe("title is required");
+    if (!isUrl(f?.source)) fe("source URL is required");
+    if (f?.linkedin != null && !/^https:\/\/([a-z]{2,3}\.)?linkedin\.com\/in\/[^\s/]+\/?(\?.*)?$/i.test(f.linkedin)) fe("linkedin must be a https://www.linkedin.com/in/<handle> URL or null");
+    if (f?.x != null && !/^https:\/\/(www\.)?(x|twitter)\.com\/[A-Za-z0-9_]+\/?$/.test(f.x)) fe("x must be a https://x.com/<handle> URL or null");
+    if (f?.website != null && !isUrl(f.website)) fe("website must be an http(s) URL or null");
+  }
+  const k = c.contact;
+  if (k !== null && k !== undefined && typeof k === "object") {
+    if (!["email", "linkedin", "x", "form", "page"].includes(k.type)) err("contact.type must be email|linkedin|x|form|page");
+    if (k.type === "email") {
+      if (typeof k.value !== "string" || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(k.value)) err("contact.value must be an email address when type is email");
+      else if (FREEMAIL.test(k.value)) err(`contact.value ${k.value} is a personal mailbox; only company-published channels are allowed`);
+      else if (!ROLE_MAILBOX.test(k.value)) warnings.push(`${at}: contact ${k.value} is not a recognised role mailbox; confirm the company published it`);
+    } else if (!isUrl(k.url)) err("contact.url must be an http(s) URL");
+    if (!isUrl(k.source)) err("contact.source URL is required");
+    if (!isDate(k.as_of)) err("contact.as_of must be YYYY-MM-DD");
+  } else if (k !== null) err("contact must be an object or null");
+  const cr = c.careers;
+  if (!cr || typeof cr !== "object") err("careers object is required (url null when none found)");
+  else {
+    if (cr.url != null && !isUrl(cr.url)) err("careers.url must be an http(s) URL or null");
+    if (!CAREER_PLATFORMS.includes(cr.platform)) err(`careers.platform must be one of: ${CAREER_PLATFORMS.join(", ")}`);
+    if (cr.open_roles != null && !(Number.isInteger(cr.open_roles) && cr.open_roles >= 0)) err("careers.open_roles must be a non-negative integer or null");
+    if (cr.url == null && (cr.open_roles != null || cr.mba_friendly === true)) err("careers without a url cannot have open_roles or mba_friendly");
+    if (cr.mba_friendly != null && typeof cr.mba_friendly !== "boolean") err("careers.mba_friendly must be boolean or null");
+    if (cr.open_roles === 0 && cr.mba_friendly === true) err("careers.mba_friendly cannot be true with 0 open roles");
+    if (!Array.isArray(cr.fit_roles)) err("careers.fit_roles must be an array");
+    else {
+      if (cr.mba_friendly === true && !cr.fit_roles.length) err("careers.mba_friendly true needs at least one fit_roles entry");
+      if (cr.mba_friendly !== true && cr.fit_roles.length) err("careers.fit_roles must be empty unless mba_friendly is true");
+      for (const r of cr.fit_roles) if (typeof r?.title !== "string" || !isUrl(r?.url)) err("careers.fit_roles entries need title and url");
+    }
+    if (!isDate(cr.as_of)) err("careers.as_of must be YYYY-MM-DD");
+    else if (cr.as_of > today) err("careers.as_of is in the future");
+    if (cr.url != null && !isUrl(cr.source)) err("careers.source URL is required when careers.url is set");
+  }
   if (c.last_verified && c.status === "active") {
     const age = (Date.parse(today) - Date.parse(c.last_verified)) / 864e5;
     if (age > 90) warnings.push(`${at}: last_verified is ${Math.round(age)} days old`);
@@ -81,13 +133,18 @@ for (const [i, c] of (data.companies ?? []).entries()) {
 
 if (checkLinks && !errors.length) {
   const active = data.companies.filter((c) => c.status === "active");
-  const results = await Promise.all(active.map(async (c) => {
+  const probe = (label, url) => async () => {
     try {
-      const res = await fetch(c.homepage, { method: "GET", redirect: "follow", signal: AbortSignal.timeout(15000), headers: { "user-agent": "Mozilla/5.0 nyc-startup-radar link check" } });
-      return res.status < 400 || [401, 403, 429].includes(res.status) ? null : `${c.id}: homepage returned HTTP ${res.status}`;
-    } catch (e) { return `${c.id}: homepage unreachable (${e.cause?.code ?? e.name})`; }
-  }));
-  warnings.push(...results.filter(Boolean));
+      const res = await fetch(url, { method: "GET", redirect: "follow", signal: AbortSignal.timeout(15000), headers: { "user-agent": "Mozilla/5.0 nyc-startup-radar link check" } });
+      return res.status < 400 || [401, 403, 429, 999].includes(res.status) ? null : `${label}: returned HTTP ${res.status} (${url})`;
+    } catch (e) { return `${label}: unreachable (${e.cause?.code ?? e.name}) ${url}`; }
+  };
+  const jobs = active.flatMap((c) => [
+    probe(`${c.id} homepage`, c.homepage),
+    ...(c.careers?.url ? [probe(`${c.id} careers`, c.careers.url)] : []),
+    ...(c.founders ?? []).filter((f) => f.linkedin).map((f) => probe(`${c.id} linkedin ${f.name}`, f.linkedin)),
+  ]);
+  warnings.push(...(await pooled(jobs)).filter(Boolean));
 }
 
 for (const w of warnings) console.warn(`⚠ ${w}`);
