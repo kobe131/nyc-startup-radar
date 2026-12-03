@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-03",
   "companies": [
     {
       "id": "257",
@@ -123,7 +123,7 @@
       "notes": "Offices in NYC and Boston, in person Monday-Thursday. 750+ construction customers. Founding year conflicts (2021 or 2022). | Board page header said 8 open; one search snippet said 9. Most roles are Boston-based; PM and engineering in NYC.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-03",
       "founders": [
         {
           "name": "Matt Calvano",
@@ -165,7 +165,7 @@
             "url": "https://jobs.ashbyhq.com/Adaptive"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-03",
         "source": "https://jobs.ashbyhq.com/Adaptive"
       }
     },
@@ -366,7 +366,7 @@
       "notes": "$340M valuation at the Series B. Planned to grow from 35 to 100+ people in 2026 and was hiring 50+ NYC sellers (May 2026). | 30 of 31 roles are NYC on-site.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-03",
       "founders": [
         {
           "name": "Arthur Leopold",
@@ -412,7 +412,7 @@
             "url": "https://jobs.ashbyhq.com/agentio"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-03",
         "source": "https://jobs.ashbyhq.com/agentio"
       }
     },
@@ -453,7 +453,7 @@
       "notes": "Founded 2025 per a LinkedIn post snippet; the 75+ figure includes clinicians, so it may include contributors. | Founder title 'Co-founder' not explicitly confirmed; source shows CEO. Other roles are clinical/research.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-03",
       "founders": [
         {
           "name": "Akash Kapoor",
@@ -483,7 +483,7 @@
             "url": "https://jobs.ashbyhq.com/Alterra-Labs/ffa6fe62-2170-4f12-9235-a539e374338d"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-03",
         "source": "https://jobs.ashbyhq.com/Alterra-Labs"
       }
     },
@@ -698,7 +698,7 @@
       "notes": "Agent governance/observability; adjacent to security but positioned as runtime infrastructure. | Roles: Founding DevRel Lead, Founding Engineer x2, Founding Security Researcher Lead; team of ~4.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-03",
       "founders": [
         {
           "name": "Justin D'Souza",
@@ -724,7 +724,7 @@
         "open_roles": 4,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-03",
         "source": "https://jobs.ashbyhq.com/asymptotelabs"
       }
     },
@@ -766,7 +766,7 @@
       "notes": "Series B amount not separately disclosed; 'more than $125M' is total across Seed, A and B at $1B valuation (total_raised is a floor). HQ New York City with Santa Barbara office.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-03",
       "founders": [
         {
           "name": "Apurva Shrivastava",
@@ -796,7 +796,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/avoca",
         "platform": "ashby",
-        "open_roles": 10,
+        "open_roles": 11,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -808,7 +808,7 @@
             "url": "https://jobs.ashbyhq.com/avoca/260e5ea9-87c2-4261-9fea-301f46578173"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-03",
         "source": "https://jobs.ashbyhq.com/avoca"
       }
     },
@@ -9123,11 +9123,24 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/cogent-security",
         "platform": "ashby",
-        "open_roles": null,
-        "mba_friendly": null,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": "https://www.cogent.com/company/careers"
+        "open_roles": 54,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Business Operations & Strategy",
+            "url": "https://jobs.ashbyhq.com/cogent-security/174aa234-b539-440f-b7ce-0931563dd62e"
+          },
+          {
+            "title": "Senior Analyst, Strategic Finance",
+            "url": "https://jobs.ashbyhq.com/cogent-security/97daf12b-5ebf-4d9b-8013-c9f983ca08a5"
+          },
+          {
+            "title": "Past Founder",
+            "url": "https://jobs.ashbyhq.com/cogent-security/3d33b3b5-b412-4f5f-9812-2a902b64b98c"
+          }
+        ],
+        "as_of": "2026-12-03",
+        "source": "https://jobs.ashbyhq.com/cogent-security"
       },
       "sources": [
         "https://www.cogent.com",
@@ -9135,10 +9148,10 @@
         "https://www.linkedin.com/company/cogentsecurity/",
         "https://www.cogent.com/company/careers"
       ],
-      "notes": "Homepage banner says Cogent acquired Specular. Ashby board URL taken from careers page link; roles not counted.",
+      "notes": "Homepage banner says Cogent acquired Specular. Ashby board counted 2026-12-03 (54 roles; New York, San Francisco and remote).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "kilo-code",
@@ -9466,10 +9479,10 @@
       "careers": {
         "url": "https://www.generalcompute.com/careers",
         "platform": "ashby",
-        "open_roles": null,
-        "mba_friendly": null,
+        "open_roles": 7,
+        "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-03",
         "source": "https://www.generalcompute.com/careers"
       },
       "sources": [
@@ -9481,7 +9494,7 @@
       "notes": "Capital-heavy neocloud (a $400M chip purchase deal mentioned); HQ San Francisco per Instagram/LinkedIn/vcnewsdaily coverage and careers page. Headcount not found. Seed was May 2026.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "guild-ai",
@@ -9535,7 +9548,7 @@
         "open_roles": 1,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-03",
         "source": "https://www.guild.ai/careers"
       },
       "sources": [
@@ -9548,7 +9561,7 @@
       "notes": "$44M is combined seed + Series A (Guild blog; Axios headline $44M); Series A portion and lead not stated; GV is a named backer. HQ San Francisco per careers page and LinkedIn. Careers page lists only a general application.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "giga",
@@ -9615,8 +9628,8 @@
             "url": "https://jobs.ashbyhq.com/GigaML/96445647-5946-40b6-a988-7689dfc189e3"
           }
         ],
-        "as_of": "2026-12-01",
-        "source": "https://api.ashbyhq.com/posting-api/job-board/gigaml"
+        "as_of": "2026-12-03",
+        "source": "https://jobs.ashbyhq.com/gigaml"
       },
       "sources": [
         "https://giga.ai",
@@ -9627,7 +9640,7 @@
       "notes": "Fortune names Redpoint as lead with Y Combinator and Nexus Venture Partners participating; post-money valuation undisclosed. The only operations role on the board is based in Bangalore.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "hobbes",
@@ -9690,8 +9703,8 @@
             "url": "https://jobs.ashbyhq.com/hobbes/bcdccd75-78f0-4b79-a0a4-c646cbe067b7"
           }
         ],
-        "as_of": "2026-12-01",
-        "source": "https://api.ashbyhq.com/posting-api/job-board/hobbes"
+        "as_of": "2026-12-03",
+        "source": "https://jobs.ashbyhq.com/hobbes"
       },
       "sources": [
         "https://www.hihobbes.com",
@@ -9702,7 +9715,7 @@
       "notes": "Press release (dated San Francisco, CA) says Hobbes raised $6M in funding including an additional $5M Seed led by Foundation Capital; amount_usd is the $5M Seed tranche and total_raised_usd the $6M stated.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-03"
     },
     {
       "id": "simple-ai",
@@ -16051,6 +16064,328 @@
       "status": "active",
       "added": "2026-12-01",
       "last_verified": "2026-12-01"
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "id": "narrative",
+      "name": "Narrative",
+      "homepage": "https://narrative.co",
+      "value_prop": "AI judgment layer that scales expert risk and compliance decisions for banks, fintechs and other regulated businesses.",
+      "sector": "Legal & Compliance",
+      "city": "NYC",
+      "city_detail": null,
+      "founded": 2023,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "last_round": {
+        "stage": "Undisclosed",
+        "amount_usd": 30000000,
+        "date": "2026-12-02",
+        "lead": "Threshold Ventures and Slow Ventures",
+        "source": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-%2430-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses"
+      },
+      "total_raised_usd": 30000000,
+      "founders": [
+        {
+          "name": "Gokul Dhingra",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://narrative.co/blog/series-a"
+        },
+        {
+          "name": "Jeff Silver",
+          "title": "Co-founder & COO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://narrative.co/blog/series-a"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/thenarrative/",
+        "source": "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-%2430-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses",
+        "as_of": "2026-12-03"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/narrative",
+        "platform": "ashby",
+        "open_roles": 0,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-03",
+        "source": "https://jobs.ashbyhq.com/narrative"
+      },
+      "sources": [
+        "https://narrative.co",
+        "https://narrative.co/blog/series-a",
+        "https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-%2430-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses",
+        "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-2-2026/",
+        "https://thenextweb.com/news/narrative-30m-ai-compliance-judgment-layer-banks"
+      ],
+      "notes": "$30M is total funding to date; the company did not say how it was split across rounds, so the stage is Undisclosed. Founded 2023 per AlleyWatch. Ashby board shows 0 openings on 2026-12-03 although the launch post says the company is hiring. Headcount not found."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": {
+        "pct": 66.7,
+        "period": "12m",
+        "as_of": "2026-12-03",
+        "source": "https://www.linkedin.com/company/legionhealth",
+        "note": "LinkedIn snippet YoY: +66.7% YoY (+16 people)"
+      },
+      "status": "active",
+      "added": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "id": "legion-health",
+      "name": "Legion Health",
+      "homepage": "https://legionhealth.com",
+      "value_prop": "AI-native virtual psychiatry clinic offering insurance-covered care in Texas and piloting AI-assisted prescription renewals in Utah.",
+      "sector": "Health & Bio",
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2021,
+      "headcount": {
+        "value": 36,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-03",
+        "source": "https://www.linkedin.com/company/legionhealth",
+        "note": "LinkedIn snippet: employs 36 people"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 17000000,
+        "date": "2026-12-02",
+        "lead": "Nava Ventures",
+        "source": "https://www.prnewswire.com/news-releases/legion-health-raises-17-million-series-a-announces-utah-pilot-for-ai-assisted-psychiatric-prescription-renewals-302954960.html"
+      },
+      "total_raised_usd": 23000000,
+      "founders": [
+        {
+          "name": "Yash Patel",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://legionhealth.com/press"
+        },
+        {
+          "name": "Daniel Wilson",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://legionhealth.com/press"
+        },
+        {
+          "name": "Arthur MacWaters",
+          "title": "Co-founder & President",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://legionhealth.com/press"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Press email",
+        "value": "PR@legion.health",
+        "url": "https://legionhealth.com/press",
+        "source": "https://legionhealth.com/press",
+        "as_of": "2026-12-03"
+      },
+      "careers": {
+        "url": "https://www.ycombinator.com/companies/legion-health/jobs",
+        "platform": "yc",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-03",
+        "source": "https://www.ycombinator.com/companies/legion-health/jobs"
+      },
+      "sources": [
+        "https://legionhealth.com",
+        "https://www.prnewswire.com/news-releases/legion-health-raises-17-million-series-a-announces-utah-pilot-for-ai-assisted-psychiatric-prescription-renewals-302954960.html",
+        "https://legionhealth.com/blog/legion-health-raises-17m-series-a",
+        "https://legionhealth.com/press",
+        "https://www.linkedin.com/company/legionhealth",
+        "https://www.ycombinator.com/companies/legion-health/jobs"
+      ],
+      "notes": "Total raised is 'more than $23M' per the company. HQ San Francisco per the press release dateline and LinkedIn; patient care is delivered in Texas. YC jobs page lists many roles, mostly remote clinicians, but the page could not be read in full so open roles are not counted."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "id": "vuon",
+      "name": "Vuon",
+      "homepage": "https://vuon.ai",
+      "value_prop": "Checks every query a company's AI agent runs against its metric definitions so data teams ship agents that get the numbers right.",
+      "sector": "AI Infrastructure",
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2025,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 10000000,
+        "date": "2026-11-30",
+        "lead": "Nat Friedman and Daniel Gross",
+        "source": "https://www.prnewswire.com/news-releases/vuon-founded-by-stripe-alums-raises-10m-so-ai-agents-stop-getting-company-numbers-wrong-302952854.html"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Will Bunting",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://vuon.ai/about/"
+        },
+        {
+          "name": "Forest Fang",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://vuon.ai/about/"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Careers email",
+        "value": "careers@vuon.ai",
+        "url": "https://vuon.ai/careers",
+        "source": "https://vuon.ai/careers",
+        "as_of": "2026-12-03"
+      },
+      "careers": {
+        "url": "https://vuon.ai/careers",
+        "platform": "company",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-03",
+        "source": "https://vuon.ai/careers"
+      },
+      "sources": [
+        "https://vuon.ai",
+        "https://vuon.ai/about/",
+        "https://vuon.ai/careers",
+        "https://www.prnewswire.com/news-releases/vuon-founded-by-stripe-alums-raises-10m-so-ai-agents-stop-getting-company-numbers-wrong-302952854.html",
+        "https://www.dealroom.co/news/177175-ex-stripe-engineers-raise-10m-to-keep-ai-agents-in-line"
+      ],
+      "notes": "HQ per the PR Newswire San Francisco dateline. Founded 2025 per Dealroom ('founded last year'). Dealroom reports 15-20 employees but the article date is not shown, so headcount is left as n/a. Careers page has no job board, only an email address."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-03",
+      "last_verified": "2026-12-03",
+      "id": "spring",
+      "name": "Spring",
+      "homepage": "https://www.spring.ai",
+      "value_prop": "AI-underwritten working capital, including PO financing and invoice factoring, for consumer brands and small businesses on net terms.",
+      "sector": "Fintech",
+      "city": "NYC",
+      "city_detail": null,
+      "founded": null,
+      "headcount": {
+        "value": 12,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-03",
+        "source": "https://www.spring.ai/team",
+        "note": "Company team page titled '12 People in New York'"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": null,
+        "date": "2026-12-01",
+        "lead": "General Catalyst",
+        "source": "https://www.spring.ai/blog/series-a"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Oliver Hamilton",
+          "title": "CTO & Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.spring.ai/team"
+        },
+        {
+          "name": "Will Fischer",
+          "title": "CCO & Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.spring.ai/team"
+        },
+        {
+          "name": "Nico Mottesi",
+          "title": "CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.spring.ai/team"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Support email",
+        "value": "support@spring.ai",
+        "url": "https://www.spring.ai/team",
+        "source": "https://www.spring.ai/team",
+        "as_of": "2026-12-03"
+      },
+      "careers": {
+        "url": "https://www.spring.ai/careers",
+        "platform": "company",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-03",
+        "source": "https://www.spring.ai/careers"
+      },
+      "sources": [
+        "https://www.spring.ai",
+        "https://www.spring.ai/blog/series-a",
+        "https://www.spring.ai/team",
+        "https://www.spring.ai/careers"
+      ],
+      "notes": "Series A amount not disclosed in the company post. HQ is the New York address on the company site (106 W 56th St). Team page lists Nico Mottesi as CEO without a co-founder label; another source names a different co-founder and CEO, so check the CEO before relying on it. Careers page lists in-person NYC roles but they were not counted in full."
     }
   ]
 }
