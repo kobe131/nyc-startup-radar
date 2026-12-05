@@ -2,6 +2,18 @@
 
 Newest first. One line per added, updated, or retired company.
 
+## 2026-12-05
+
+- Added Pangram (NYC, Series A, $50M led by Andreessen Horowitz, https://www.businesswire.com/news/home/20261203980692/en/Pangram-Raises-%2450-Million-Series-A-Led-by-Andreessen-Horowitz)
+- Added Aside (SF Bay Area, Seed, $6M, no lead named, https://aside.com/blog/aside-raises-6m-seed-round)
+- Updated Method Security round Series A $21.5M → Series B $140M led by Elad Gil and Thrive Capital, total raised $26M → $166M, open roles 12 → 13, added co-founders Sean Hacker and Daniel Kelly (https://www.method.security/blog/series-b)
+- Updated Depot open roles n/a → 2 (Ashby board, 2026-12-05)
+- Updated Braintrust open roles n/a → 36 and flagged MBA-friendly roles (Ashby board, 2026-12-05)
+- Updated Resolve AI open roles n/a → 26 and flagged MBA-friendly roles (Ashby board, 2026-12-05)
+- Retired Meticulous (HQ conflict: PR Newswire dateline says San Francisco, but Sifted, Vestbee and the YC directory say London and the company describes a six-person London team)
+- Re-verified careers boards and homepages for 257, Advocate, Affiniti, Altro Health, Antioch, Reflex (no changes beyond the date)
+- Skipped Casap (Series B $56M, Oct 28; HQ is split: New York dateline vs. San Francisco on LinkedIn/Dealroom, offices in both), Isomorph (San Francisco and Bengaluru), Eon and Antidote Health (too large to count as startup-scale)
+
 ## 2026-12-03
 
 - Added Narrative (NYC, Undisclosed stage, $30M total funding led by Threshold Ventures and Slow Ventures, https://www.businesswire.com/news/home/20261202535319/en/Narrative-Raises-%2430-Million-to-Modernize-Risk-and-Compliance-Across-Regulated-Businesses)

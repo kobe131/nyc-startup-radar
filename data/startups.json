@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-05",
   "companies": [
     {
       "id": "257",
@@ -43,7 +43,7 @@
       "notes": "Headcount sources conflict. | Workable board returns zero jobs as of today.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-05",
       "founders": [
         {
           "name": "Scott Rosenberg",
@@ -76,7 +76,7 @@
         "open_roles": 0,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-05",
         "source": "https://apply.workable.com/api/v1/widget/accounts/257"
       }
     },
@@ -205,7 +205,7 @@
       "notes": "Backers named: Vestigo Ventures, Brewer Lane, MetaProp. The source names no lead, so lead is null. Legal name Advocate Technologies. | Open roles are engineering plus an Athens-based Insurance Consultant; none NYC business roles. Founder sources are third-party (review site).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-05",
       "founders": [
         {
           "name": "Ashwin Agarwal",
@@ -238,7 +238,7 @@
         "open_roles": 4,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-05",
         "source": "https://ats.rippling.com/advocate-technologies-inc/jobs"
       }
     },
@@ -277,7 +277,7 @@
       "notes": "Raised an $11M seed six months before this round. A Dec 23, 2025 Newswire release datelined New York announced HSBC growth financing (debt, not a priced round). | Seed homepage affiniti.ai is an unrelated UK therapy-AI company; the fintech is affiniti.com. Careers page lists NYC on-site roles but headings vs. titles are ambiguous, so the count is left null.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-05",
       "founders": [
         {
           "name": "Aaron Bai",
@@ -319,7 +319,7 @@
             "url": "https://www.affiniti.com/careers"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-05",
         "source": "https://www.affiniti.com/careers"
       }
     },
@@ -523,7 +523,7 @@
       "notes": "Press release dateline New York, NY. Hiring per a founder LinkedIn post snippet. | Team page calls COO Jennifer Arnold and CTO Nick Foden operators; not confirmed as founders so omitted. Only open role is a contract Field Brand Ambassador.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-05",
       "founders": [
         {
           "name": "Andrea Corleto",
@@ -548,7 +548,7 @@
         "open_roles": 1,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-05",
         "source": "https://apply.workable.com/altro/"
       }
     },
@@ -596,7 +596,7 @@
       "notes": "Physical-AI dev tooling; robotics-adjacent. | CEO sources conflict (citybiz says Langshur; Preqin says Mellsop); Colton Swingle also named as co-founder by some sources.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-05",
       "founders": [
         {
           "name": "Alex Langshur",
@@ -658,7 +658,7 @@
             "url": "https://antioch.com/apply/operations-associate-office-executive-support"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-05",
         "source": "https://antioch.com/careers"
       }
     },
@@ -4479,23 +4479,27 @@
       },
       "headcount_growth": null,
       "last_round": {
-        "stage": "Series A",
-        "amount_usd": 21500000,
-        "date": "2025-11-19",
-        "lead": "Andreessen Horowitz and General Catalyst",
-        "source": "https://www.alleywatch.com/2025/11/the-alleywatch-startup-daily-funding-report-11-20-2025/"
+        "stage": "Series B",
+        "amount_usd": 140000000,
+        "date": "2026-12-03",
+        "lead": "Elad Gil and Thrive Capital",
+        "source": "https://www.method.security/blog/series-b"
       },
-      "total_raised_usd": 26000000,
+      "total_raised_usd": 166000000,
       "sources": [
         "https://method.security",
         "https://www.prnewswire.com/news-releases/method-security-raises-26-million-to-build-autonomous-systems-for-american-cyber-resilience-302620469.html",
         "https://www.alleywatch.com/2025/11/the-alleywatch-startup-daily-funding-report-11-20-2025/",
-        "https://linkedin.com/company/method-security"
+        "https://linkedin.com/company/method-security",
+        "https://www.method.security/blog/series-b",
+        "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/method-security-raises-140-million-to-shift-the-balance-of-cyber-1548130",
+        "https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-3-2026/",
+        "https://www.sourcery.vc/p/breaking-elad-gil-and-thrive-capital"
       ],
-      "notes": "Press release: $26M combined seed + Series A; HQ in New York City and Washington, D.C. ($21.5M Series A figure per AlleyWatch). Dual-HQ caveat. | Only one co-founder verified; others not identified.",
+      "notes": "Series B $140M at a $1.4B valuation (company-reported), total $166M per Sourcery and AlleyWatch ($26M earlier seed + Series A). Dateline NEW YORK CITY (Access Newswire); also has a Washington, D.C. office, so the dual-HQ caveat stays. | Headcount band is from before the raise and likely stale. | Co-founders Sean Hacker and Daniel Kelly named by AlleyWatch (titles not stated).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-05",
       "founders": [
         {
           "name": "Sam Jones",
@@ -4504,6 +4508,22 @@
           "x": null,
           "website": null,
           "source": "https://www.valleycrossers.com/p/ep-88-method-security"
+        },
+        {
+          "name": "Sean Hacker",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-3-2026/"
+        },
+        {
+          "name": "Daniel Kelly",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-3-2026/"
         }
       ],
       "contact": {
@@ -4517,7 +4537,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/method.security",
         "platform": "ashby",
-        "open_roles": 12,
+        "open_roles": 13,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -4533,7 +4553,7 @@
             "url": "https://jobs.ashbyhq.com/method.security"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-05",
         "source": "https://jobs.ashbyhq.com/method.security"
       }
     },
@@ -7994,23 +8014,30 @@
         "as_of": "2026-12-01"
       },
       "careers": {
-        "url": null,
-        "platform": "none",
-        "open_roles": null,
-        "mba_friendly": null,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": null
+        "url": "https://jobs.ashbyhq.com/meticulous",
+        "platform": "ashby",
+        "open_roles": 6,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Founding Account Executive",
+            "url": "https://jobs.ashbyhq.com/meticulous"
+          }
+        ],
+        "as_of": "2026-12-05",
+        "source": "https://jobs.ashbyhq.com/meticulous"
       },
       "sources": [
         "https://www.meticulous.ai",
         "https://www.prnewswire.com/news-releases/meticulous-announces-15m-series-a-to-enable-every-developer-to-ship-at-the-speed-their-agents-code-302902609.html",
-        "https://linkedin.com/company/alwaysmeticulous"
+        "https://linkedin.com/company/alwaysmeticulous",
+        "https://sifted.eu/articles/ex-palantir-dropbox-elevenlabs-notion-wiz-ship-ai-generated-code",
+        "https://www.ycombinator.com/companies/meticulous/jobs"
       ],
-      "notes": "HQ per PR Newswire San Francisco dateline. Headcount not found. LinkedIn snippet says growing 5x YoY (company claim, not recorded as headcount growth).",
-      "status": "active",
+      "notes": "Retired 2026-12-05: HQ conflict. The PR Newswire release carries a San Francisco dateline, but Sifted, Vestbee, Tech Funding News and Dealroom call it London-based, the YC directory lists London, and the company's own YC page says 'a team of six onsite in London'. Only one Ashby role is in San Francisco. Not a Bay Area HQ per UPDATE.md. | Earlier note: headcount not found.",
+      "status": "retired",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-05"
     },
     {
       "id": "depot",
@@ -8065,13 +8092,13 @@
         "as_of": "2026-12-01"
       },
       "careers": {
-        "url": "https://depot.dev/careers",
-        "platform": "company",
-        "open_roles": null,
-        "mba_friendly": null,
+        "url": "https://jobs.ashbyhq.com/depot",
+        "platform": "ashby",
+        "open_roles": 2,
+        "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": "https://depot.dev/careers"
+        "as_of": "2026-12-05",
+        "source": "https://jobs.ashbyhq.com/depot"
       },
       "sources": [
         "https://depot.dev",
@@ -8083,7 +8110,7 @@
       "notes": "Fully remote team per careers page; HQ San Francisco per FinSMEs/Dealroom funding coverage.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-05"
     },
     {
       "id": "reflex",
@@ -8160,7 +8187,7 @@
             "url": "https://reflex.dev/careers"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-05",
         "source": "https://reflex.dev/careers"
       },
       "sources": [
@@ -8172,7 +8199,7 @@
       "notes": "Total raised is 'roughly $19M' per source. Careers page lists 8 roles (YC job board).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-05"
     },
     {
       "id": "braintrust",
@@ -8221,13 +8248,26 @@
         "as_of": "2026-12-01"
       },
       "careers": {
-        "url": "https://www.braintrust.dev/careers",
-        "platform": "company",
-        "open_roles": null,
-        "mba_friendly": null,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": "https://www.braintrust.dev/careers"
+        "url": "https://jobs.ashbyhq.com/braintrust",
+        "platform": "ashby",
+        "open_roles": 36,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Head of GTM Ops",
+            "url": "https://jobs.ashbyhq.com/braintrust/a86c6ca4-4004-4d42-9b39-8a0b92a1ddd6"
+          },
+          {
+            "title": "Growth Marketing Lead",
+            "url": "https://jobs.ashbyhq.com/braintrust/cf918cfe-b0a7-4b44-b383-839dac8a09b4"
+          },
+          {
+            "title": "Head of Finance",
+            "url": "https://jobs.ashbyhq.com/braintrust/068bb08d-9235-4342-9229-27ffcaf59e3f"
+          }
+        ],
+        "as_of": "2026-12-05",
+        "source": "https://jobs.ashbyhq.com/braintrust"
       },
       "sources": [
         "https://www.braintrust.dev",
@@ -8239,7 +8279,7 @@
       "notes": "HQ San Francisco per LinkedIn and coverage; careers page lists several engineering roles (not counted).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-05"
     },
     {
       "id": "resolve-ai",
@@ -8296,13 +8336,26 @@
         "as_of": "2026-12-01"
       },
       "careers": {
-        "url": "https://resolve.ai/careers",
-        "platform": "company",
-        "open_roles": null,
-        "mba_friendly": null,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": "https://resolve.ai/careers"
+        "url": "https://jobs.ashbyhq.com/ResolveAI",
+        "platform": "ashby",
+        "open_roles": 26,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Strategic Finance Associate",
+            "url": "https://jobs.ashbyhq.com/ResolveAI/319dd173-38d2-4b02-bfce-78c7d9289aa4"
+          },
+          {
+            "title": "Growth and Strategy Associate (SDR)",
+            "url": "https://jobs.ashbyhq.com/ResolveAI/3679a3be-0b72-40a2-9926-9e5696d7cc4f"
+          },
+          {
+            "title": "Product Marketing Manager",
+            "url": "https://jobs.ashbyhq.com/ResolveAI/f9cca54e-99fb-4108-a5fb-0f05bdefb810"
+          }
+        ],
+        "as_of": "2026-12-05",
+        "source": "https://jobs.ashbyhq.com/ResolveAI"
       },
       "sources": [
         "https://resolve.ai",
@@ -8313,7 +8366,7 @@
       "notes": "Total raised is 'more than $150M' per source; valued at $1B at Series A, so larger than typical 0-to-1 team (~160+).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-05"
     },
     {
       "id": "beltic",
@@ -16386,6 +16439,181 @@
         "https://www.spring.ai/careers"
       ],
       "notes": "Series A amount not disclosed in the company post. HQ is the New York address on the company site (106 W 56th St). Team page lists Nico Mottesi as CEO without a co-founder label; another source names a different co-founder and CEO, so check the CEO before relying on it. Careers page lists in-person NYC roles but they were not counted in full."
+    },
+    {
+      "neighborhood": "Brooklyn",
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "id": "pangram",
+      "name": "Pangram",
+      "homepage": "https://www.pangram.com",
+      "value_prop": "AI detection platform that identifies AI-generated text, images and video for schools, publishers and businesses.",
+      "sector": "AI Applications",
+      "city": "NYC",
+      "city_detail": null,
+      "founded": 2023,
+      "headcount": {
+        "value": null,
+        "min": 11,
+        "max": 50,
+        "estimate": false,
+        "as_of": "2026-11-12",
+        "source": "https://www.linkedin.com/company/pangramlabs",
+        "note": "LinkedIn size band 11-50"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 50000000,
+        "date": "2026-12-03",
+        "lead": "Andreessen Horowitz",
+        "source": "https://www.businesswire.com/news/home/20261203980692/en/Pangram-Raises-%2450-Million-Series-A-Led-by-Andreessen-Horowitz"
+      },
+      "total_raised_usd": 63000000,
+      "founders": [
+        {
+          "name": "Max Spero",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/maxspero",
+          "x": "https://twitter.com/max_spero_",
+          "website": null,
+          "source": "https://www.pangram.com/about-us"
+        },
+        {
+          "name": "Bradley Emi",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://www.linkedin.com/in/bradleyemi",
+          "x": "https://twitter.com/bradley_emi",
+          "website": null,
+          "source": "https://www.pangram.com/about-us"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/pangramlabs",
+        "source": "https://www.linkedin.com/company/pangramlabs",
+        "as_of": "2026-12-05"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/pangramlabs",
+        "platform": "ashby",
+        "open_roles": 16,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "B2B Growth Marketing Lead",
+            "url": "https://jobs.ashbyhq.com/pangramlabs/1d49767b-1aa7-479d-bb07-cc6493f16db3"
+          },
+          {
+            "title": "Account Executive - Enterprise",
+            "url": "https://jobs.ashbyhq.com/pangramlabs/95ab8382-75a2-4c61-978a-ef01d5e1e09e"
+          },
+          {
+            "title": "Product Manager",
+            "url": "https://jobs.ashbyhq.com/pangramlabs/af51d72c-5419-46fc-b7fc-7c791de99e25"
+          }
+        ],
+        "as_of": "2026-12-05",
+        "source": "https://www.pangram.com/careers"
+      },
+      "sources": [
+        "https://www.pangram.com",
+        "https://www.businesswire.com/news/home/20261203980692/en/Pangram-Raises-%2450-Million-Series-A-Led-by-Andreessen-Horowitz",
+        "https://www.pangram.com/blog/series-a",
+        "https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-3-2026/",
+        "https://firstmark.com/story/announcing-our-investment-in-pangram/",
+        "https://www.pangram.com/about-us",
+        "https://www.pangram.com/careers",
+        "https://www.linkedin.com/company/pangramlabs"
+      ],
+      "notes": "HQ NYC per Business Wire dateline and FirstMark ('Built in Brooklyn'); open roles are in Brooklyn. Total raised $63M per AlleyWatch. Headcount is the LinkedIn band only."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-05",
+      "last_verified": "2026-12-05",
+      "id": "aside",
+      "name": "Aside",
+      "homepage": "https://aside.com",
+      "value_prop": "AI browser whose agents complete work across the websites a user is already signed in to, with approval for sensitive actions.",
+      "sector": "AI Applications",
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2024,
+      "headcount": {
+        "value": 8,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-05",
+        "source": "https://www.ycombinator.com/companies/aside/jobs",
+        "note": "YC directory 'Team Size: 8'; page is undated, read 2026-12-05"
+      },
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 6000000,
+        "date": "2026-12-04",
+        "lead": null,
+        "source": "https://aside.com/blog/aside-raises-6m-seed-round"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Jun Kim",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://aside.com/blog/aside-raises-6m-seed-round"
+        },
+        {
+          "name": "Chanhee Lee",
+          "title": "Co-founder & CPO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.ycombinator.com/companies/aside"
+        },
+        {
+          "name": "Sanghun Lee",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://linkedin.com/in/dsa28s",
+          "x": null,
+          "website": null,
+          "source": "https://aside.com/blog/aside-raises-6m-seed-round"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Founders email",
+        "value": "founders@asidehq.com",
+        "url": "mailto:founders@asidehq.com",
+        "source": "https://aside.com/manifesto",
+        "as_of": "2026-12-05"
+      },
+      "careers": {
+        "url": "https://www.workatastartup.com/companies/aside",
+        "platform": "yc",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-05",
+        "source": "https://www.workatastartup.com/companies/aside"
+      },
+      "sources": [
+        "https://aside.com",
+        "https://aside.com/blog/aside-raises-6m-seed-round",
+        "https://www.axios.com/pro/all-deals/2026/12/03/aside-block-resistant-browser-ai-assistant",
+        "https://aside.com/manifesto",
+        "https://www.ycombinator.com/companies/aside",
+        "https://www.ycombinator.com/companies/aside/jobs"
+      ],
+      "notes": "HQ San Francisco per the company manifesto ('San Francisco-based team', SF address) and YC directory. No lead investor named; backers listed are Y Combinator, Vercel Ventures, Transpose Platform, Pioneer Fund and Bass Ventures. Seed announced Dec 3 (Axios) and Dec 4 (company blog). Careers board is JS-rendered, so open roles are not counted (the YC jobs page says none posted). Total raised not sourced."
     }
   ]
 }
