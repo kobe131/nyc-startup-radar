@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05",
+  "last_updated": "2026-12-11",
   "companies": [
     {
       "id": "257",
@@ -850,7 +850,7 @@
       "notes": "Press release is datelined New York, but Hypepotamus covers its Atlanta team and plan to double headcount, so confirm NYC HQ. | YC listing shows additional roles (e.g. Marketing Lead, Deployment Strategist) not on Ashby board at fetch time.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-11",
       "founders": [
         {
           "name": "Cameron Duncan",
@@ -880,19 +880,15 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/axleinsure",
         "platform": "ashby",
-        "open_roles": 7,
+        "open_roles": 6,
         "mba_friendly": true,
         "fit_roles": [
           {
             "title": "Operations Manager",
-            "url": "https://jobs.ashbyhq.com/axleinsure"
-          },
-          {
-            "title": "Implementation Specialist",
-            "url": "https://jobs.ashbyhq.com/axleinsure"
+            "url": "https://jobs.ashbyhq.com/axleinsure/ed18615c-c5a3-4d96-922a-b47ea575cb27"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-11",
         "source": "https://jobs.ashbyhq.com/axleinsure"
       }
     },
@@ -932,7 +928,7 @@
       "notes": "Most open roles are contract clinical.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-11",
       "founders": [
         {
           "name": "Connor Sweeney",
@@ -954,7 +950,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/baba/",
         "platform": "ashby",
-        "open_roles": 12,
+        "open_roles": 16,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -962,11 +958,11 @@
             "url": "https://jobs.ashbyhq.com/baba/82c4da6f-055a-42b8-b9e0-5622c39723df"
           },
           {
-            "title": "RCM Lead",
-            "url": "https://jobs.ashbyhq.com/baba/14ab0e6c-2460-4661-867d-883019f14de8"
+            "title": "Office & Operations Manager",
+            "url": "https://jobs.ashbyhq.com/baba/53d3faa0-595c-4f8f-9945-53db1bdd28ce"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-11",
         "source": "https://jobs.ashbyhq.com/baba/"
       }
     },
@@ -1012,7 +1008,7 @@
       "notes": "Oversubscribed extension to its Series A; lead not seen. | Two open lab roles (a third supervisor role marked closed); all clinical lab in Long Island City.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-11",
       "founders": [
         {
           "name": "Niamh O'Hara, PhD",
@@ -1045,7 +1041,7 @@
         "open_roles": 2,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-11",
         "source": "https://biotia.io/careers"
       }
     },
@@ -1085,7 +1081,7 @@
       "notes": "Amount undisclosed. Series A led by ParaFi and Reciprocal Ventures at a $192M valuation. Founded 2017, so only borderline startup-scale. blockworks.co redirects to blockworks.com. | Role list read from search-result snapshot of the Ashby board (live page JS-rendered); sales-oriented roles only.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-11",
       "founders": [
         {
           "name": "Jason Yanowitz",
@@ -1115,7 +1111,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/blockworks",
         "platform": "ashby",
-        "open_roles": 4,
+        "open_roles": 3,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -1123,7 +1119,7 @@
             "url": "https://jobs.ashbyhq.com/blockworks"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-11",
         "source": "https://jobs.ashbyhq.com/blockworks"
       }
     },
@@ -1164,7 +1160,7 @@
       "notes": "Dealroom describes it as New York-based. | Wellfound lists 5 jobs; the 4 I could read are Toronto-based engineering/solutions roles; 5th not confirmed.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-11",
       "founders": [
         {
           "name": "Jeff Wald",
@@ -5783,7 +5779,7 @@
       "neighborhood": null,
       "city": "NYC",
       "city_detail": null,
-      "founded": null,
+      "founded": 2025,
       "headcount": {
         "value": null,
         "min": null,
@@ -5795,23 +5791,25 @@
       },
       "headcount_growth": null,
       "last_round": {
-        "stage": "Series A",
-        "amount_usd": 30000000,
-        "date": "2026-06-24",
-        "lead": "Felicis and Khosla Ventures",
-        "source": "https://www.prnewswire.com/news-releases/runlayer-raises-30m-series-a-to-help-enterprises-go-all-in-on-ai-302809271.html"
+        "stage": "Series B",
+        "amount_usd": 90000000,
+        "date": "2026-12-10",
+        "lead": "ICONIQ",
+        "source": "https://www.runlayer.com/blog/series-b"
       },
-      "total_raised_usd": 42000000,
+      "total_raised_usd": 132000000,
       "sources": [
         "https://www.prnewswire.com/news-releases/runlayer-raises-30m-series-a-to-help-enterprises-go-all-in-on-ai-302809271.html",
         "https://www.runlayer.com/blog/series-A-30m-fundraise-felicis-khosla",
         "https://techcrunch.com/2025/11/17/mcp-ai-agent-security-startup-runlayer-launches-with-8-unicorns-11m-from-khoslas-keith-rabois-and-felicis/",
-        "https://www.runlayer.com"
+        "https://www.runlayer.com",
+        "https://www.runlayer.com/blog/series-b",
+        "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-10-2026/"
       ],
-      "notes": "Nov 2025 $11M seed also counts. Launched as MCP security; now positioned as enterprise AI enablement, so security-adjacent. Lead credited jointly to Felicis and Khosla in release text.",
+      "notes": "Nov 2025 $11M seed also counts. Launched as MCP security; now positioned as enterprise AI enablement, so security-adjacent. Lead credited jointly to Felicis and Khosla in release text. Series B $90M (Dec 10) led by ICONIQ with Headline, Khosla Ventures and Felicis; total raised $132M per the company post.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-11",
       "founders": [
         {
           "name": "Andrew Berman",
@@ -5849,7 +5847,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/Runlayer",
         "platform": "ashby",
-        "open_roles": 16,
+        "open_roles": 19,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -5857,15 +5855,15 @@
             "url": "https://jobs.ashbyhq.com/runlayer/89a7b99f-8242-4ed8-926f-796ec453b66d"
           },
           {
-            "title": "Strategic Finance Lead",
-            "url": "https://jobs.ashbyhq.com/Runlayer"
+            "title": "Founding Product Manager, Agents",
+            "url": "https://jobs.ashbyhq.com/runlayer/771c67d0-07d1-4729-b15c-a72983b9d22a"
           },
           {
-            "title": "Revenue Operations Leader",
-            "url": "https://jobs.ashbyhq.com/Runlayer"
+            "title": "Strategic Finance Lead",
+            "url": "https://jobs.ashbyhq.com/runlayer/bf858051-cf7d-42eb-99cf-671d055bde05"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-11",
         "source": "https://jobs.ashbyhq.com/Runlayer"
       }
     },
@@ -9328,10 +9326,23 @@
       "careers": {
         "url": "https://www.afterquery.com/careers",
         "platform": "company",
-        "open_roles": 41,
-        "mba_friendly": null,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
+        "open_roles": 43,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Business Operations Generalist",
+            "url": "https://jobs.ashbyhq.com/AfterQuery/30b3dddf-9804-4e80-8fc6-2e2b2a511ca7"
+          },
+          {
+            "title": "Strategic Finance Lead",
+            "url": "https://jobs.ashbyhq.com/AfterQuery/2ab942af-da3d-461b-811f-5d568a666b03"
+          },
+          {
+            "title": "Strategic Projects Lead",
+            "url": "https://jobs.ashbyhq.com/AfterQuery/c2a727df-cac9-4e56-8531-18d1e94dec74"
+          }
+        ],
+        "as_of": "2026-12-11",
         "source": "https://www.afterquery.com/careers"
       },
       "sources": [
@@ -9343,7 +9354,7 @@
       "notes": "Company says it passed $100M annual revenue run rate (BusinessWire). Careers page shows 41 jobs; fit for MBA roles not checked. Headcount not found.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-11"
     },
     {
       "id": "orthogonal",
@@ -11755,7 +11766,7 @@
       "notes": "Total $55M = $15M seed (NFDG) + $40M Series A per company post. Hiring on-site in San Francisco.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-11"
     },
     {
       "id": "outmarket",
@@ -12187,7 +12198,7 @@
       "notes": "Total $80M = $47.5M Series A plus $32.5M prior seed per press release (dateline San Francisco). Another outlet (FinSMEs) names Forerunner as lead of an Oct 22 announcement; the press release names Index Ventures. Jack Zhang is also CEO of Airwallex.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-11"
     },
     {
       "id": "atum",
@@ -13338,7 +13349,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/alexai",
         "platform": "ashby",
-        "open_roles": 6,
+        "open_roles": 5,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -13346,7 +13357,7 @@
             "url": "https://jobs.ashbyhq.com/alexai/b834b4cc-1d9f-48bb-8b68-8605e10e84b5"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-11",
         "source": "https://jobs.ashbyhq.com/alexai"
       },
       "sources": [
@@ -13358,7 +13369,7 @@
       "notes": "$20M total = $17M Series A led by Peak XV Partners plus a $3M seed led by 1984 Ventures (PR Newswire, San Francisco dateline, Sept 29, 2025). Roles also listed in New York. Careers slug is alexai.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-11"
     },
     {
       "id": "numeral",
@@ -14720,11 +14731,11 @@
       "contact": null,
       "careers": {
         "url": "https://www.andromedasurgical.com/careers/",
-        "platform": "company",
-        "open_roles": null,
-        "mba_friendly": null,
+        "platform": "ashby",
+        "open_roles": 6,
+        "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-11",
         "source": "https://www.andromedasurgical.com/careers/"
       },
       "sources": [
@@ -14735,7 +14746,7 @@
       "notes": "Date is the aipressroom publication date.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-11"
     },
     {
       "id": "r1-therapeutics",
@@ -16614,6 +16625,403 @@
         "https://www.ycombinator.com/companies/aside/jobs"
       ],
       "notes": "HQ San Francisco per the company manifesto ('San Francisco-based team', SF address) and YC directory. No lead investor named; backers listed are Y Combinator, Vercel Ventures, Transpose Platform, Pioneer Fund and Bass Ventures. Seed announced Dec 3 (Axios) and Dec 4 (company blog). Careers board is JS-rendered, so open roles are not counted (the YC jobs page says none posted). Total raised not sourced."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "id": "zo-computer",
+      "name": "Zo Computer",
+      "homepage": "https://www.zo.computer",
+      "value_prop": "Shared, API-first cloud for AI agents, code and teams: compute, state, automation and permissions behind one API.",
+      "sector": "AI Infrastructure",
+      "city": "NYC",
+      "city_detail": null,
+      "founded": 2023,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-11",
+        "source": null,
+        "note": "No headcount found in sources"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 20000000,
+        "date": "2026-12-07",
+        "lead": "Decibel and Lightspeed Venture Partners",
+        "source": "https://www.zo.computer/blog/series-a"
+      },
+      "total_raised_usd": 28500000,
+      "founders": [
+        {
+          "name": "Rob Cheung",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/robertkcheung",
+          "x": null,
+          "website": null,
+          "source": "https://www.zo.computer/team"
+        },
+        {
+          "name": "Ben Guo",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.zo.computer/team"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/zocomputer",
+        "source": "https://www.zo.computer",
+        "as_of": "2026-12-11"
+      },
+      "careers": {
+        "url": "https://www.zo.computer/careers",
+        "platform": "company",
+        "open_roles": 0,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-11",
+        "source": "https://www.zo.computer/careers"
+      },
+      "sources": [
+        "https://www.zo.computer",
+        "https://www.zo.computer/blog/series-a",
+        "https://nypost.com/2026/12/08/business/nyc-ai-startup-zo-raises-20m/",
+        "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-8-2026/",
+        "https://www.zo.computer/careers"
+      ],
+      "notes": "Brooklyn-based per the New York Post. $28.5M total raised per the company's Series A post (AlleyWatch lists $28.0M). Careers page says no open positions. Founded year (2023) from AlleyWatch; the company says Zo Computer launched about 18 months before the round."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "id": "reflexivity",
+      "name": "Reflexivity",
+      "homepage": "https://reflexivity.com",
+      "value_prop": "AI investment research engine with a market-relationship knowledge graph and AI analyst for hedge funds, asset managers and banks.",
+      "sector": "Fintech",
+      "city": "NYC",
+      "city_detail": null,
+      "founded": 2019,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-11",
+        "source": null,
+        "note": "No headcount found in sources"
+      },
+      "last_round": {
+        "stage": "Series C",
+        "amount_usd": 52000000,
+        "date": "2026-12-08",
+        "lead": "London Stock Exchange Group (LSEG)",
+        "source": "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html"
+      },
+      "total_raised_usd": 94800000,
+      "founders": [
+        {
+          "name": "Jan Szilagyi",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://reflexivity.com/en/about"
+        },
+        {
+          "name": "Giuseppe Sette",
+          "title": "Co-founder & President",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://reflexivity.com/en/about"
+        },
+        {
+          "name": "Armenak Mayalian",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://reflexivity.com/en/about"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/reflexivityai",
+        "source": "https://reflexivity.com",
+        "as_of": "2026-12-11"
+      },
+      "careers": {
+        "url": "https://reflexivity.com/en/careers",
+        "platform": "company",
+        "open_roles": 5,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-11",
+        "source": "https://reflexivity.com/en/careers"
+      },
+      "sources": [
+        "https://reflexivity.com",
+        "https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html",
+        "https://fintech.global/2026/12/08/reflexivity-raises-52m-series-c-led-by-lseg/",
+        "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-8-2026/",
+        "https://reflexivity.com/en/about",
+        "https://reflexivity.com/en/careers"
+      ],
+      "notes": "HQ New York per Fintech Global ('based in New York and also has offices in London and Tokyo'); the release dateline is 'NEW YORK and LONDON'. Operated as Toggle AI before (legal entity Knabble, Inc.). Total raised $94.8M is AlleyWatch's reported figure. Careers page lists 5 roles (3 in New York or London engineering/AI), none business-side."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "id": "alloy-health",
+      "name": "Alloy Health",
+      "homepage": "https://www.myalloy.com",
+      "value_prop": "Telehealth platform for women in midlife, offering menopause care with specialist physicians and prescription treatments.",
+      "sector": "Health & Bio",
+      "city": "NYC",
+      "city_detail": null,
+      "founded": 2020,
+      "headcount": {
+        "value": null,
+        "min": 50,
+        "max": 99,
+        "estimate": false,
+        "as_of": "2026-12-11",
+        "source": "https://www.inc.com/profile/alloy-health",
+        "note": "Inc. profile lists company size 50 - 99 (read 2026-12-11)"
+      },
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 13000000,
+        "date": "2026-12-10",
+        "lead": "Kairos",
+        "source": "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-10-2026/"
+      },
+      "total_raised_usd": 32300000,
+      "founders": [
+        {
+          "name": "Anne Fulenwider",
+          "title": "Co-founder & Co-CEO",
+          "linkedin": "https://linkedin.com/in/anne-fulenwider-b367181b7",
+          "x": null,
+          "website": null,
+          "source": "https://www.myalloy.com/expert/anne-fulenwider"
+        },
+        {
+          "name": "Monica Molenaar",
+          "title": "Co-founder & Co-CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.inc.com/profile/alloy-health"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://linkedin.com/company/alloyhealth",
+        "source": "https://www.myalloy.com",
+        "as_of": "2026-12-11"
+      },
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-11",
+        "source": "https://www.myalloy.com"
+      },
+      "sources": [
+        "https://www.myalloy.com",
+        "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-10-2026/",
+        "https://hlth.com/insights/news/alloy-health-raises-13m-series-b-to-expand-midlife-women-s-health-care",
+        "https://www.fiercehealthcare.com/finance/alloy-health-secures-13m-series-b",
+        "https://www.inc.com/profile/alloy-health"
+      ],
+      "notes": "HQ New York, NY per the Inc. profile and Crunchbase. Founded 2020 per Inc. and Dealroom (AlleyWatch says 2021; launched Nov 2021). Round date is AlleyWatch's 12/10 report; Dealroom/Caplight date it Dec 9. HLTH puts total funding at $32M, AlleyWatch at $32.3M. No careers page found on the homepage, so open roles are not counted."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "id": "concept",
+      "name": "Concept",
+      "homepage": "https://concept.dev",
+      "value_prop": "Applied AI research company building Operator, an AI agent you onboard like a new hire that learns company goals and acts on them.",
+      "sector": "AI Applications",
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-11",
+        "source": null,
+        "note": "No headcount found in sources"
+      },
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 18000000,
+        "date": "2026-12-08",
+        "lead": "Andreessen Horowitz",
+        "source": "https://www.businesswire.com/news/home/20261208948158/en/Concept-Raises-%2418-Million-Led-by-Andreessen-Horowitz-to-Build-Company-Aligned-AI-Agents"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "TK Kong",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/tkkong",
+          "x": null,
+          "website": null,
+          "source": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
+        },
+        {
+          "name": "Phil Chen",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://www.linkedin.com/in/philhchen",
+          "x": null,
+          "website": null,
+          "source": "https://concept.dev/careers"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/concept-dev",
+        "source": "https://concept.dev",
+        "as_of": "2026-12-11"
+      },
+      "careers": {
+        "url": "https://concept.dev/careers",
+        "platform": "ashby",
+        "open_roles": 4,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-11",
+        "source": "https://jobs.ashbyhq.com/concept"
+      },
+      "sources": [
+        "https://concept.dev",
+        "https://www.businesswire.com/news/home/20261208948158/en/Concept-Raises-%2418-Million-Led-by-Andreessen-Horowitz-to-Build-Company-Aligned-AI-Agents",
+        "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+        "https://concept.dev/careers",
+        "https://jobs.ashbyhq.com/concept"
+      ],
+      "notes": "HQ San Francisco per the Business Wire dateline. Round also backed by Abstract, Definition (TechCrunch) / Conviction Embed (release) and angels incl. Ramp's Eric Glyman and Karim Atiyeh. Total raised and founded year not sourced. Open roles (4): intern, product engineer, research and design; none business-side."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-11",
+      "last_verified": "2026-12-11",
+      "id": "curium",
+      "name": "Curium",
+      "homepage": "https://www.curium.ai",
+      "value_prop": "Platform that creates and publishes content to get brands recommended in AI answers, from the inventors of GEO.",
+      "sector": "AI Applications",
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2025,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-11",
+        "source": null,
+        "note": "No headcount found in sources"
+      },
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 9000000,
+        "date": "2026-12-09",
+        "lead": "General Catalyst",
+        "source": "https://www.businesswire.com/news/home/20261209443834/en/Curium-Emerges-from-Stealth-with-%249M-from-General-Catalyst-and-Nexus-to-Help-Brands-Win-Buying-Decisions-Made-on-AI"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Ameet Deshpande",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/ameet-deshpande",
+          "x": null,
+          "website": null,
+          "source": "https://www.businesswire.com/news/home/20261209443834/en/Curium-Emerges-from-Stealth-with-%249M-from-General-Catalyst-and-Nexus-to-Help-Brands-Win-Buying-Decisions-Made-on-AI"
+        },
+        {
+          "name": "Karthik Narasimhan",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.businesswire.com/news/home/20261209443834/en/Curium-Emerges-from-Stealth-with-%249M-from-General-Catalyst-and-Nexus-to-Help-Brands-Win-Buying-Decisions-Made-on-AI"
+        },
+        {
+          "name": "Vishvak Murahari",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.businesswire.com/news/home/20261209443834/en/Curium-Emerges-from-Stealth-with-%249M-from-General-Catalyst-and-Nexus-to-Help-Brands-Win-Buying-Decisions-Made-on-AI"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Team email",
+        "value": "team@curium.ai",
+        "url": "mailto:team@curium.ai",
+        "source": "https://www.curium.ai",
+        "as_of": "2026-12-11"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/Curium%20AI",
+        "platform": "ashby",
+        "open_roles": 3,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Founding Forward Deployed Strategist",
+            "url": "https://jobs.ashbyhq.com/Curium%20AI/51b0bdd3-6252-4530-bf7c-56d9267b211d"
+          }
+        ],
+        "as_of": "2026-12-11",
+        "source": "https://jobs.ashbyhq.com/Curium%20AI"
+      },
+      "sources": [
+        "https://www.curium.ai",
+        "https://www.businesswire.com/news/home/20261209443834/en/Curium-Emerges-from-Stealth-with-%249M-from-General-Catalyst-and-Nexus-to-Help-Brands-Win-Buying-Decisions-Made-on-AI",
+        "https://www.curium.ai/about",
+        "https://www.curium.ai/careers",
+        "https://jobs.ashbyhq.com/Curium%20AI"
+      ],
+      "notes": "HQ San Francisco per the Business Wire dateline. Seed co-investors: Nexus Venture Partners and Vicus Ventures. Company about page says it was founded in 2025. Total raised not separately sourced."
     }
   ]
 }

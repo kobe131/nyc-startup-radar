@@ -2,6 +2,18 @@
 
 Newest first. One line per added, updated, or retired company.
 
+## 2026-12-11
+
+- Added Zo Computer (NYC, Series A, $20M led by Decibel and Lightspeed, https://www.zo.computer/blog/series-a)
+- Added Reflexivity (NYC, Series C, $52M led by LSEG, https://www.globenewswire.com/news-release/2026/12/08/3416937/0/en/reflexivity-raises-52-million-series-c-led-by-lseg.html)
+- Added Alloy Health (NYC, Series B, $13M led by Kairos, https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-10-2026/)
+- Added Concept (SF Bay Area, Seed, $18M led by Andreessen Horowitz, https://www.businesswire.com/news/home/20261208948158/en/Concept-Raises-%2418-Million-Led-by-Andreessen-Horowitz-to-Build-Company-Aligned-AI-Agents)
+- Added Curium (SF Bay Area, Seed, $9M led by General Catalyst, https://www.businesswire.com/news/home/20261209443834/en/Curium-Emerges-from-Stealth-with-%249M-from-General-Catalyst-and-Nexus-to-Help-Brands-Win-Buying-Decisions-Made-on-AI)
+- Updated Runlayer round Series A $30M → Series B $90M led by ICONIQ, total raised $42M → $132M, open roles 16 → 19, founded n/a → 2025 (https://www.runlayer.com/blog/series-b)
+- Updated open roles: Axle 7 → 6, Baba 12 → 16, Blockworks 4 → 3, AfterQuery 41 → 43, Alex 6 → 5, Andromeda Surgical n/a → 6 (Ashby boards and company careers pages, 2026-12-11)
+- Re-verified homepages, careers boards and open-role counts for Biotia, AIUC, Alta (no changes beyond the date), and the homepage for BoomerangHR (Wellfound board rendered only partly, so its open-role count was left at the 2026-12-01 value)
+- Skipped Obin (Series A $28M; HQ city not confirmed by a fetched source), Hoid (San Francisco and Belgrade team), Rogo (Series E, too late-stage), Ascertain (round stage undisclosed, HQ not checked), AgentPhone and Lenora Health (HQ not checked)
+
 ## 2026-12-05
 
 - Added Pangram (NYC, Series A, $50M led by Andreessen Horowitz, https://www.businesswire.com/news/home/20261203980692/en/Pangram-Raises-%2450-Million-Series-A-Led-by-Andreessen-Horowitz)
