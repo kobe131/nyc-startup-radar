@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-13",
   "companies": [
     {
       "id": "257",
@@ -1256,7 +1256,7 @@
       "notes": "Release says 'venture funding'; stage not stated, so 'Series A' is unverified. | Founder titles/LinkedIn taken from search snippets; About page names roles without names in extracted text.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-13",
       "founders": [
         {
           "name": "Zach Rosen",
@@ -1294,7 +1294,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/brellium",
         "platform": "ashby",
-        "open_roles": 6,
+        "open_roles": 4,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -1302,11 +1302,11 @@
             "url": "https://jobs.ashbyhq.com/brellium"
           },
           {
-            "title": "Senior Product Manager, Enterprise",
+            "title": "Founding Enterprise Account Executive, Health Plans",
             "url": "https://jobs.ashbyhq.com/brellium"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-13",
         "source": "https://jobs.ashbyhq.com/brellium"
       }
     },
@@ -1352,7 +1352,7 @@
       "notes": "Larger than typical 0-to-1 target; Series C. | Count is the Business & Technology board only; Care Delivery (clinical) has ~23 more roles. Roles are mostly remote.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-13",
       "founders": [
         {
           "name": "Chris Altchek",
@@ -1382,7 +1382,7 @@
             "url": "https://www.cadence.care/open-roles/business-and-tech"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-13",
         "source": "https://www.cadence.care/open-roles/business-and-tech"
       }
     },
@@ -1422,7 +1422,7 @@
       "notes": "Round stage and lead not seen; 'Seed' is an assumption. Release dateline Brooklyn. | Careers links to Workable board; a search snippet said no openings, not verified.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-13",
       "founders": [
         {
           "name": "Manish Hebbar",
@@ -1452,11 +1452,11 @@
       "careers": {
         "url": "https://www.capezero.com/careers",
         "platform": "workable",
-        "open_roles": null,
-        "mba_friendly": null,
+        "open_roles": 0,
+        "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": "https://www.capezero.com/careers"
+        "as_of": "2026-12-13",
+        "source": "https://apply.workable.com/capezero/"
       }
     },
     {
@@ -1495,7 +1495,7 @@
       "notes": "Reports seven-figure ARR within seven months of launch (press release). | Roles are full-time; no internship listed.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-13",
       "founders": [
         {
           "name": "Vic Yeh",
@@ -1549,7 +1549,7 @@
             "url": "https://jobs.ashbyhq.com/cara-ai/5caa95d9-e3f1-4da4-bde1-bd3a2d851a45"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-13",
         "source": "https://jobs.ashbyhq.com/cara-ai"
       }
     },
@@ -2070,7 +2070,7 @@
       "notes": "$25M includes $19M equity and $6M grants/non-dilutive. Release dateline Brooklyn; one aggregator lists Hamden, CT, so confirm HQ. | Count includes a General Application slot. Other roles are engineering/lab.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-13",
       "founders": [
         {
           "name": "Joachim Katchinoff",
@@ -2108,7 +2108,7 @@
             "url": "https://jobs.ashbyhq.com/crewcarbon"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-13",
         "source": "https://jobs.ashbyhq.com/crewcarbon"
       }
     },
@@ -9017,15 +9017,10 @@
       "careers": {
         "url": "https://www.artie.com/careers",
         "platform": "company",
-        "open_roles": 5,
-        "mba_friendly": true,
-        "fit_roles": [
-          {
-            "title": "Founding Customer Success Manager",
-            "url": "https://www.artie.com/careers"
-          }
-        ],
-        "as_of": "2026-12-01",
+        "open_roles": 4,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-13",
         "source": "https://www.artie.com/careers"
       },
       "sources": [
@@ -9037,7 +9032,7 @@
       "notes": "Careers page: 5 roles, all San Francisco on-site.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-13"
     },
     {
       "id": "depthfirst",
@@ -9484,10 +9479,10 @@
       "careers": {
         "url": "https://www.arcade.dev/careers",
         "platform": "company",
-        "open_roles": null,
-        "mba_friendly": null,
+        "open_roles": 5,
+        "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-13",
         "source": "https://www.arcade.dev/careers"
       },
       "sources": [
@@ -9499,7 +9494,7 @@
       "notes": "Total raised $72M including 2025 seed per source.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-13"
     },
     {
       "id": "general-compute",
@@ -12402,7 +12397,7 @@
             "url": "https://jobs.ashbyhq.com/arceus/86daeff9-a0cb-4d34-90dc-dcc1aae82699"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-13",
         "source": "https://jobs.ashbyhq.com/arceus"
       },
       "sources": [
@@ -12416,7 +12411,7 @@
       "notes": "Stage not labelled by the company post, SiliconANGLE or Artificial Lawyer (one aggregator tags it seed); recorded as Undisclosed. Total raised = this $17M round per Dealroom note. SiliconANGLE confirms San Francisco headquarters. Launched in 2026.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-13"
     },
     {
       "id": "longeye",
@@ -15201,7 +15196,7 @@
         "open_roles": 5,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-13",
         "source": "https://archiboost.ai/careers"
       },
       "sources": [
@@ -15213,7 +15208,7 @@
       "notes": "Round described as pre-seed and seed combined; stage recorded as Seed.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-13"
     },
     {
       "id": "xbuild",
@@ -15580,7 +15575,7 @@
             "url": "https://www.heyaristotle.com/careers"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-13",
         "source": "https://www.heyaristotle.com/careers"
       },
       "sources": [
@@ -15591,7 +15586,7 @@
       "notes": "Careers page lists 4 full-time roles plus 4 Summer 2027 internships in San Francisco (generalist and PM interns). Sector set to Other (consumer edtech).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-13"
     },
     {
       "id": "doss",
@@ -17022,6 +17017,453 @@
         "https://jobs.ashbyhq.com/Curium%20AI"
       ],
       "notes": "HQ San Francisco per the Business Wire dateline. Seed co-investors: Nexus Venture Partners and Vicus Ventures. Company about page says it was founded in 2025. Total raised not separately sourced."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "id": "bevado",
+      "name": "Bevado",
+      "homepage": "https://www.bevado.com",
+      "value_prop": "AI platform that runs leasing, maintenance and resident conversations for property managers across voice, text, email and chat.",
+      "sector": "PropTech & Construction",
+      "city": "NYC",
+      "city_detail": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 10000000,
+        "date": "2026-11-16",
+        "lead": "RET Ventures",
+        "source": "https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Ruchir Baronia",
+          "title": "Founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://alleywatch.com/2026/12/bevado-ai-property-management-resident-experience-ai-multifamily-leasing-automation-ruchir-baronia/"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Book a demo form",
+        "value": null,
+        "url": "https://www.bevado.com",
+        "source": "https://www.bevado.com",
+        "as_of": "2026-12-13"
+      },
+      "careers": {
+        "url": "https://www.bevado.com/careers",
+        "platform": "company",
+        "open_roles": 17,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Field & Demand Generation Manager",
+            "url": "https://www.bevado.com/careers"
+          },
+          {
+            "title": "Head of Content",
+            "url": "https://www.bevado.com/careers"
+          }
+        ],
+        "as_of": "2026-12-13",
+        "source": "https://www.bevado.com/careers"
+      },
+      "sources": [
+        "https://www.bevado.com",
+        "https://www.bevado.com/careers",
+        "https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation",
+        "https://alleywatch.com/2026/12/bevado-ai-property-management-resident-experience-ai-multifamily-leasing-automation-ruchir-baronia/",
+        "https://commercialobserver.com/2026/11/ai-platform-bevado-seed-round/"
+      ],
+      "notes": "Seed announced 2026-11-16 (Business Wire, New York dateline); AlleyWatch ran a founder Q&A on 2026-12-09. Careers page lists 17 cards but several are duplicate postings of the same title (AE Mid-Market x5, AE SMB x5, SDR x4), counted as listed. Founded year and headcount not found."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "id": "world-mechanics",
+      "name": "World Mechanics",
+      "homepage": "https://www.worldmechanics.ai",
+      "value_prop": "Research lab building interpretability tools that show what physical-world AI models, such as those behind robots and video systems, learn.",
+      "sector": "AI Infrastructure",
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2026,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "last_round": {
+        "stage": "Pre-seed",
+        "amount_usd": 30000000,
+        "date": "2026-12-09",
+        "lead": "Andreessen Horowitz",
+        "source": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots"
+      },
+      "total_raised_usd": 30000000,
+      "founders": [
+        {
+          "name": "Sonia Joseph",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots"
+        },
+        {
+          "name": "Constantin Venhoff",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots"
+        },
+        {
+          "name": "Ananya Kachru",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://pulse2.com/world-mechanics-raises-30-million-pre-seed-funding-led-by-andreessen-horowitz-to-advance-physical-ai-interpretability/"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Contact email",
+        "value": "contact@worldmechanics.ai",
+        "url": "https://www.worldmechanics.ai",
+        "source": "https://www.worldmechanics.ai",
+        "as_of": "2026-12-13"
+      },
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-13",
+        "source": "https://www.worldmechanics.ai"
+      },
+      "sources": [
+        "https://www.worldmechanics.ai",
+        "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots",
+        "https://pulse2.com/world-mechanics-raises-30-million-pre-seed-funding-led-by-andreessen-horowitz-to-advance-physical-ai-interpretability/",
+        "https://www.citybiz.co/article/945482/world-mechanics-launches-with-30m-pre-seed-round-led-by-a16z-to-advance-physical-ai-interpretability/"
+      ],
+      "notes": "Public benefit corporation, founded 2026; San Francisco office with a Montreal office planned for 2027 (Pulse 2). Round is described as the company's pre-seed, so total raised is set to $30M. Homepage has no careers page (404 on /careers)."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "id": "calyx",
+      "name": "Calyx",
+      "homepage": "https://www.calyxtechs.com",
+      "value_prop": "AI cameras, gas sensors and forecasting software that give poultry integrators a 10-day view of flock weight and harvest readiness.",
+      "sector": "Vertical SaaS",
+      "city": "SF Bay Area",
+      "city_detail": "Berkeley",
+      "founded": null,
+      "headcount": {
+        "value": 50,
+        "min": null,
+        "max": null,
+        "estimate": true,
+        "as_of": "2026-12-01",
+        "source": "https://agfundernews.com/calyx-raises-10m-to-give-poultry-integrators-an-ai-view-of-the-whole-flock",
+        "note": "AgFunderNews: team of more than 50 people split between Berkeley and Taipei"
+      },
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 10000000,
+        "date": "2026-12-01",
+        "lead": "WI Harper Group and PIDC (co-leads)",
+        "source": "https://agfundernews.com/calyx-raises-10m-to-give-poultry-integrators-an-ai-view-of-the-whole-flock"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Ray Chiu",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://agfundernews.com/calyx-raises-10m-to-give-poultry-integrators-an-ai-view-of-the-whole-flock"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-13",
+        "source": "https://www.calyxtechs.com"
+      },
+      "sources": [
+        "https://www.calyxtechs.com",
+        "https://agfundernews.com/calyx-raises-10m-to-give-poultry-integrators-an-ai-view-of-the-whole-flock",
+        "https://www.finsmes.com/2026/12/calyx-raises-10m-in-series-b-funding.html",
+        "https://vcnewsdaily.com/calyx/venture-capital-funding/scgfrqdmrp"
+      ],
+      "notes": "Berkeley HQ per AgFunderNews and FinSMEs; UC Berkeley / Lawrence Berkeley National Lab spinout with an engineering center in Taipei. Series B date is the AgFunderNews publication date (2026-12-01). Founded year not found. No careers page or contact channel found on the homepage."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "id": "kaon",
+      "name": "Kaon",
+      "homepage": "https://kaon.bio",
+      "value_prop": "Brain technology company building AI models of brain activity and neural interfaces to restore speech and treat neurological conditions.",
+      "sector": "Health & Bio",
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "last_round": {
+        "stage": "Undisclosed",
+        "amount_usd": 265000000,
+        "date": "2026-12-09",
+        "lead": "Andreessen Horowitz and UC Investments",
+        "source": "https://www.businesswire.com/news/home/20261209592296/en/Kaon-Emerges-From-Stealth-With-%24265-Million-to-Decipher-the-Brains-Neural-Code"
+      },
+      "total_raised_usd": 265000000,
+      "founders": [
+        {
+          "name": "Eddie Chang",
+          "title": "Co-founder (UCSF neurosurgeon)",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.businesswire.com/news/home/20261209592296/en/Kaon-Emerges-From-Stealth-With-%24265-Million-to-Decipher-the-Brains-Neural-Code"
+        },
+        {
+          "name": "Peng Cong",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.businesswire.com/news/home/20261209592296/en/Kaon-Emerges-From-Stealth-With-%24265-Million-to-Decipher-the-Brains-Neural-Code"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Press email",
+        "value": "press@kaon.bio",
+        "url": "https://www.businesswire.com/news/home/20261209592296/en/Kaon-Emerges-From-Stealth-With-%24265-Million-to-Decipher-the-Brains-Neural-Code",
+        "source": "https://www.businesswire.com/news/home/20261209592296/en/Kaon-Emerges-From-Stealth-With-%24265-Million-to-Decipher-the-Brains-Neural-Code",
+        "as_of": "2026-12-13"
+      },
+      "careers": {
+        "url": "https://job-boards.greenhouse.io/echo",
+        "platform": "greenhouse",
+        "open_roles": 32,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-13",
+        "source": "https://job-boards.greenhouse.io/echo"
+      },
+      "sources": [
+        "https://kaon.bio",
+        "https://kaon.bio/careers",
+        "https://job-boards.greenhouse.io/echo",
+        "https://www.businesswire.com/news/home/20261209592296/en/Kaon-Emerges-From-Stealth-With-%24265-Million-to-Decipher-the-Brains-Neural-Code",
+        "https://innovation.ucsf.edu/media/news/kaon-emerges-stealth-265-million-decipher-brains-neural-code",
+        "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/"
+      ],
+      "notes": "Emerged from stealth 2026-12-09 with $265M raised to date (a16z and UC Investments lead; the company did not split it by round, so the stage is Undisclosed). Clinical studies expected in 2027. Careers board lives under the Greenhouse slug 'echo' but is branded Kaon and linked from kaon.bio/careers; 32 roles counted, excluding the General Application entry."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "id": "epana",
+      "name": "Epana",
+      "homepage": "https://www.epana.bio",
+      "value_prop": "AI-driven immune-profiling platform to find the cells behind each autoimmune disease and develop precision medicines aimed at durable remission.",
+      "sector": "Health & Bio",
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "last_round": {
+        "stage": "Undisclosed",
+        "amount_usd": 118000000,
+        "date": "2026-12-08",
+        "lead": "Dimension Capital, Perceptive Advisors and Hummingbird Ventures",
+        "source": "https://www.biospace.com/press-releases/epana-launches-with-118-million-to-advance-precision-medicines-for-autoimmune-and-chronic-inflammatory-diseases"
+      },
+      "total_raised_usd": 118000000,
+      "founders": [
+        {
+          "name": "Danny Wells",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.biospace.com/press-releases/epana-launches-with-118-million-to-advance-precision-medicines-for-autoimmune-and-chronic-inflammatory-diseases"
+        },
+        {
+          "name": "Marko Spasic",
+          "title": "Co-founder & CBO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.biospace.com/press-releases/epana-launches-with-118-million-to-advance-precision-medicines-for-autoimmune-and-chronic-inflammatory-diseases"
+        },
+        {
+          "name": "Ricardo Grieshaber-Bouyer",
+          "title": "Co-founder & CMO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.biospace.com/press-releases/epana-launches-with-118-million-to-advance-precision-medicines-for-autoimmune-and-chronic-inflammatory-diseases"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-13",
+        "source": "https://www.epana.bio"
+      },
+      "sources": [
+        "https://www.epana.bio",
+        "https://www.biospace.com/press-releases/epana-launches-with-118-million-to-advance-precision-medicines-for-autoimmune-and-chronic-inflammatory-diseases",
+        "https://www.fiercebiotech.com/biotech/lilly-backed-autoimmune-biotech-epana-launches-118m"
+      ],
+      "notes": "Emerged from stealth 2026-12-08 with $118M in capital (Business Wire, San Francisco dateline); the round stage was not named, so it is Undisclosed. Founded year and headcount not found. No careers page found (/careers returns 404)."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-13",
+      "last_verified": "2026-12-13",
+      "id": "valkai",
+      "name": "Valkai",
+      "homepage": "https://www.valkai.com",
+      "value_prop": "Agent systems that speed clinical, regulatory, safety and quality work for pharma, biotech and medical device companies.",
+      "sector": "AI Applications",
+      "city": "NYC",
+      "city_detail": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "last_round": {
+        "stage": "Undisclosed",
+        "amount_usd": 250000000,
+        "date": "2026-12-09",
+        "lead": "Sequoia Capital, Index Ventures and Andreessen Horowitz",
+        "source": "https://www.businesswire.com/news/home/20261209338025/en/Valkai-Raises-%24250M-to-Accelerate-Development-in-Life-Sciences-With-Agent-Systems"
+      },
+      "total_raised_usd": 250000000,
+      "founders": [
+        {
+          "name": "Vignesh Rajendran",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.businesswire.com/news/home/20261209338025/en/Valkai-Raises-%24250M-to-Accelerate-Development-in-Life-Sciences-With-Agent-Systems"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Request a demo form",
+        "value": null,
+        "url": "https://www.valkai.com",
+        "source": "https://www.valkai.com",
+        "as_of": "2026-12-13"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/valkai",
+        "platform": "ashby",
+        "open_roles": 17,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "AI Strategy",
+            "url": "https://jobs.ashbyhq.com/valkai"
+          },
+          {
+            "title": "General Manager, Medical Devices",
+            "url": "https://jobs.ashbyhq.com/valkai"
+          },
+          {
+            "title": "Product Marketing Manager",
+            "url": "https://jobs.ashbyhq.com/valkai"
+          }
+        ],
+        "as_of": "2026-12-13",
+        "source": "https://jobs.ashbyhq.com/valkai"
+      },
+      "sources": [
+        "https://www.valkai.com",
+        "https://www.valkai.com/blog/valkai-launches-with-more-than-250-million",
+        "https://www.businesswire.com/news/home/20261209338025/en/Valkai-Raises-%24250M-to-Accelerate-Development-in-Life-Sciences-With-Agent-Systems",
+        "https://www.msn.com/en-us/money/general/sequoia-backed-ai-life-sciences-startup-valkai-raises-250-million/ar-AA2jdspW",
+        "https://jobs.ashbyhq.com/valkai"
+      ],
+      "notes": "Launched 2026-12-07 (company blog) with 'more than $250 million' raised across rounds; stage not named, so Undisclosed. New York HQ per the Business Wire dateline and Reuters. Reuters cites an unnamed source for a $1.5B valuation, not used here. The Ashby board lists 17 roles (the company careers page says 15); the Ashby count is used and includes a duplicate General Manager posting."
     }
   ]
 }

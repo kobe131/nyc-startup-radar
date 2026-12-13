@@ -2,6 +2,18 @@
 
 Newest first. One line per added, updated, or retired company.
 
+## 2026-12-13
+
+- Added Bevado (NYC, Seed, $10M led by RET Ventures, https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation)
+- Added Valkai (NYC, stage undisclosed, $250M+ led by Sequoia, Index and a16z, https://www.businesswire.com/news/home/20261209338025/en/Valkai-Raises-%24250M-to-Accelerate-Development-in-Life-Sciences-With-Agent-Systems)
+- Added World Mechanics (SF Bay Area, Pre-seed, $30M led by Andreessen Horowitz, https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-to-peer-inside-the-ai-that-powers-robots)
+- Added Calyx (SF Bay Area, Series B, $10M co-led by WI Harper Group and PIDC, https://agfundernews.com/calyx-raises-10m-to-give-poultry-integrators-an-ai-view-of-the-whole-flock)
+- Added Kaon (SF Bay Area, stage undisclosed, $265M to date led by a16z and UC Investments, https://www.businesswire.com/news/home/20261209592296/en/Kaon-Emerges-From-Stealth-With-%24265-Million-to-Decipher-the-Brains-Neural-Code)
+- Added Epana (SF Bay Area, stage undisclosed, $118M led by Dimension Capital, Perceptive Advisors and Hummingbird Ventures, https://www.biospace.com/press-releases/epana-launches-with-118-million-to-advance-precision-medicines-for-autoimmune-and-chronic-inflammatory-diseases)
+- Updated open roles: Brellium 6 → 4 (Senior PM role gone, Founding Enterprise AE added to fit roles), CapeZero n/a → 0 (Workable board empty), Arcade n/a → 5, Artie 5 → 4 (Founding CSM role gone, no longer flagged MBA-friendly); sources: company careers pages and Ashby/Workable boards, 2026-12-13
+- Re-verified homepages, careers boards and open-role counts for Crew Carbon, Cara, Arceus, Archiboost, Aristotle (no changes beyond the date) and Cadence (careers list did not render, so the 2026-12-01 count of 11 was left)
+- Skipped Mecka (Toronto and NYC team), Perimeter Compute (sources conflict on Boise vs. New York HQ), Brain Co. (HQ city only from an aggregator dateline), ZaiNar (homepage and careers not fetchable to verify), Exa and Rogo (Series D/E, too late-stage), Sonera (Santa Rosa, outside the Bay Area list)
+
 ## 2026-12-11
 
 - Added Zo Computer (NYC, Series A, $20M led by Decibel and Lightspeed, https://www.zo.computer/blog/series-a)
