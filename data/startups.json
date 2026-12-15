@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "companies": [
     {
       "id": "257",
@@ -1596,7 +1596,7 @@
       "notes": "Stage is undisclosed; the $12M is described as total funding. Repeat founders who sold Nativ to Built. Seven-figure ARR within six months. Overlaps with fintech. | No careers page on company site (404). Third-party tracker lists 3 engineering/implementation roles, not an official board.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-15",
       "founders": [
         {
           "name": "Jeff Saul",
@@ -1664,7 +1664,7 @@
       "notes": "Press release dateline New York; Dealroom lists HQ New York City. ARR grew 4x in five months since seed (company claim). | Most roles are Tel Aviv; business roles are senior and US-remote, no NYC office role or internship listed.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-15",
       "founders": [
         {
           "name": "Alex Zilberman",
@@ -1702,7 +1702,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/chamelio",
         "platform": "ashby",
-        "open_roles": 16,
+        "open_roles": 13,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -1714,7 +1714,7 @@
             "url": "https://jobs.ashbyhq.com/chamelio/79d90587-a1d5-4380-88cb-c2b3d51a172f"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-15",
         "source": "https://jobs.ashbyhq.com/chamelio"
       }
     },
@@ -1762,7 +1762,7 @@
       "notes": "HQ caveat: LinkedIn says New York and VC News Daily says Brooklyn, but Fortune calls it Delaware-based (incorporation). Confirm NYC HQ before relying on it. Valued at $130M post-money. | Board mostly senior/remote roles.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-15",
       "founders": [
         {
           "name": "Haonan Li",
@@ -1800,7 +1800,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/codex",
         "platform": "ashby",
-        "open_roles": 6,
+        "open_roles": 7,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -1812,7 +1812,7 @@
             "url": "https://jobs.ashbyhq.com/codex"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-15",
         "source": "https://jobs.ashbyhq.com/codex"
       }
     },
@@ -1852,7 +1852,7 @@
       "notes": "Round is a $12.5M extension bringing total Series A to $22.5M; total raised not stated. | Careers page loaded but roles not readable. Note jobs.ashbyhq.com/confido belongs to a different company (Confido CPG).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-15",
       "founders": [
         {
           "name": "Chetan Reddy",
@@ -1931,7 +1931,7 @@
       "notes": "HQ is Brooklyn per Tracxn snippet. | No Coral (startcoral.com) careers page found; Samir's founder status inferred from CEO title.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-15",
       "founders": [
         {
           "name": "Samir Pendse",
@@ -8870,7 +8870,7 @@
       "notes": "HQ San Francisco per press release dateline; LinkedIn notes offices in Bengaluru and San Mateo. No careers page found at standard paths.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-15"
     },
     {
       "id": "feldera",
@@ -10155,9 +10155,9 @@
       "last_round": {
         "stage": "Series A",
         "amount_usd": 15500000,
-        "date": "2026-10-02",
+        "date": "2025-11-19",
         "lead": "Felicis",
-        "source": "https://vctavern.com/automat-ai-raises-15-5-million-series-a-led-by-felicis-to-scale-enterprise-ai-agents/"
+        "source": "https://www.axios.com/pro/enterprise-software-deals/2025/11/19/automat-15-million-enterprise-workflows"
       },
       "total_raised_usd": 19250000,
       "founders": [
@@ -10184,19 +10184,21 @@
         "open_roles": 5,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-15",
         "source": "https://www.ycombinator.com/companies/automat/jobs"
       },
       "sources": [
         "https://www.runautomat.com",
+        "https://www.axios.com/pro/enterprise-software-deals/2025/11/19/automat-15-million-enterprise-workflows",
+        "https://www.felicis.com/blog/automat-reinventing-automation-for-ease-reliability-and-adaptability",
         "https://vctavern.com/automat-ai-raises-15-5-million-series-a-led-by-felicis-to-scale-enterprise-ai-agents/",
         "https://www.ycombinator.com/companies/automat",
         "https://www.ycombinator.com/companies/automat/jobs"
       ],
-      "notes": "VC Tavern (Oct 2, 2026) calls Automat a San Francisco-based developer; Y Combinator, Khosla, Initialized participated. Listed as a Y Combinator company. Open roles are engineering and sales only. No headcount source found.",
+      "notes": "Round date corrected from 2026-10-02 to 2025-11-19: Axios Pro, Felicis and the founder's LinkedIn post announced the $15.5M Series A on Nov 19, 2025 (VC Tavern's Oct 2026 article is a later write-up). VC Tavern calls Automat a San Francisco-based developer; Y Combinator, Khosla, Initialized participated. Listed as a Y Combinator company. Open roles are engineering and sales only. No headcount source found.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-15"
     },
     {
       "id": "nova-intelligence",
@@ -12260,7 +12262,7 @@
       "notes": "Seed led by Variant, with PayPal Ventures also named as a lead by one outlet. No careers page found on atum.xyz (a Lever board named atum could not be confirmed as the same company).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-15"
     },
     {
       "id": "ground",
@@ -14188,13 +14190,13 @@
       ],
       "contact": null,
       "careers": {
-        "url": null,
-        "platform": "none",
+        "url": "https://www.aureliussystems.com/careers",
+        "platform": "company",
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": null
+        "as_of": "2026-12-15",
+        "source": "https://www.aureliussystems.com/careers"
       },
       "sources": [
         "https://www.aureliussystems.com/",
@@ -14204,7 +14206,7 @@
       "notes": null,
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-15"
     },
     {
       "id": "samara-aerospace",
@@ -14995,7 +14997,7 @@
       "notes": "Largest raise in this batch ($210M total); headcount shown is engineers only.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-15"
     },
     {
       "id": "pulley-permitting",
@@ -17464,6 +17466,328 @@
         "https://jobs.ashbyhq.com/valkai"
       ],
       "notes": "Launched 2026-12-07 (company blog) with 'more than $250 million' raised across rounds; stage not named, so Undisclosed. New York HQ per the Business Wire dateline and Reuters. Reuters cites an unnamed source for a $1.5B valuation, not used here. The Ashby board lists 17 roles (the company careers page says 15); the Ashby count is used and includes a duplicate General Manager posting."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "delightful-ai",
+      "name": "Delightful AI",
+      "homepage": "https://delightfullabs.ai",
+      "value_prop": "Turns unpublished scientific and clinical records into simulated labs and clinics that train and test AI models for frontier labs.",
+      "sector": "AI Infrastructure",
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2026,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 12500000,
+        "date": "2026-12-11",
+        "lead": "Nava Ventures",
+        "source": "https://delightfullabs.ai/blog/delightful-ai-emerges"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Harshel Bahl",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://delightfullabs.ai/blog/delightful-ai-emerges"
+        },
+        {
+          "name": "Jorge Campos",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://delightfullabs.ai/blog/delightful-ai-emerges"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Contact form",
+        "value": null,
+        "url": "https://delightfullabs.ai/contact",
+        "source": "https://delightfullabs.ai/contact",
+        "as_of": "2026-12-15"
+      },
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-15",
+        "source": "https://delightfullabs.ai/"
+      },
+      "sources": [
+        "https://delightfullabs.ai",
+        "https://delightfullabs.ai/blog/delightful-ai-emerges",
+        "https://dealroom.co/news/181156-delightful-ai-lands-12-5m-seed-to-build-simulated-labs-and-clinics/",
+        "https://techstartups.com/2026/12/11/delightful-ai-emerges-from-stealth-with-12-5m-to-turn-failed-scientific-experiments-into-ai-training-data/"
+      ],
+      "notes": "Emerged from stealth Dec 11, 2026; company release datelined San Francisco, founded Aug 2026. Seed from Nava Ventures, a16z speedrun, Monta Vista Capital, Juniper Ventures, Innospark Ventures and 20+ angels; Nava named as lead by third-party coverage (FinSMEs/Dealroom), not by the release. No careers page or job board found (the site recruits an expert network of scientists and clinicians, not employees). No headcount source."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "hercules",
+      "name": "Hercules",
+      "homepage": "https://hercules.app",
+      "value_prop": "AI app builder for existing businesses that generates custom CRMs, ERPs and internal software on its own hosting and payments stack.",
+      "sector": "AI Applications",
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2025,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 41000000,
+        "date": "2026-12-09",
+        "lead": "General Catalyst",
+        "source": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+      },
+      "total_raised_usd": 46000000,
+      "founders": [
+        {
+          "name": "Brendan Falk",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/brendanfalk/",
+          "x": null,
+          "website": null,
+          "source": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+        },
+        {
+          "name": "Grant Gurvis",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Company email",
+        "value": "hello@hercules.app",
+        "url": "mailto:hello@hercules.app",
+        "source": "https://hercules.app/about",
+        "as_of": "2026-12-15"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/hercules",
+        "platform": "ashby",
+        "open_roles": 33,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Head of Sales (Technical)",
+            "url": "https://jobs.ashbyhq.com/hercules"
+          },
+          {
+            "title": "Creator Partnerships Lead",
+            "url": "https://jobs.ashbyhq.com/hercules"
+          },
+          {
+            "title": "AI-native Growth Hacker",
+            "url": "https://jobs.ashbyhq.com/hercules"
+          }
+        ],
+        "as_of": "2026-12-15",
+        "source": "https://jobs.ashbyhq.com/hercules"
+      },
+      "sources": [
+        "https://hercules.app",
+        "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+        "https://www.citybiz.co/article/945977/hercules-raises-41m-series-a-to-expand-ai-powered-management-of-enterprise-software/",
+        "https://hercules.app/careers",
+        "https://jobs.ashbyhq.com/hercules"
+      ],
+      "notes": "TechCrunch calls Hercules San Francisco-based. Series A $41M led by General Catalyst with a16z, which also invested $5M in an undisclosed 2025 seed; $46M total per the CEO. Ashby board lists 33 roles (company careers page lists a similar set), most San Francisco on-site or hybrid. No headcount source found."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "obin",
+      "name": "Obin",
+      "homepage": "https://www.obin.ai",
+      "value_prop": "Agentic AI platform that deploys governed AI agents for complex workflows at insurers, asset managers and other financial institutions.",
+      "sector": "AI Applications",
+      "city": "NYC",
+      "city_detail": null,
+      "founded": 2024,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 35000000,
+        "date": "2026-12-08",
+        "lead": "Peak XV Partners",
+        "source": "https://www.businesswire.com/news/home/20261208931832/en/Obin-Raises-%2435-Million-to-Scale-Agentic-Transformation-Across-Financial-Services"
+      },
+      "total_raised_usd": 35000000,
+      "founders": [
+        {
+          "name": "Apoorv Saxena",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.businesswire.com/news/home/20261208931832/en/Obin-Raises-%2435-Million-to-Scale-Agentic-Transformation-Across-Financial-Services"
+        },
+        {
+          "name": "Lak Lakshmanan",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-8-2026/"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://jobs.gem.com/obin-ai",
+        "platform": "other",
+        "open_roles": 23,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "AI Strategist, Transformation",
+            "url": "https://jobs.gem.com/obin-ai/am9icG9zdDqjmIA_9CYxCkTuj904JSuO"
+          },
+          {
+            "title": "Product Marketing Manager",
+            "url": "https://jobs.gem.com/obin-ai/am9icG9zdDouqrYT3SdZod9lp-JO08RK"
+          },
+          {
+            "title": "Technical Project Manager",
+            "url": "https://jobs.gem.com/obin-ai/am9icG9zdDpP1FBQuSi3mIFEm_9M4lbh"
+          }
+        ],
+        "as_of": "2026-12-15",
+        "source": "https://jobs.gem.com/obin-ai"
+      },
+      "sources": [
+        "https://www.obin.ai",
+        "https://www.businesswire.com/news/home/20261208931832/en/Obin-Raises-%2435-Million-to-Scale-Agentic-Transformation-Across-Financial-Services",
+        "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-8-2026/",
+        "https://www.obin.ai/careers",
+        "https://jobs.gem.com/obin-ai"
+      ],
+      "notes": "Business Wire dateline New York; AlleyWatch lists it as an NYC round. $35M is 'Series A and prior funding' per the release, so the Series A alone is smaller (not disclosed); total raised is $35M per AlleyWatch. Gem board lists 23 roles (company careers page groups them slightly differently). No contact channel or headcount source found."
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-15",
+      "last_verified": "2026-12-15",
+      "id": "agentphone",
+      "name": "AgentPhone",
+      "homepage": "https://agentphone.ai",
+      "value_prop": "API that gives AI agents their own phone numbers for voice calls, SMS, RCS, WhatsApp and iMessage through one webhook.",
+      "sector": "Developer Tools",
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": null,
+      "headcount": {
+        "value": 2,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-09",
+        "source": "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/",
+        "note": "SiliconANGLE describes a two-man team (brothers Manav and Meet Modi) hiring its first engineers"
+      },
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 4500000,
+        "date": "2026-12-09",
+        "lead": null,
+        "source": "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Manav Modi",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/"
+        },
+        {
+          "name": "Meet Modi",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Founders email",
+        "value": "founders@agentphone.ai",
+        "url": "mailto:founders@agentphone.ai",
+        "source": "https://www.agentphone.to/contact",
+        "as_of": "2026-12-15"
+      },
+      "careers": {
+        "url": "https://agentphone.ai/careers",
+        "platform": "yc",
+        "open_roles": 4,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Founding GTM Engineer",
+            "url": "https://agentphone.ai/careers"
+          }
+        ],
+        "as_of": "2026-12-15",
+        "source": "https://agentphone.ai/careers"
+      },
+      "sources": [
+        "https://agentphone.ai",
+        "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/",
+        "https://agentphone.ai/careers",
+        "https://www.agentphone.to/contact"
+      ],
+      "notes": "SiliconANGLE calls AgentPhone San Francisco-based. Seed participants: Robinhood Ventures, Y Combinator, Swift Ventures, Pioneer Fund, Rebel Fund; no lead named. Seven-figure annual revenue run rate per the company (SiliconANGLE). Careers page lists four founding roles applied through Work at a Startup."
     }
   ]
 }

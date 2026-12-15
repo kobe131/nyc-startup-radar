@@ -2,6 +2,17 @@
 
 Newest first. One line per added, updated, or retired company.
 
+## 2026-12-15
+
+- Added Delightful AI (SF Bay Area, Seed, $12.5M led by Nava Ventures, https://delightfullabs.ai/blog/delightful-ai-emerges)
+- Added Hercules (SF Bay Area, Series A, $41M led by General Catalyst, https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/)
+- Added Obin (NYC, Series A, $35M led by Peak XV Partners incl. prior funding, https://www.businesswire.com/news/home/20261208931832/en/Obin-Raises-%2435-Million-to-Scale-Agentic-Transformation-Across-Financial-Services)
+- Added AgentPhone (SF Bay Area, Seed, $4.5M, no lead named, https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/)
+- Updated Automat round date 2026-10-02 → 2025-11-19 (Series A $15.5M was announced Nov 19, 2025 per Axios Pro and Felicis; the Oct 2026 VC Tavern article was a later write-up)
+- Updated open roles: Chamelio 16 → 13, Codex 6 → 7 (Ashby boards, 2026-12-15); Aurelius Systems careers page added (no roles listed, count left n/a)
+- Re-verified homepages, careers pages and open-role counts for CarbonAI, Confido Health (board shows one role only, count left n/a), Coral, Atum, Augment (board JS-rendered, count left n/a), Autoheal and Automat (no other changes beyond the date)
+- Skipped Inco AI (Palo Alto and Brooklyn both named as HQ on its careers page), Ora (TechCrunch says San Francisco but its Ashby roles are Tel Aviv), Ascertain (homepage not verifiable), Formal, Kara, Zoomlogi, Touchmark, ZaiNar (HQ not confirmed from a fetched source), Rogo and Exa (too late-stage), ClickHouse (Series E)
+
 ## 2026-12-13
 
 - Added Bevado (NYC, Seed, $10M led by RET Ventures, https://www.businesswire.com/news/home/20261116477086/en/Bevado-Raises-%2410-Million-Seed-to-Build-AI-Agents-That-Remember-Every-Resident-and-Learn-From-Every-Conversation)
