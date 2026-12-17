@@ -2,6 +2,20 @@
 
 Newest first. One line per added, updated, or retired company.
 
+## 2026-12-17
+
+- Added Launchpoint (NYC, Series A, $45M co-led by Goodwater Capital and GV, https://www.businesswire.com/news/home/20261216569926/en/Launchpoint-Announces-%2445M-in-Series-A-Funding-Co-Led-by-Goodwater-and-GV)
+- Added Polyphron (NYC, Series A, $82M led by Oak HC/FT, https://www.polyphron.com/news-and-updates/polyphrons-82m-series-a)
+- Added Converge (NYC, Series B, $25M with QBE Ventures and Forgepoint Capital, no lead named, https://www.convergeins.com/blog/converge-raises-25-million-series-b-on-path-to-become-industrys-leading-profitable-cyber-insurtech)
+- Added Ajax (NYC, stage undisclosed, $13M led by Fika Ventures, https://joinajax.com/raise)
+- Added NetBox Labs (NYC, Series C, $85M led by Lead Edge Capital, https://netboxlabs.com/news/netbox-labs-85-million-series-c-funding/)
+- Added Neion Bio (NYC, stage undisclosed, $25M led by Addition, https://www.globenewswire.com/news-release/2026/12/11/3419865/0/en/neion-bio-raises-25-million-to-expand-into-innovative-biologics-development.html)
+- Added Tera AI (SF Bay Area, Series A, $16M led by Tamarack and King River, https://www.unite.ai/tera-ai-raises-16m-series-a-at-96m-valuation-to-expand-navigation-ai/)
+- Added Freight Company (SF Bay Area, Seed, $20M led by Eclipse, https://www.thetrucker.com/trucking-news/business/freight-company-launches-to-allow-shippers-to-expand-their-carrier-networks)
+- Updated careers: Dandelion Health open roles 2 → 0 (Ashby board empty); Chariot Defense careers n/a → Greenhouse board with 12 roles (none MBA-fit); BreezeBio careers n/a → Lever board with 1 role (part-time lab technician); Cubby open-role count 8 → n/a (board only partly rendered; fit roles refreshed from the visible list), all 2026-12-17
+- Re-verified homepages, careers boards and open-role counts for Cowboy, Daptic (16 roles), Daytona (careers list partly rendered, count left n/a), BackOps (board not rendered, count left n/a), Beltic (2 roles) and Cactus (1 role) (no changes beyond the date)
+- Skipped Aktoria Robotics (SF HQ only from an aggregator, operations in Noida), ScaleDown (NYC HQ not confirmed by a fetched source), Starlight and Freckle (no HQ source fetched), Manifest (HQ not checked), Purpose (San Francisco and New York), Ramp (too late-stage), Cyera (Series H)
+
 ## 2026-12-15
 
 - Added Delightful AI (SF Bay Area, Seed, $12.5M led by Nava Ventures, https://delightfullabs.ai/blog/delightful-ai-emerges)

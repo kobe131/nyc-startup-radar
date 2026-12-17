@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-17",
   "companies": [
     {
       "id": "257",
@@ -2005,7 +2005,7 @@
       "notes": "Exact announcement day not confirmed (Nov 2026); investors include Nebular, Compound, Semantic Ventures, Anagram; crypto-adjacent agent use cases. | No careers page found on cowboy.inc. Note cowboy.com is an unrelated company.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-17",
       "founders": [
         {
           "name": "Chad DePue",
@@ -2023,7 +2023,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-17",
         "source": "https://cowboy.inc"
       }
     },
@@ -2154,7 +2154,7 @@
       "notes": "Founding year: the CEO told AlleyWatch 2022, while LinkedIn says 2021. Headcount roughly doubled YoY.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-17",
       "founders": [
         {
           "name": "Matt Engfer",
@@ -2177,23 +2177,23 @@
       "careers": {
         "url": "https://www.cubbystorage.com/careers",
         "platform": "company",
-        "open_roles": 8,
+        "open_roles": null,
         "mba_friendly": true,
         "fit_roles": [
           {
-            "title": "Associate Product Manager (NYC)",
-            "url": "https://wellfound.com/recruit/jobs/5137717"
+            "title": "Director, Product Marketing Manager (NYC)",
+            "url": "https://wellfound.com/recruit/jobs/5035135"
           },
           {
-            "title": "Partner Success Manager, Scale (NYC)",
+            "title": "Partner Success Manager, Scale (NYC or Salt Lake City)",
             "url": "https://wellfound.com/recruit/jobs/5035139"
           },
           {
-            "title": "Sales Development Representative (NYC)",
-            "url": "https://wellfound.com/l/2CB374"
+            "title": "VP, Finance (NYC)",
+            "url": "https://wellfound.com/jobs/4496945-vp-of-finance"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-17",
         "source": "https://www.cubbystorage.com/careers"
       }
     },
@@ -2239,7 +2239,7 @@
       "notes": "Press release dateline New York; PitchBook lists a Long Island address, so confirm NYC HQ. | Both open roles are remote.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-17",
       "founders": [
         {
           "name": "Elliott Green",
@@ -2277,15 +2277,10 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/dandelionhealth",
         "platform": "ashby",
-        "open_roles": 2,
-        "mba_friendly": true,
-        "fit_roles": [
-          {
-            "title": "Manager, Network Strategy & Operations",
-            "url": "https://jobs.ashbyhq.com/dandelionhealth/0378ca8e-d889-441d-a925-aa0bea86c532"
-          }
-        ],
-        "as_of": "2026-12-01",
+        "open_roles": 0,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-17",
         "source": "https://jobs.ashbyhq.com/dandelionhealth"
       }
     },
@@ -2325,7 +2320,7 @@
       "notes": "Press release dateline New York; company page lists New York (19 Fulton St.) and Tokyo offices. Series A amount per AlleyWatch; $22M is total raised per the press release title. | Platform is Dover. A third co-founder, Gabby Finear (COO), is named by aipressroom.com but not included.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-17",
       "founders": [
         {
           "name": "Baptiste Bouvier",
@@ -2371,7 +2366,7 @@
             "url": "https://jobs.dover.com/Daptic/eb4ab35e-61ed-4b2b-b4ea-8c67a97c3f69?rs=76643084"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-17",
         "source": "https://app.dover.com/jobs/daptic"
       }
     },
@@ -2414,7 +2409,7 @@
       "notes": "Series B at $1B valuation; also raised $24M Series A Feb 2026. Strong Series B-stage; one aggregator lists LinkedIn HQ as San Francisco, but Series A PR dateline and Tracxn/Aventure list New York. | Careers page lists engineering roles; count not verified. HQ San Francisco per LinkedIn.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-17",
       "founders": [
         {
           "name": "Ivan Burazin",
@@ -2447,7 +2442,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-17",
         "source": "https://www.daytona.io/careers"
       }
     },
@@ -8445,7 +8440,7 @@
             "url": "https://www.beltic.com/careers"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-17",
         "source": "https://www.beltic.com/careers"
       },
       "sources": [
@@ -8457,7 +8452,7 @@
       "notes": "Total raised 'about $8.8M' per source. Fraud/agent-identity angle, filed under Security.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-17"
     },
     {
       "id": "northstar-security",
@@ -10510,7 +10505,7 @@
             "url": "https://www.ycombinator.com/companies/oncactus/jobs/avQBs5C-founding-customer-success-associate"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-17",
         "source": "https://www.ycombinator.com/companies/oncactus/jobs"
       },
       "sources": [
@@ -10523,7 +10518,7 @@
       "notes": "FinSMEs (Nov 5, 2025) calls Cactus a San Francisco, CA-based company; YC job post lists San Mateo, CA. Seed led by Wellington Management and Y Combinator. Only one open role, a customer-success hire.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-17"
     },
     {
       "id": "openart",
@@ -13960,13 +13955,13 @@
       ],
       "contact": null,
       "careers": {
-        "url": null,
-        "platform": "none",
-        "open_roles": null,
-        "mba_friendly": null,
+        "url": "https://jobs.lever.co/BreezeBio",
+        "platform": "lever",
+        "open_roles": 1,
+        "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": null
+        "as_of": "2026-12-17",
+        "source": "https://jobs.lever.co/BreezeBio"
       },
       "sources": [
         "https://breezebio.com/",
@@ -13976,7 +13971,7 @@
       "notes": "Formerly GenEdit; BioPharma Dive calls it South San Francisco-based.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-17"
     },
     {
       "id": "sonothera",
@@ -14450,13 +14445,13 @@
       ],
       "contact": null,
       "careers": {
-        "url": null,
-        "platform": "none",
-        "open_roles": null,
-        "mba_friendly": null,
+        "url": "https://job-boards.greenhouse.io/chariotdefense",
+        "platform": "greenhouse",
+        "open_roles": 12,
+        "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": null
+        "as_of": "2026-12-17",
+        "source": "https://job-boards.greenhouse.io/chariotdefense"
       },
       "sources": [
         "https://www.chariotdefense.com/",
@@ -14465,7 +14460,7 @@
       "notes": null,
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-17"
     },
     {
       "id": "volantis",
@@ -14924,7 +14919,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-17",
         "source": "https://backops.ai/careers"
       },
       "sources": [
@@ -14938,7 +14933,7 @@
       "notes": "HQ San Francisco per Series B press release. Series A of $26M (Mar 2026) was led by Theory Ventures.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-17"
     },
     {
       "id": "augment",
@@ -17788,6 +17783,627 @@
         "https://www.agentphone.to/contact"
       ],
       "notes": "SiliconANGLE calls AgentPhone San Francisco-based. Seed participants: Robinhood Ventures, Y Combinator, Swift Ventures, Pioneer Fund, Rebel Fund; no lead named. Seven-figure annual revenue run rate per the company (SiliconANGLE). Careers page lists four founding roles applied through Work at a Startup."
+    },
+    {
+      "neighborhood": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "city_detail": null,
+      "notes": "New York dateline and office (36 Cooper Sq). Series A co-led by Goodwater Capital and GV with Lerer Hippeau (seed lead); company says total funding is $45M. Founder titles not stated in sources. Careers page lists 3 roles (backend engineer, BDR, customer success manager), all on-site in New York.",
+      "status": "active",
+      "added": "2026-12-17",
+      "last_verified": "2026-12-17",
+      "id": "launchpoint",
+      "name": "Launchpoint",
+      "homepage": "https://launchpointhq.com",
+      "value_prop": "AI platform that automates creator discovery, outreach, contracting, payment and evaluation so brands can run UGC and influencer campaigns at scale.",
+      "sector": "Media & Creator",
+      "city": "NYC",
+      "founded": 2025,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 45000000,
+        "date": "2026-12-16",
+        "lead": "Goodwater Capital and GV",
+        "source": "https://www.businesswire.com/news/home/20261216569926/en/Launchpoint-Announces-%2445M-in-Series-A-Funding-Co-Led-by-Goodwater-and-GV"
+      },
+      "total_raised_usd": 45000000,
+      "founders": [
+        {
+          "name": "Tristan Rhee",
+          "title": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/tristanrhee",
+          "x": null,
+          "website": null,
+          "source": "https://www.businesswire.com/news/home/20261216569926/en/Launchpoint-Announces-%2445M-in-Series-A-Funding-Co-Led-by-Goodwater-and-GV"
+        },
+        {
+          "name": "Adam Barr-Neuwirth",
+          "title": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/adambn/",
+          "x": null,
+          "website": null,
+          "source": "https://www.businesswire.com/news/home/20261216569926/en/Launchpoint-Announces-%2445M-in-Series-A-Funding-Co-Led-by-Goodwater-and-GV"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Company email",
+        "value": "hello@launchpointhq.com",
+        "url": "mailto:hello@launchpointhq.com",
+        "source": "https://launchpointhq.com",
+        "as_of": "2026-12-17"
+      },
+      "careers": {
+        "url": "https://launchpointhq.com/careers",
+        "platform": "company",
+        "open_roles": 3,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Business Development Representative",
+            "url": "https://www.launchpointhq.com/careers/business-development-representative"
+          }
+        ],
+        "as_of": "2026-12-17",
+        "source": "https://launchpointhq.com/careers"
+      },
+      "sources": [
+        "https://launchpointhq.com",
+        "https://www.businesswire.com/news/home/20261216569926/en/Launchpoint-Announces-%2445M-in-Series-A-Funding-Co-Led-by-Goodwater-and-GV",
+        "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-16-2026/",
+        "https://www.thesaasnews.com/news/launchpoint-raises-45m-series-a/",
+        "https://launchpointhq.com/careers"
+      ]
+    },
+    {
+      "neighborhood": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": {
+        "pct": 48,
+        "period": "12m",
+        "as_of": "2026-12-15",
+        "source": "https://www.convergeins.com/blog/converge-raises-25-million-series-b-on-path-to-become-industrys-leading-profitable-cyber-insurtech",
+        "note": "Company press release: headcount expanded 48% in the past year; absolute headcount not stated"
+      },
+      "city_detail": null,
+      "notes": "New York dateline (26 Broadway). Series B includes QBE Ventures and Forgepoint Capital among others; no lead named; total raised not confirmed (AlleyWatch's founder names did not match company pages, so only the CEO from the About page is listed). QBE is its capacity provider. Breezy board shows 6 distinct roles (one engineering contract role is listed under several locations); most are remote.",
+      "status": "active",
+      "added": "2026-12-17",
+      "last_verified": "2026-12-17",
+      "id": "converge",
+      "name": "Converge",
+      "homepage": "https://www.convergeins.com",
+      "value_prop": "Cyber insurance MGA that underwrites cyber risk for wholesale brokers using proprietary data, threat modeling and AI-assisted quoting.",
+      "sector": "Insurtech",
+      "city": "NYC",
+      "founded": 2021,
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 25000000,
+        "date": "2026-12-15",
+        "lead": null,
+        "source": "https://www.convergeins.com/blog/converge-raises-25-million-series-b-on-path-to-become-industrys-leading-profitable-cyber-insurtech"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Tom Kang",
+          "title": "Chief Executive Officer",
+          "linkedin": "https://www.linkedin.com/in/thomas4kang",
+          "x": null,
+          "website": null,
+          "source": "https://www.convergeins.com/about"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Company email",
+        "value": "info@convergeins.com",
+        "url": "mailto:info@convergeins.com",
+        "source": "https://www.convergeins.com/about",
+        "as_of": "2026-12-17"
+      },
+      "careers": {
+        "url": "https://converge-cybersecurity-insurance.breezy.hr/",
+        "platform": "other",
+        "open_roles": 6,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Business Development Manager",
+            "url": "https://converge-cybersecurity-insurance.breezy.hr/p/c6d68ae8eef5-business-development-manager"
+          },
+          {
+            "title": "Customer Success Manager",
+            "url": "https://converge-cybersecurity-insurance.breezy.hr/p/1d7be1779134-customer-success-manager"
+          }
+        ],
+        "as_of": "2026-12-17",
+        "source": "https://converge-cybersecurity-insurance.breezy.hr/"
+      },
+      "sources": [
+        "https://www.convergeins.com",
+        "https://www.convergeins.com/blog/converge-raises-25-million-series-b-on-path-to-become-industrys-leading-profitable-cyber-insurtech",
+        "https://www.insurancejournal.com/news/national/2026/12/15/895898.htm",
+        "https://www.convergeins.com/about",
+        "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-16-2026/",
+        "https://converge-cybersecurity-insurance.breezy.hr/"
+      ]
+    },
+    {
+      "neighborhood": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "city_detail": null,
+      "notes": "New York dateline on the company's Dec 15, 2026 announcement. Round stage not stated (AlleyWatch calls it venture funding); 14 customers invested personally. Total raised of $14M is AlleyWatch's reported equity funding figure. Company says 300+ law firms use Ajax. All six Ashby roles are on-site in New York.",
+      "status": "active",
+      "added": "2026-12-17",
+      "last_verified": "2026-12-17",
+      "id": "ajax",
+      "name": "Ajax",
+      "homepage": "https://joinajax.com",
+      "value_prop": "AI timekeeping platform that drafts billable time entries for lawyers in the background and gives law firms operating intelligence.",
+      "sector": "Legal & Compliance",
+      "city": "NYC",
+      "founded": 2022,
+      "last_round": {
+        "stage": "Undisclosed",
+        "amount_usd": 13000000,
+        "date": "2026-12-15",
+        "lead": "Fika Ventures",
+        "source": "https://joinajax.com/raise"
+      },
+      "total_raised_usd": 14000000,
+      "founders": [
+        {
+          "name": "Jack Weinberger",
+          "title": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/jackweinberger",
+          "x": null,
+          "website": null,
+          "source": "https://joinajax.com/blog/best-ai-timekeeping-tools-for-lawyers"
+        },
+        {
+          "name": "Alex Weinberger",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://joinajax.com/blog/best-ai-timekeeping-tools-for-lawyers"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/ajax",
+        "platform": "ashby",
+        "open_roles": 6,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Founding Account Executive",
+            "url": "https://jobs.ashbyhq.com/ajax"
+          },
+          {
+            "title": "Founding Sales Development Representative",
+            "url": "https://jobs.ashbyhq.com/ajax"
+          },
+          {
+            "title": "Customer Activation",
+            "url": "https://jobs.ashbyhq.com/ajax/5a82d07e-8efd-4e0e-a7ca-762e27ba9c1b"
+          }
+        ],
+        "as_of": "2026-12-17",
+        "source": "https://jobs.ashbyhq.com/ajax"
+      },
+      "sources": [
+        "https://joinajax.com",
+        "https://joinajax.com/raise",
+        "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-16-2026/",
+        "https://joinajax.com/blog/best-ai-timekeeping-tools-for-lawyers",
+        "https://jobs.ashbyhq.com/ajax"
+      ]
+    },
+    {
+      "neighborhood": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "city_detail": null,
+      "notes": "Remote-first team, but the Series C dateline is New York, its Ashby board says headquartered in New York City, and the Series A release also named New York City as HQ. Series C was announced as 'over $85M'; investors incl. Grafana Labs, SE Ventures, Comcast Ventures, Wipro Ventures, Cisco Investments, IBM Ventures. Founded year per AlleyWatch. All 18 roles on the board are remote.",
+      "status": "active",
+      "added": "2026-12-17",
+      "last_verified": "2026-12-17",
+      "id": "netbox-labs",
+      "name": "NetBox Labs",
+      "homepage": "https://netboxlabs.com",
+      "value_prop": "Commercial steward of open-source NetBox, a system of record and automation layer for managing networks and datacenters.",
+      "sector": "Developer Tools",
+      "city": "NYC",
+      "founded": 2022,
+      "last_round": {
+        "stage": "Series C",
+        "amount_usd": 85000000,
+        "date": "2026-12-14",
+        "lead": "Lead Edge Capital",
+        "source": "https://netboxlabs.com/news/netbox-labs-85-million-series-c-funding/"
+      },
+      "total_raised_usd": 140000000,
+      "founders": [
+        {
+          "name": "Kris Beevers",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/beevek",
+          "x": null,
+          "website": null,
+          "source": "https://netboxlabs.com/news/netbox-labs-85-million-series-c-funding/"
+        },
+        {
+          "name": "Jeremy Stretch",
+          "title": "Chief NetBox Officer",
+          "linkedin": "https://www.linkedin.com/in/jeremy-stretch/",
+          "x": null,
+          "website": null,
+          "source": "https://netboxlabs.com/about/"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/netboxlabs",
+        "platform": "ashby",
+        "open_roles": 18,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Revenue Operations Manager",
+            "url": "https://jobs.ashbyhq.com/netboxlabs/871f284c-0b75-46f3-b857-be7d75115ed8"
+          },
+          {
+            "title": "Strategic Tech Alliance Manager",
+            "url": "https://jobs.ashbyhq.com/netboxlabs/58400b30-dccb-4b10-aa64-cb01ca805494"
+          },
+          {
+            "title": "Head of Financial Planning & Analysis",
+            "url": "https://jobs.ashbyhq.com/netboxlabs/fbfbde21-0c39-4783-835c-54010ed4e001"
+          }
+        ],
+        "as_of": "2026-12-17",
+        "source": "https://jobs.ashbyhq.com/netboxlabs"
+      },
+      "sources": [
+        "https://netboxlabs.com",
+        "https://netboxlabs.com/news/netbox-labs-85-million-series-c-funding/",
+        "https://siliconangle.com/2026/12/14/network-visibility-startup-netbox-labs-nabs-85m-investment-backed-by-tech-giants/",
+        "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-15-2026/",
+        "https://netboxlabs.com/about/",
+        "https://jobs.ashbyhq.com/netboxlabs",
+        "https://netboxlabs.com/news/netbox-labs-raises-20-million-in-series-a-to-drive-open-source-transformation-of-networking-industry/"
+      ]
+    },
+    {
+      "neighborhood": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "city_detail": null,
+      "notes": "New York dateline. $25M new financing at an increased valuation to its $23M Series A (June 2026); stage not labeled, total capital raised is 'approximately $60M'. All 9 Workable roles are on-site lab or science roles in New York.",
+      "status": "active",
+      "added": "2026-12-17",
+      "last_verified": "2026-12-17",
+      "id": "neion-bio",
+      "name": "Neion Bio",
+      "homepage": "https://www.neionbio.com",
+      "value_prop": "Biotech that genetically engineers chicken eggs as living bioreactors to manufacture biologic medicines at lower cost.",
+      "sector": "Health & Bio",
+      "city": "NYC",
+      "founded": 2024,
+      "last_round": {
+        "stage": "Undisclosed",
+        "amount_usd": 25000000,
+        "date": "2026-12-11",
+        "lead": "Addition",
+        "source": "https://www.globenewswire.com/news-release/2026/12/11/3419865/0/en/neion-bio-raises-25-million-to-expand-into-innovative-biologics-development.html"
+      },
+      "total_raised_usd": 60000000,
+      "founders": [
+        {
+          "name": "Dimi Kellari",
+          "title": "Co-Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/demetrioskellari",
+          "x": null,
+          "website": null,
+          "source": "https://www.neionbio.com/about"
+        },
+        {
+          "name": "Sam Levin",
+          "title": "Co-Founder & CTO",
+          "linkedin": "https://www.linkedin.com/in/sam-levin-352105197",
+          "x": null,
+          "website": null,
+          "source": "https://www.neionbio.com/about"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn page",
+        "value": null,
+        "url": "https://linkedin.com/company/neion-bio-inc",
+        "source": "https://linkedin.com/company/neion-bio-inc",
+        "as_of": "2026-12-17"
+      },
+      "careers": {
+        "url": "https://apply.workable.com/neion-bio/",
+        "platform": "workable",
+        "open_roles": 9,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-17",
+        "source": "https://apply.workable.com/neion-bio/"
+      },
+      "sources": [
+        "https://www.neionbio.com",
+        "https://www.globenewswire.com/news-release/2026/12/11/3419865/0/en/neion-bio-raises-25-million-to-expand-into-innovative-biologics-development.html",
+        "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-15-2026/",
+        "https://www.neionbio.com/about",
+        "https://apply.workable.com/neion-bio/"
+      ]
+    },
+    {
+      "neighborhood": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "city_detail": null,
+      "notes": "Oak HC/FT calls it New York-based; tissue foundry is in NYC. Company states $82M Series A (Oak says $81.5M) with Interlagos and Paradigm; $101M total (Oak says $101.5M) incl. a $20M seed (Sep 2026). Founded year not found. All 9 Greenhouse roles are New York science, engineering or product roles.",
+      "status": "active",
+      "added": "2026-12-17",
+      "last_verified": "2026-12-17",
+      "id": "polyphron",
+      "name": "Polyphron",
+      "homepage": "https://www.polyphron.com",
+      "value_prop": "Trains AI models on engineered human tissue made in an automated foundry to predict drug efficacy and safety before clinical trials.",
+      "sector": "Health & Bio",
+      "city": "NYC",
+      "founded": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 82000000,
+        "date": "2026-12-16",
+        "lead": "Oak HC/FT",
+        "source": "https://www.polyphron.com/news-and-updates/polyphrons-82m-series-a"
+      },
+      "total_raised_usd": 101000000,
+      "founders": [
+        {
+          "name": "Matt Osman",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.oakhcft.com/blog-post/closing-the-verification-gap-why-we-led-polyphrons-81-5m-series-a"
+        },
+        {
+          "name": "Vinh Q. Tran",
+          "title": "Co-founder & Chief AI Scientist",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.oakhcft.com/blog-post/closing-the-verification-gap-why-we-led-polyphrons-81-5m-series-a"
+        },
+        {
+          "name": "Fabio Boniolo",
+          "title": "Co-founder & CSO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://linkedin.com/company/polyphron"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn page",
+        "value": null,
+        "url": "https://linkedin.com/company/polyphron",
+        "source": "https://linkedin.com/company/polyphron",
+        "as_of": "2026-12-17"
+      },
+      "careers": {
+        "url": "https://job-boards.greenhouse.io/polyphron",
+        "platform": "greenhouse",
+        "open_roles": 9,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-17",
+        "source": "https://job-boards.greenhouse.io/polyphron"
+      },
+      "sources": [
+        "https://www.polyphron.com",
+        "https://www.polyphron.com/news-and-updates/polyphrons-82m-series-a",
+        "https://www.oakhcft.com/blog-post/closing-the-verification-gap-why-we-led-polyphrons-81-5m-series-a",
+        "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-15-2026/",
+        "https://www.businesswire.com/news/home/20260917121830/en/Polyphron-Raises-%2420M-to-Build-Physical-Verification-Layer-for-AI-Driven-Biology",
+        "https://job-boards.greenhouse.io/polyphron"
+      ]
+    },
+    {
+      "neighborhood": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "city_detail": "San Francisco",
+      "notes": "San Francisco dateline. Business Wire headline says $24M, but its text gives $24M as total funding after a $7.8M seed (Mar 2025); the Series A amount of $16M is per Unite.AI and The Conveyor. Valuation $96M. Ashby board lists 7 roles (the Drone Pilot role appears twice, for Lansing and San Diego); none are business or operations roles.",
+      "status": "active",
+      "added": "2026-12-17",
+      "last_verified": "2026-12-17",
+      "id": "tera-ai",
+      "name": "Tera AI",
+      "homepage": "https://www.tera-ai.com",
+      "value_prop": "Camera-based spatial foundation model that lets drones, aircraft, ships and vehicles navigate without GPS.",
+      "sector": "Robotics & Hardware",
+      "city": "SF Bay Area",
+      "founded": 2023,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 16000000,
+        "date": "2026-12-16",
+        "lead": "Tamarack and King River",
+        "source": "https://www.unite.ai/tera-ai-raises-16m-series-a-at-96m-valuation-to-expand-navigation-ai/"
+      },
+      "total_raised_usd": 24000000,
+      "founders": [
+        {
+          "name": "Tony Zhang",
+          "title": "Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/zhangt",
+          "x": null,
+          "website": null,
+          "source": "https://www.businesswire.com/news/home/20261216302815/en/Tera-AI-Raises-%2424-Million-to-Teach-Machines-to-Navigate-Anywhere"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/tera-ai",
+        "platform": "ashby",
+        "open_roles": 7,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-17",
+        "source": "https://jobs.ashbyhq.com/tera-ai"
+      },
+      "sources": [
+        "https://www.tera-ai.com",
+        "https://www.businesswire.com/news/home/20261216302815/en/Tera-AI-Raises-%2424-Million-to-Teach-Machines-to-Navigate-Anywhere",
+        "https://www.unite.ai/tera-ai-raises-16m-series-a-at-96m-valuation-to-expand-navigation-ai/",
+        "https://www.felicis.com/blog/navigation-that-works-where-gps-doesnt-tera-ai",
+        "https://techcrunch.com/2025/03/19/teraai-comes-out-of-stealth-with-7-8m-to-provide-visual-navigation-for-robots/",
+        "https://jobs.ashbyhq.com/tera-ai"
+      ]
+    },
+    {
+      "neighborhood": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "city_detail": "San Francisco",
+      "notes": "Emerged from stealth Dec 15, 2026 with a San Francisco dateline; engineering is in San Francisco and operations/carrier teams are in Chicago. $20M seed led by Eclipse and Khosla Ventures with Autotech, Avid Ventures and Play Time Ventures. Founded year not found; total raised not stated separately.",
+      "status": "active",
+      "added": "2026-12-17",
+      "last_verified": "2026-12-17",
+      "id": "freight-company",
+      "name": "Freight Company",
+      "homepage": "https://freight.company",
+      "value_prop": "AI-native platform where shippers contract trucking carriers directly, with no broker, automating onboarding, booking, execution and payment.",
+      "sector": "Vertical SaaS",
+      "city": "SF Bay Area",
+      "founded": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 20000000,
+        "date": "2026-12-15",
+        "lead": "Eclipse",
+        "source": "https://www.thetrucker.com/trucking-news/business/freight-company-launches-to-allow-shippers-to-expand-their-carrier-networks"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Bill Driegert",
+          "title": "Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/driegert",
+          "x": "https://x.com/BillDriegert",
+          "website": null,
+          "source": "https://freight.company/about"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/freight-company",
+        "platform": "ashby",
+        "open_roles": 7,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Head of Deployment and Customer Success",
+            "url": "https://jobs.ashbyhq.com/freight-company"
+          },
+          {
+            "title": "Carrier Acquisition and Marketing Lead",
+            "url": "https://jobs.ashbyhq.com/freight-company"
+          },
+          {
+            "title": "Account Manager",
+            "url": "https://jobs.ashbyhq.com/freight-company"
+          }
+        ],
+        "as_of": "2026-12-17",
+        "source": "https://jobs.ashbyhq.com/freight-company"
+      },
+      "sources": [
+        "https://freight.company",
+        "https://freight.company/about",
+        "https://freight.company/careers",
+        "https://www.thetrucker.com/trucking-news/business/freight-company-launches-to-allow-shippers-to-expand-their-carrier-networks",
+        "https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse",
+        "https://jobs.ashbyhq.com/freight-company"
+      ]
     }
   ]
 }
