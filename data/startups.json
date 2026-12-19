@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-19",
   "companies": [
     {
       "id": "257",
@@ -2484,7 +2484,7 @@
       "notes": "Crunchbase snippet lists Brooklyn, New York; PitchBook says founded 2024 vs AlleyWatch 2025. | Applications run through a Breezy board (destro-ai.breezy.hr); 10 listed on company careers page, 10 on Breezy.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-19",
       "founders": [
         {
           "name": "Manthan Pawar",
@@ -2530,7 +2530,7 @@
             "url": "https://destro-ai.breezy.hr/"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-19",
         "source": "https://destro-ai.breezy.hr/"
       }
     },
@@ -2578,7 +2578,7 @@
       "notes": "Just Raised lists the round as 23 Nov 2026, but the BusinessWire release and FinTech Global show it was announced 2025-09-04, which is used here. | Careers page loads but lists no roles in readable text.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-19",
       "founders": [
         {
           "name": "Rob Nance",
@@ -2614,13 +2614,13 @@
         "as_of": "2026-12-01"
       },
       "careers": {
-        "url": "https://www.dispatch.io/careers",
-        "platform": "company",
-        "open_roles": null,
-        "mba_friendly": null,
+        "url": "https://jobs.ashbyhq.com/dispatch",
+        "platform": "ashby",
+        "open_roles": 5,
+        "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": "https://www.dispatch.io/careers"
+        "as_of": "2026-12-19",
+        "source": "https://jobs.ashbyhq.com/dispatch"
       }
     },
     {
@@ -2666,7 +2666,7 @@
       "notes": "Press release says 130+ clinics in 21 states; total raised $22.5M to date. | All 12 roles NYC hybrid. Site contact form is aimed at NPs, so company LinkedIn used.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-19",
       "founders": [
         {
           "name": "Jonathan Goldberg",
@@ -2688,7 +2688,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/duet",
         "platform": "ashby",
-        "open_roles": 12,
+        "open_roles": 14,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -2704,7 +2704,7 @@
             "url": "https://jobs.ashbyhq.com/duet/89295c4c-07f0-4d76-a484-680a2a1f5b9f"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-19",
         "source": "https://jobs.ashbyhq.com/duet"
       }
     },
@@ -2750,7 +2750,7 @@
       "notes": "Climate-data software; lead investor not seen. | Single open role (Forward-Deployed Engineer), apply by email; remote-first.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-19",
       "founders": [
         {
           "name": "Ryan Abernathey",
@@ -2783,7 +2783,7 @@
         "open_roles": 1,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-19",
         "source": "https://www.earthmover.io/careers"
       }
     },
@@ -2824,7 +2824,7 @@
       "notes": "AlleyWatch 11/17/2026 lists an additional $10M extension; Series A lead per raising.fi. | 14 NYC, 9 London roles. No published contact found.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-19",
       "founders": [
         {
           "name": "Eugen Alpeza",
@@ -2855,7 +2855,7 @@
             "url": "https://jobs.ashbyhq.com/edra/5f609aea-be1a-4002-b026-e4dacf515085"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-19",
         "source": "https://jobs.ashbyhq.com/edra"
       }
     },
@@ -8771,7 +8771,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-19",
         "source": null
       },
       "sources": [
@@ -8783,7 +8783,7 @@
       "notes": "HQ San Francisco per GlobeNewswire dateline and Pulse 2.0. No careers page found at standard paths.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-19"
     },
     {
       "id": "autoheal",
@@ -10049,7 +10049,7 @@
             "url": "https://jobs.ashbyhq.com/conveydev/65033f83-ee13-4bd5-8ecb-e6bb8e5ff7db"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-19",
         "source": "https://api.ashbyhq.com/posting-api/job-board/conveydev"
       },
       "sources": [
@@ -10061,7 +10061,7 @@
       "notes": "Press release datelined San Francisco; Khosla Ventures and Pear VC participated.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-19"
     },
     {
       "id": "newo-ai",
@@ -10672,7 +10672,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-19",
         "source": null
       },
       "sources": [
@@ -10684,7 +10684,7 @@
       "notes": "i10X News (Nov 2026) calls Dreamteam a San Francisco startup and reports $53M across seed and Series A; per-round split not disclosed here so amount_usd is null and total_raised_usd uses the $53M. Site lists careers@dreamteam.ai but no job board was found.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-19"
     },
     {
       "id": "onyx",
@@ -13547,7 +13547,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-19",
         "source": null
       },
       "sources": [
@@ -13558,7 +13558,7 @@
       "notes": "HQ from article ('a San Francisco startup'); team page says 'a small team in San Francisco'. Funding source is a secondary aggregator; stage 'Seed' as stated there.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-19"
     },
     {
       "id": "syncere",
@@ -15632,13 +15632,13 @@
         "as_of": "2026-12-01"
       },
       "careers": {
-        "url": "https://www.doss.com/careers",
+        "url": "https://www.doss.com/company/careers",
         "platform": "company",
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": "https://www.doss.com/careers"
+        "as_of": "2026-12-19",
+        "source": "https://www.doss.com/company/careers"
       },
       "sources": [
         "https://www.doss.com",
@@ -15649,7 +15649,7 @@
       "notes": "Round month from Dealroom (Mar 2026); co-led by Madrona and Premji Invest. Upper end of the size range.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-19"
     },
     {
       "id": "vori",
@@ -18404,6 +18404,646 @@
         "https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse",
         "https://jobs.ashbyhq.com/freight-company"
       ]
+    },
+    {
+      "id": "crux",
+      "name": "Crux",
+      "homepage": "https://www.crux.com",
+      "value_prop": "Capital platform that connects clean-energy and infrastructure developers with tax-credit, debt and equity capital.",
+      "sector": "Fintech",
+      "neighborhood": null,
+      "city": "NYC",
+      "city_detail": null,
+      "founded": 2023,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series C",
+        "amount_usd": 100000000,
+        "date": "2026-12-17",
+        "lead": "G2 Venture Partners and CalSTRS",
+        "source": "https://www.einpresswire.com/article/963214226/crux-announces-100-million-series-c-led-by-g2-venture-partners-calstrs-to-modernize-financing-for-us-energy-buildout"
+      },
+      "total_raised_usd": 177000000,
+      "founders": [
+        {
+          "name": "Alfred Johnson",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/alfredjohnson01/",
+          "x": null,
+          "website": null,
+          "source": "https://www.crux.com/about"
+        },
+        {
+          "name": "Allen Kramer",
+          "title": "Co-founder & President",
+          "linkedin": "https://www.linkedin.com/in/allen-kramer-9810883a/",
+          "x": null,
+          "website": null,
+          "source": "https://www.crux.com/about"
+        }
+      ],
+      "contact": {
+        "type": "page",
+        "label": "Contact page",
+        "value": "https://www.crux.com/contact",
+        "url": "https://www.crux.com/contact",
+        "source": "https://www.crux.com/contact",
+        "as_of": "2026-12-19"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/cruxclimate",
+        "platform": "ashby",
+        "open_roles": 20,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Business Operations Lead",
+            "url": "https://jobs.ashbyhq.com/cruxclimate/c4ae9c2d-5a45-49dd-803f-c54104798ed5"
+          },
+          {
+            "title": "Sr. Lead, Marketing Strategy, Capital Formation",
+            "url": "https://jobs.ashbyhq.com/cruxclimate/d5471a79-8046-436d-b72f-58e16dfaf87b"
+          },
+          {
+            "title": "Build Your Role",
+            "url": "https://jobs.ashbyhq.com/cruxclimate/6e44da40-16c5-4f62-9ae3-1e7e81a96141"
+          }
+        ],
+        "as_of": "2026-12-19",
+        "source": "https://jobs.ashbyhq.com/cruxclimate"
+      },
+      "sources": [
+        "https://www.crux.com",
+        "https://www.einpresswire.com/article/963214226/crux-announces-100-million-series-c-led-by-g2-venture-partners-calstrs-to-modernize-financing-for-us-energy-buildout",
+        "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+        "https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-17-2026/",
+        "https://www.crux.com/about",
+        "https://jobs.ashbyhq.com/cruxclimate"
+      ],
+      "notes": "New York dateline (EIN Presswire). Crux is also a broker-dealer and capital manager; total raised ($177M equity) per AlleyWatch. Founded year per AlleyWatch.",
+      "status": "active",
+      "added": "2026-12-19",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "bean",
+      "name": "Bean",
+      "homepage": "https://heybean.com",
+      "value_prop": "Virtual, insurance-covered obesity clinic for children and teens with pediatricians, dietitians and parent and kid apps.",
+      "sector": "Health & Bio",
+      "neighborhood": null,
+      "city": "NYC",
+      "city_detail": null,
+      "founded": 2025,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 15000000,
+        "date": "2026-12-17",
+        "lead": "Headline",
+        "source": "https://www.businesswire.com/news/home/20261217895594/en/Bean-Raises-%2415-Million-to-Expand-Insurance-Covered-Childhood-Obesity-Care-Nationwide"
+      },
+      "total_raised_usd": 17000000,
+      "founders": [
+        {
+          "name": "Franca Ziervogel",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.businesswire.com/news/home/20261217895594/en/Bean-Raises-%2415-Million-to-Expand-Insurance-Covered-Childhood-Obesity-Care-Nationwide"
+        },
+        {
+          "name": "Anna Trepekli, MD",
+          "title": "Co-founder & President",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.businesswire.com/news/home/20261217895594/en/Bean-Raises-%2415-Million-to-Expand-Insurance-Covered-Childhood-Obesity-Care-Nationwide"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Company email",
+        "value": "info@heybean.com",
+        "url": "mailto:info@heybean.com",
+        "source": "https://heybean.com/careers",
+        "as_of": "2026-12-19"
+      },
+      "careers": {
+        "url": "https://heybean.com/careers",
+        "platform": "company",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-19",
+        "source": "https://heybean.com/careers"
+      },
+      "sources": [
+        "https://heybean.com",
+        "https://www.businesswire.com/news/home/20261217895594/en/Bean-Raises-%2415-Million-to-Expand-Insurance-Covered-Childhood-Obesity-Care-Nationwide",
+        "https://alleywatch.com/2026/12/bean-pediatric-obesity-care-childhood-treatment-virtual-insurance-weight-management-franca-ziervogel-anna-trepekli/",
+        "https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-17-2026/",
+        "https://heybean.com/careers"
+      ],
+      "notes": "New York dateline. Formerly Hey Nouri; the website footer names Naeven Health Inc. Careers page describes remote clinician roles but lists no countable postings, so open roles is n/a.",
+      "status": "active",
+      "added": "2026-12-19",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "plastic-labs",
+      "name": "Plastic Labs",
+      "homepage": "https://plasticlabs.ai",
+      "value_prop": "AI lab behind Honcho, a memory and reasoning layer that lets AI agents model and personalize for each user.",
+      "sector": "AI Infrastructure",
+      "neighborhood": null,
+      "city": "NYC",
+      "city_detail": null,
+      "founded": 2023,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 10000000,
+        "date": "2026-12-15",
+        "lead": "Four Rivers and Long Journey",
+        "source": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/plastic-labs-raises-10-million-series-seed-co-led-by-four-rivers-1552129"
+      },
+      "total_raised_usd": 16000000,
+      "founders": [
+        {
+          "name": "Vineeth Voruganti",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.finsmes.com/2026/12/plastic-labs-raises-10m-in-seed-funding.html"
+        },
+        {
+          "name": "Courtland Leer",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.finsmes.com/2026/12/plastic-labs-raises-10m-in-seed-funding.html"
+        },
+        {
+          "name": "Vince Trost",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-17-2026/"
+        }
+      ],
+      "contact": {
+        "type": "x",
+        "label": "Company X account",
+        "value": "@PlasticLabs",
+        "url": "https://twitter.com/PlasticLabs",
+        "source": "https://plasticlabs.ai",
+        "as_of": "2026-12-19"
+      },
+      "careers": {
+        "url": "https://plasticlabs.ai/blog/careers/Working-at-Plastic",
+        "platform": "company",
+        "open_roles": 1,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-19",
+        "source": "https://plasticlabs.ai/blog/careers/Working-at-Plastic"
+      },
+      "sources": [
+        "https://plasticlabs.ai",
+        "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/plastic-labs-raises-10-million-series-seed-co-led-by-four-rivers-1552129",
+        "https://www.finsmes.com/2026/12/plastic-labs-raises-10m-in-seed-funding.html",
+        "https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-17-2026/",
+        "https://plasticlabs.ai/blog/careers/Working-at-Plastic"
+      ],
+      "notes": "NYC dateline (ACCESS Newswire), Williamsburg office per careers page. Round date is the Dec 15 press release; AlleyWatch listed it Dec 17. The only open position is a summer engineering internship, so mba_friendly is false.",
+      "status": "active",
+      "added": "2026-12-19",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "tacit-labs",
+      "name": "Tacit Labs",
+      "homepage": "https://tacitlabs.co",
+      "value_prop": "Builds expert-written evaluations, training data and scientific environments that improve frontier AI models in biology and drug discovery.",
+      "sector": "AI Applications",
+      "neighborhood": null,
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 48000000,
+        "date": "2026-12-10",
+        "lead": "Sequoia Capital and Andreessen Horowitz",
+        "source": "https://tacitlabs.co/blog/announcing-tacit-labs-series-a"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Nicole Fitzgerald",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.citybiz.co/article/948215/tacit-labs-raises-48m-series-a-led-by-sequoia-a16z-to-advance-ai-for-drug-research/"
+        },
+        {
+          "name": "Anne Marie Droste",
+          "title": "Co-founder & COO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.citybiz.co/article/948215/tacit-labs-raises-48m-series-a-led-by-sequoia-a16z-to-advance-ai-for-drug-research/"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": "Tacit Labs",
+        "url": "https://www.linkedin.com/company/tacit-labs",
+        "source": "https://tacitlabs.co",
+        "as_of": "2026-12-19"
+      },
+      "careers": {
+        "url": "https://tacitlabs.co/careers",
+        "platform": "company",
+        "open_roles": 9,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Strategic Operations Lead",
+            "url": "https://tacitlabs.co/careers"
+          },
+          {
+            "title": "Head of Talent - Expert Scientist Community",
+            "url": "https://tacitlabs.co/careers"
+          },
+          {
+            "title": "Product Lead",
+            "url": "https://tacitlabs.co/careers"
+          }
+        ],
+        "as_of": "2026-12-19",
+        "source": "https://tacitlabs.co/careers"
+      },
+      "sources": [
+        "https://tacitlabs.co",
+        "https://tacitlabs.co/blog/announcing-tacit-labs-series-a",
+        "https://www.citybiz.co/article/948215/tacit-labs-raises-48m-series-a-led-by-sequoia-a16z-to-advance-ai-for-drug-research/",
+        "https://sequoiacap.com/article/partnering-with-tacit-labs-advancing-the-scientific-frontier",
+        "https://tacitlabs.co/careers"
+      ],
+      "notes": "San Francisco-based per citybiz. Series A announced Dec 10 on the company blog and by Sequoia; coverage followed Dec 17. Open roles: 6 full-time plus 3 contract expert-writer postings (careers page, no per-role links). Founded year and total raised not stated in fetched sources.",
+      "status": "active",
+      "added": "2026-12-19",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "spectral-labs",
+      "name": "Spectral Labs",
+      "homepage": "https://www.spectrallabs.ai",
+      "value_prop": "Quartz, an AI CAD environment where engineering agents edit 3D assemblies and run simulations for hardware teams.",
+      "sector": "AI Applications",
+      "neighborhood": null,
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2022,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 20000000,
+        "date": "2026-12-17",
+        "lead": "Khosla Ventures",
+        "source": "https://parsers.vc/news/261217-spectral-labs-raises-27-million-for/"
+      },
+      "total_raised_usd": 27000000,
+      "founders": [
+        {
+          "name": "Rahul Iyer",
+          "title": "CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://parsers.vc/news/261217-spectral-labs-raises-27-million-for/"
+        },
+        {
+          "name": "Pranav Parthasarathy",
+          "title": "CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://parsers.vc/news/261217-spectral-labs-raises-27-million-for/"
+        }
+      ],
+      "contact": {
+        "type": "page",
+        "label": "Contact page",
+        "value": "https://www.spectrallabs.ai/contact",
+        "url": "https://www.spectrallabs.ai/contact",
+        "source": "https://www.spectrallabs.ai/contact",
+        "as_of": "2026-12-19"
+      },
+      "careers": {
+        "url": "https://www.spectrallabs.ai/careers",
+        "platform": "ashby",
+        "open_roles": 12,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Deployment Strategist",
+            "url": "https://www.spectrallabs.ai/careers?ashby_jid=ec02da4b-ec0f-4cba-9421-4f3b7eb84363"
+          },
+          {
+            "title": "GTM",
+            "url": "https://www.spectrallabs.ai/careers?ashby_jid=c4539272-4309-4ad7-b94f-7a447f0ee19b"
+          }
+        ],
+        "as_of": "2026-12-19",
+        "source": "https://www.spectrallabs.ai/careers"
+      },
+      "sources": [
+        "https://www.spectrallabs.ai",
+        "https://parsers.vc/news/261217-spectral-labs-raises-27-million-for/",
+        "https://www.spectrallabs.ai/careers"
+      ],
+      "notes": "San Francisco startup per press coverage (parsers.vc summary of the launch). Emerged from stealth with a $20M Series A plus a previously undisclosed $7M seed ($27M total). Founder titles and founding year come from that single coverage page.",
+      "status": "active",
+      "added": "2026-12-19",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "solid",
+      "name": "Solid",
+      "homepage": "https://solid.tech",
+      "value_prop": "Autonomous AI agents with their own computers, accounts and budgets that run business operations for enterprises.",
+      "sector": "AI Applications",
+      "neighborhood": null,
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 6000000,
+        "date": "2026-12-17",
+        "lead": "Glasswing Ventures and Runa Capital",
+        "source": "https://www.globenewswire.com/news-release/2026/12/17/3423370/0/en/solid-raises-6m-seed-to-deliver-autonomous-business-operations.html"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Trevor Keith",
+          "title": "Founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://aiincontext.com/articles/glasswing-runa-capital-co-lead-6m-seed-for-agent-startup-solid"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": "Solid",
+        "url": "https://www.linkedin.com/company/solidagent/",
+        "source": "https://solid.tech",
+        "as_of": "2026-12-19"
+      },
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-19",
+        "source": null
+      },
+      "sources": [
+        "https://solid.tech",
+        "https://www.globenewswire.com/news-release/2026/12/17/3423370/0/en/solid-raises-6m-seed-to-deliver-autonomous-business-operations.html",
+        "https://solid.tech/news/seed-round",
+        "https://www.finsmes.com/2026/12/solid-raises-6m-in-seed-funding.html",
+        "https://aiincontext.com/articles/glasswing-runa-capital-co-lead-6m-seed-for-agent-startup-solid"
+      ],
+      "notes": "San Francisco dateline (GlobeNewswire). Co-led seed; total raised and founding year not stated in fetched sources. No careers page found on solid.tech (the press release says it is hiring engineers and forward-deployed staff).",
+      "status": "active",
+      "added": "2026-12-19",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "revyl",
+      "name": "Revyl",
+      "homepage": "https://revyl.com",
+      "value_prop": "Cloud device and Mac infrastructure where AI agents build, run and verify software changes before they ship.",
+      "sector": "Developer Tools",
+      "neighborhood": null,
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 9500000,
+        "date": "2026-12-16",
+        "lead": null,
+        "source": "https://www.veryfrontier.com/news/revyl-9-5m-seed-ai-agent-verification"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Landseer Enga",
+          "title": "CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.finsmes.com/2026/12/revyl-raises-9-5m-in-seed-funding.html"
+        },
+        {
+          "name": "Anam Hira",
+          "title": "CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.finsmes.com/2026/12/revyl-raises-9-5m-in-seed-funding.html"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Hiring email",
+        "value": "hiring@revyl.ai",
+        "url": "mailto:hiring@revyl.ai",
+        "source": "https://revyl.com/company/about/",
+        "as_of": "2026-12-19"
+      },
+      "careers": {
+        "url": "https://revyl.com/company/careers/",
+        "platform": "company",
+        "open_roles": 4,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "GTM Intern",
+            "url": "https://revyl.com/company/careers/gtm-intern/"
+          }
+        ],
+        "as_of": "2026-12-19",
+        "source": "https://revyl.com/company/careers/"
+      },
+      "sources": [
+        "https://revyl.com",
+        "https://www.veryfrontier.com/news/revyl-9-5m-seed-ai-agent-verification",
+        "https://www.finsmes.com/2026/12/revyl-raises-9-5m-in-seed-funding.html",
+        "https://www.ycombinator.com/companies/revyl",
+        "https://revyl.com/company/careers/"
+      ],
+      "notes": "San Francisco per FinSMEs and the careers page. Seed backed by Felicis, General Catalyst and Y Combinator, no lead named; announced Dec 16 per VeryFrontier (FinSMEs dated Dec 17). Total raised and founding year not stated.",
+      "status": "active",
+      "added": "2026-12-19",
+      "last_verified": "2026-12-19"
+    },
+    {
+      "id": "ellipsis-health",
+      "name": "Ellipsis Health",
+      "homepage": "https://ellipsishealth.com",
+      "value_prop": "Sage, an AI care manager that calls and texts patients for health plans and health systems to close care gaps.",
+      "sector": "Health & Bio",
+      "neighborhood": null,
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 70000000,
+        "date": "2026-12-17",
+        "lead": "CVS Health Ventures and Salesforce",
+        "source": "https://www.businesswire.com/news/home/20261217064709/en/Ellipsis-Health-Raises-%2470-Million-Series-B-to-Build-the-AI-Clinical-Operating-System-for-Continuous-Care"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Mainul Mondal",
+          "title": "Founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.businesswire.com/news/home/20261217064709/en/Ellipsis-Health-Raises-%2470-Million-Series-B-to-Build-the-AI-Clinical-Operating-System-for-Continuous-Care"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Company email",
+        "value": "info@ellipsishealth.com",
+        "url": "mailto:info@ellipsishealth.com",
+        "source": "https://ellipsishealth.com/careers/",
+        "as_of": "2026-12-19"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/ellipsis-health",
+        "platform": "ashby",
+        "open_roles": 19,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Director of Revenue Operations",
+            "url": "https://jobs.ashbyhq.com/ellipsis-health/9954adad-8799-4edf-86d6-06b4cdaa3d6f"
+          },
+          {
+            "title": "Business Operations Associate",
+            "url": "https://jobs.ashbyhq.com/ellipsis-health/e457e765-0dc8-4b31-bc9c-872e5aae045a"
+          }
+        ],
+        "as_of": "2026-12-19",
+        "source": "https://jobs.ashbyhq.com/ellipsis-health"
+      },
+      "sources": [
+        "https://ellipsishealth.com",
+        "https://www.businesswire.com/news/home/20261217064709/en/Ellipsis-Health-Raises-%2470-Million-Series-B-to-Build-the-AI-Clinical-Operating-System-for-Continuous-Care",
+        "https://www.fiercehealthcare.com/finance/ellipsis-health-raises-70m-series-b-backed-cvs-health-ventures-and-salesforce-expand-ai",
+        "https://ellipsishealth.com/careers/",
+        "https://jobs.ashbyhq.com/ellipsis-health"
+      ],
+      "notes": "San Francisco dateline (Business Wire). Acquired Kouper Health in November 2026. Press release says revenue/usage grew 8x over 12 months; no headcount, founding year or total raised in fetched sources.",
+      "status": "active",
+      "added": "2026-12-19",
+      "last_verified": "2026-12-19"
     }
   ]
 }

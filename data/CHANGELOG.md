@@ -2,6 +2,20 @@
 
 Newest first. One line per added, updated, or retired company.
 
+## 2026-12-19
+
+- Added Crux (NYC, Series C, $100M led by G2 Venture Partners and CalSTRS, https://www.einpresswire.com/article/963214226/crux-announces-100-million-series-c-led-by-g2-venture-partners-calstrs-to-modernize-financing-for-us-energy-buildout)
+- Added Bean (NYC, Seed, $15M led by Headline, https://www.businesswire.com/news/home/20261217895594/en/Bean-Raises-%2415-Million-to-Expand-Insurance-Covered-Childhood-Obesity-Care-Nationwide)
+- Added Plastic Labs (NYC, Seed, $10M co-led by Four Rivers and Long Journey, https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/plastic-labs-raises-10-million-series-seed-co-led-by-four-rivers-1552129)
+- Added Tacit Labs (SF Bay Area, Series A, $48M co-led by Sequoia Capital and Andreessen Horowitz, https://tacitlabs.co/blog/announcing-tacit-labs-series-a)
+- Added Spectral Labs (SF Bay Area, Series A, $20M led by Khosla Ventures, $27M with a $7M seed, https://parsers.vc/news/261217-spectral-labs-raises-27-million-for/)
+- Added Solid (SF Bay Area, Seed, $6M co-led by Glasswing Ventures and Runa Capital, https://www.globenewswire.com/news-release/2026/12/17/3423370/0/en/solid-raises-6m-seed-to-deliver-autonomous-business-operations.html)
+- Added Revyl (SF Bay Area, Seed, $9.5M, no lead named, https://www.veryfrontier.com/news/revyl-9-5m-seed-ai-agent-verification)
+- Added Ellipsis Health (SF Bay Area, Series B, $70M co-led by CVS Health Ventures and Salesforce, https://www.businesswire.com/news/home/20261217064709/en/Ellipsis-Health-Raises-%2470-Million-Series-B-to-Build-the-AI-Clinical-Operating-System-for-Continuous-Care)
+- Updated careers: Duet open roles 12 → 14 (Ashby board); Dispatch careers n/a → Ashby board with 5 roles (none MBA-fit); Doss careers URL moved to /company/careers (page lists no postings, count left n/a), all 2026-12-19
+- Re-verified homepages, careers pages and open-role counts for Destro AI, Earthmover (1 role), Edra (23 roles), Convey (9 roles), Crafting, Dream Labs and Dreamteam (no careers page) (no changes beyond the date)
+- Skipped Kira (Series B $35M; New York dateline but sources also place it in Palo Alto/San Francisco), Meadowport (Seed $3.5M; homepage not fetchable), Sterling, Effective AI and Koyal (SF seeds; no first-party homepage or founder source fetched), Irregular (Series B $200M at $1.5B, lead not named, too large), SEC Form D-only filings (no company source), Exa, Rogo, Cyera, Atom Computing (too late-stage)
+
 ## 2026-12-17
 
 - Added Launchpoint (NYC, Series A, $45M co-led by Goodwater Capital and GV, https://www.businesswire.com/news/home/20261216569926/en/Launchpoint-Announces-%2445M-in-Series-A-Funding-Co-Led-by-Goodwater-and-GV)
