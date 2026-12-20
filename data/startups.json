@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-20",
   "companies": [
     {
       "id": "257",
@@ -2895,7 +2895,7 @@
       "notes": "Press release dateline New York. Round stage not named in release; AlleyWatch calls it 'Venture', labeled Seed here as an assumption given $8M total raised. | Founder status unconfirmed (CEO only). Elly may be HQ'd outside NYC (Sacramento/Austin listings); also has a Greenhouse board.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-20",
       "founders": [
         {
           "name": "Kristen Habacht",
@@ -2910,15 +2910,23 @@
       "careers": {
         "url": "https://app.elly.ai/job-board/d37e77c0-2d03-402f-a9c4-b488e521be2f",
         "platform": "other",
-        "open_roles": 8,
+        "open_roles": 13,
         "mba_friendly": true,
         "fit_roles": [
           {
-            "title": "Sales Development Representative (NYC)",
+            "title": "GTM Recruiter",
+            "url": "https://app.elly.ai/job-board/d37e77c0-2d03-402f-a9c4-b488e521be2f/cmxgk7lui001302l8pydrxihu"
+          },
+          {
+            "title": "Sales Development Representative",
+            "url": "https://app.elly.ai/job-board/d37e77c0-2d03-402f-a9c4-b488e521be2f/cmmmqgbw00002l802xjxd8jns"
+          },
+          {
+            "title": "Generalist",
             "url": "https://app.elly.ai/job-board/d37e77c0-2d03-402f-a9c4-b488e521be2f"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-20",
         "source": "https://app.elly.ai/job-board/d37e77c0-2d03-402f-a9c4-b488e521be2f"
       }
     },
@@ -2959,7 +2967,7 @@
       "notes": "Founded 2022 as Insait IO; relocated HQ from Israel to Manhattan with this round. ARR up 5x in <18 months per CEO (TechCrunch). | Formerly Insait; careers on encr.ai via Comeet, all 4 roles sales (3 NYC). gainencore.ai careers page showed no openings.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-20",
       "founders": [
         {
           "name": "Dvir Ginzburg",
@@ -2971,20 +2979,20 @@
         }
       ],
       "contact": {
-        "type": "form",
-        "label": "Contact form",
+        "type": "linkedin",
+        "label": "Company LinkedIn",
         "value": null,
-        "url": "https://www.encr.ai/contact",
-        "source": "https://www.encr.ai/contact",
-        "as_of": "2026-12-01"
+        "url": "https://www.linkedin.com/company/encore-ai/",
+        "source": "https://www.encr.ai/careers",
+        "as_of": "2026-12-20"
       },
       "careers": {
         "url": "https://www.encr.ai/careers",
         "platform": "other",
-        "open_roles": 4,
-        "mba_friendly": false,
+        "open_roles": null,
+        "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-20",
         "source": "https://www.encr.ai/careers"
       }
     },
@@ -3031,7 +3039,7 @@
       "notes": "Cofounded by Peloton founder John Foley. Revenue doubling YoY. Aug 2026: new HQ at 119 W 24th St with room for 90+ employees. | 25 roles per careers page, mostly retail/production outside NYC; I read only the first part of the list. Co-founder status of Kushi/Feng comes from a 2022 press article.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-20",
       "founders": [
         {
           "name": "John Foley",
@@ -3069,15 +3077,19 @@
       "careers": {
         "url": "https://www.ernestarugs.com/careers",
         "platform": "greenhouse",
-        "open_roles": 25,
+        "open_roles": 20,
         "mba_friendly": true,
         "fit_roles": [
           {
             "title": "Senior Manager, Performance Marketing",
             "url": "https://www.ernestarugs.com/careers"
+          },
+          {
+            "title": "Director of Business Operations",
+            "url": "https://www.ernestarugs.com/careers"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-20",
         "source": "https://www.ernestarugs.com/careers"
       }
     },
@@ -3124,7 +3136,7 @@
       "notes": "Press release is datelined New York; LinkedIn lists HQ New York. | No careers page found on fission.xyz or via search. Bendit's founder status not confirmed, listed by title only.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-20",
       "founders": [
         {
           "name": "Jonathan Shaffer",
@@ -3204,7 +3216,7 @@
       "notes": "Roughly half of roles are clinical.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-20",
       "founders": [
         {
           "name": "Albert Katz",
@@ -3243,7 +3255,7 @@
             "url": "https://jobs.ashbyhq.com/flaglerhealth"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-20",
         "source": "https://jobs.ashbyhq.com/flaglerhealth"
       }
     },
@@ -8940,10 +8952,15 @@
       "careers": {
         "url": "https://feldera.com/careers",
         "platform": "company",
-        "open_roles": null,
-        "mba_friendly": null,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
+        "open_roles": 3,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Account Executive (United States, remote)",
+            "url": "https://feldera.com/careers"
+          }
+        ],
+        "as_of": "2026-12-20",
         "source": "https://feldera.com/careers"
       },
       "sources": [
@@ -8955,7 +8972,7 @@
       "notes": "BORDERLINE HQ: funding article says San Francisco-based; LinkedIn lists Palo Alto. Remote team. Round date is the article's September 2026 update (Sept 22). Careers page lists backend and account executive roles (not fully counted).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-20"
     },
     {
       "id": "artie",
@@ -9079,6 +9096,14 @@
           "x": null,
           "website": null,
           "source": "https://depthfirst.com/careers"
+        },
+        {
+          "name": "Andrea Michi",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://depthfirst.com/company"
         }
       ],
       "contact": {
@@ -9090,24 +9115,38 @@
         "as_of": "2026-12-01"
       },
       "careers": {
-        "url": "https://depthfirst.com/careers",
+        "url": "https://depthfirst.com/company#careers",
         "platform": "company",
-        "open_roles": null,
-        "mba_friendly": null,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": "https://depthfirst.com/careers"
+        "open_roles": 28,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Product Manager",
+            "url": "https://depthfirst.com/company#careers"
+          },
+          {
+            "title": "Growth Marketing, Inbound",
+            "url": "https://depthfirst.com/company#careers"
+          },
+          {
+            "title": "Field Marketing Lead",
+            "url": "https://depthfirst.com/company#careers"
+          }
+        ],
+        "as_of": "2026-12-20",
+        "source": "https://depthfirst.com/company"
       },
       "sources": [
         "https://depthfirst.com",
         "https://depthfirst.com/post/depthfirst-announces-40m-series-a-to-secure-the-worlds-software",
         "https://www.linkedin.com/company/depthfirst",
-        "https://depthfirst.com/careers"
+        "https://depthfirst.com/careers",
+        "https://depthfirst.com/company"
       ],
       "notes": "Careers page lists roles but they were not counted.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-20"
     },
     {
       "id": "cogent-security",
@@ -11061,7 +11100,7 @@
       "notes": "Borderline: the Jan 2025 seed release is datelined San Francisco but LinkedIn lists Palo Alto (both Bay Area); headcount is shrinking per LinkedIn; last round is Jan 2025 (the oldest eligible). Careers page embeds an Ashby board whose open roles could not be counted.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-20"
     },
     {
       "id": "voyage-labs",
@@ -13178,19 +13217,23 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/firstwork",
         "platform": "ashby",
-        "open_roles": 19,
+        "open_roles": 14,
         "mba_friendly": true,
         "fit_roles": [
           {
-            "title": "Strategy & Operations Lead, EMEA",
-            "url": "https://jobs.ashbyhq.com/firstwork/9705ddf7-bd9d-4a75-8f4b-bbc9e987329d"
+            "title": "Strategy and Operations Lead, EMEA",
+            "url": "https://jobs.ashbyhq.com/firstwork"
           },
           {
-            "title": "Strategy and Operations Lead, EMEA",
-            "url": "https://jobs.ashbyhq.com/firstwork/b2b587b6-b20f-447f-a45d-d029f43f3746"
+            "title": "Enterprise Account Executive (US)",
+            "url": "https://jobs.ashbyhq.com/firstwork"
+          },
+          {
+            "title": "Community & Content Manager, North America",
+            "url": "https://jobs.ashbyhq.com/firstwork"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-20",
         "source": "https://jobs.ashbyhq.com/firstwork"
       },
       "sources": [
@@ -13204,7 +13247,7 @@
       "notes": "YC S24. Series A reported Oct 21-22, 2026 by third parties (company post is undated in extracted text), so date is month-level. HQ San Francisco per LinkedIn and RONDA; many open roles are EMEA/New York/India-based, so the team is distributed.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-20"
     },
     {
       "id": "teamohana",
@@ -13486,23 +13529,24 @@
       ],
       "contact": null,
       "careers": {
-        "url": null,
-        "platform": "none",
-        "open_roles": null,
-        "mba_friendly": null,
+        "url": "https://embo.com/careers",
+        "platform": "company",
+        "open_roles": 8,
+        "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": null
+        "as_of": "2026-12-20",
+        "source": "https://embo.com/careers"
       },
       "sources": [
         "https://embo.com/",
         "https://www.dutchstartup.ai/en/nieuws/embo-raises-110-million-for-a-world-model-that-teaches-robots-physical-skills",
-        "https://www.citybiz.co/article/938875/robotics-firm-embo-raises-110m-seed-round-led-by-andreessen-horowitz/"
+        "https://www.citybiz.co/article/938875/robotics-firm-embo-raises-110m-seed-round-led-by-andreessen-horowitz/",
+        "https://embo.com/careers"
       ],
       "notes": "Round date 2026-11-23 per Dutchstartup; citybiz article dated 2026-11-30 calls it San Francisco-based. Very large seed; team size unknown.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-20"
     },
     {
       "id": "dream-labs",
@@ -19044,6 +19088,213 @@
       "status": "active",
       "added": "2026-12-19",
       "last_verified": "2026-12-19"
+    },
+    {
+      "id": "catharos",
+      "name": "Catharos",
+      "homepage": "https://catharos.com",
+      "value_prop": "Electrochemical direct air capture systems and flow batteries for long-duration energy storage, aimed at commercial-scale carbon removal.",
+      "sector": "Climate & Energy",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "notes": "Palo Alto HQ per the press release (GlobeNewswire dateline). $68M is a combined Seed and Series A with no lead named and no split, so the stage is recorded as Series A. Acquired Flux XII (Beijing operations; its Breezy board also lists Beijing roles, excluded). The four counted roles are the Oakland listings on catharos.com/careers.",
+      "status": "active",
+      "added": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "city": "SF Bay Area",
+      "city_detail": "Palo Alto",
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 68000000,
+        "date": "2026-12-18",
+        "lead": null,
+        "source": "https://www.globenewswire.com/news-release/2026/12/18/3424315/0/en/nobel-laureate-dr-steve-chu-s-catharos-raises-68-million-and-acquires-flux-xii-to-engineer-carbon-capture-for-commercial-deployment.html"
+      },
+      "total_raised_usd": 68000000,
+      "founders": [
+        {
+          "name": "Steve Chu",
+          "title": "Co-founder (Nobel laureate, former U.S. Secretary of Energy)",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.globenewswire.com/news-release/2026/12/18/3424315/0/en/nobel-laureate-dr-steve-chu-s-catharos-raises-68-million-and-acquires-flux-xii-to-engineer-carbon-capture-for-commercial-deployment.html"
+        },
+        {
+          "name": "Richard Klausner",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.globenewswire.com/news-release/2026/12/18/3424315/0/en/nobel-laureate-dr-steve-chu-s-catharos-raises-68-million-and-acquires-flux-xii-to-engineer-carbon-capture-for-commercial-deployment.html"
+        },
+        {
+          "name": "Naimish Patel",
+          "title": "CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.globenewswire.com/news-release/2026/12/18/3424315/0/en/nobel-laureate-dr-steve-chu-s-catharos-raises-68-million-and-acquires-flux-xii-to-engineer-carbon-capture-for-commercial-deployment.html"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Media email",
+        "value": "media@catharos.com",
+        "url": "mailto:media@catharos.com",
+        "source": "https://www.globenewswire.com/news-release/2026/12/18/3424315/0/en/nobel-laureate-dr-steve-chu-s-catharos-raises-68-million-and-acquires-flux-xii-to-engineer-carbon-capture-for-commercial-deployment.html",
+        "as_of": "2026-12-20"
+      },
+      "careers": {
+        "url": "https://catharos.com/careers",
+        "platform": "other",
+        "open_roles": 4,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-20",
+        "source": "https://catharos.com/careers"
+      },
+      "sources": [
+        "https://catharos.com",
+        "https://www.globenewswire.com/news-release/2026/12/18/3424315/0/en/nobel-laureate-dr-steve-chu-s-catharos-raises-68-million-and-acquires-flux-xii-to-engineer-carbon-capture-for-commercial-deployment.html",
+        "https://catharos.com/careers",
+        "https://catharos.com/what-we-re-building"
+      ]
+    },
+    {
+      "id": "resolvd",
+      "name": "Resolvd",
+      "homepage": "https://resolvd.ai",
+      "value_prop": "AI workers that resolve hospital supply chain exceptions, rebates and contract compliance end to end for health systems.",
+      "sector": "Health & Bio",
+      "neighborhood": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "notes": "New York, NY dateline (company press release, Dec 3 2026); site footer lists New York, NY. No headcount, founding year or total raised in fetched sources. Single open role (AI Engineer) on the company careers page.",
+      "status": "active",
+      "added": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "city": "NYC",
+      "city_detail": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 7000000,
+        "date": "2026-12-03",
+        "lead": "Flare Capital Partners",
+        "source": "https://www.resolvd.ai/blog/resolvd-raises-7m-seed"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Ananth Manivannan",
+          "title": "Founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.resolvd.ai/blog/resolvd-raises-7m-seed"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/resolvdai",
+        "source": "https://www.linkedin.com/company/resolvdai",
+        "as_of": "2026-12-20"
+      },
+      "careers": {
+        "url": "https://resolvd.ai/careers",
+        "platform": "company",
+        "open_roles": 1,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-20",
+        "source": "https://resolvd.ai/careers"
+      },
+      "sources": [
+        "https://resolvd.ai",
+        "https://www.resolvd.ai/blog/resolvd-raises-7m-seed",
+        "https://www.finsmes.com/2026/12/resolvd-raises-7m-in-seed-funding.html",
+        "https://resolvd.ai/careers"
+      ]
+    },
+    {
+      "id": "quadrillion",
+      "name": "Quadrillion",
+      "homepage": "https://quadrillion.ai",
+      "value_prop": "Qualia, an autonomous research agent that plans and runs experiments for days, built on its own research model, Lemma.",
+      "sector": "AI Applications",
+      "neighborhood": null,
+      "founded": 2025,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "notes": "Based in New York City per Dealroom and Startup Researcher; all open roles are New York City on-site. Founding year 2025 per both. Customer claims in the launch coverage are company-reported and not used here.",
+      "status": "active",
+      "added": "2026-12-20",
+      "last_verified": "2026-12-20",
+      "city": "NYC",
+      "city_detail": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 18500000,
+        "date": "2026-12-02",
+        "lead": "Audacious Ventures and Conviction",
+        "source": "https://dealroom.co/news/177887-quadrillion-raises-18-5m-seed-to-put-research-agents-to-work/"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "E Chi",
+          "title": "Founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.startupresearcher.com/news/quadrillion-raises-us-18-5-million-seed-round-for-qualia"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/quadrillion-labs",
+        "platform": "ashby",
+        "open_roles": 6,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-20",
+        "source": "https://careers.quadrillion.ai/"
+      },
+      "sources": [
+        "https://quadrillion.ai",
+        "https://dealroom.co/news/177887-quadrillion-raises-18-5m-seed-to-put-research-agents-to-work/",
+        "https://www.startupresearcher.com/news/quadrillion-raises-us-18-5-million-seed-round-for-qualia",
+        "https://careers.quadrillion.ai/"
+      ]
     }
   ]
 }

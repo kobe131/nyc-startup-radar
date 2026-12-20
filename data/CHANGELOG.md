@@ -2,6 +2,16 @@
 
 Newest first. One line per added, updated, or retired company.
 
+## 2026-12-20
+
+- Added Catharos (SF Bay Area, Palo Alto, Seed + Series A, $68M combined, no lead named, https://www.globenewswire.com/news-release/2026/12/18/3424315/0/en/nobel-laureate-dr-steve-chu-s-catharos-raises-68-million-and-acquires-flux-xii-to-engineer-carbon-capture-for-commercial-deployment.html)
+- Added Resolvd (NYC, Seed, $7M led by Flare Capital Partners, https://www.resolvd.ai/blog/resolvd-raises-7m-seed)
+- Added Quadrillion (NYC, Seed, $18.5M led by Audacious Ventures and Conviction, https://dealroom.co/news/177887-quadrillion-raises-18-5m-seed-to-put-research-agents-to-work/)
+- Updated careers: Elly open roles 8 → 13 (company job board); Ernesta 25 → 20 (company careers page); Firstwork 19 → 14 (Ashby board); Feldera n/a → 3 (company careers page, one sales role); depthfirst n/a → 28 (company page, URL moved to depthfirst.com/company#careers); Embo careers n/a → company page with 8 roles (none MBA-fit); Encore open-role count 4 → n/a (careers page did not render, company LinkedIn added as contact), all 2026-12-20
+- Updated founders: depthfirst added Andrea Michi as co-founder (depthfirst.com/company founders section)
+- Re-verified homepages and careers (no changes beyond the date) for Fission (no careers page), Flagler Health (20 roles) and Final Round AI (careers page lists no roles, count left n/a)
+- Skipped Perfect (SF seed, $70M led by Index; no first-party homepage found), Manifest (Seed $60M; HQ not confirmed), Vertical (Seed $15M; Europe-based), TableLabs ($1M SEC filing only), Physical Intelligence, Doppel, 1AU and Databricks-scale rounds (too late-stage)
+
 ## 2026-12-19
 
 - Added Crux (NYC, Series C, $100M led by G2 Venture Partners and CalSTRS, https://www.einpresswire.com/article/963214226/crux-announces-100-million-series-c-led-by-g2-venture-partners-calstrs-to-modernize-financing-for-us-energy-buildout)
