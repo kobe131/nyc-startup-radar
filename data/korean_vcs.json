@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-21",
   "firms": [
     {
       "id": "altos-ventures",
@@ -101,14 +101,14 @@
         "city": "Seoul",
         "country": "South Korea",
         "source": "http://www.kbic.co.kr/main/network",
-        "as_of": "2026-12-01"
+        "as_of": "2026-12-21"
       },
       "us_offices": [
         {
           "city": "Cambridge",
           "state": "MA",
           "source": "http://www.kbic.co.kr/main/network",
-          "as_of": "2026-12-01"
+          "as_of": "2026-12-21"
         }
       ],
       "us_presence_note": "Boston-area branch (1 Main Street, Suite #1150, Cambridge, MA) opened in 2023 to source US biotech deals directly; overseas assets ~30% of portfolio. KB Financial Group subsidiary. No New York presence found.",
@@ -181,7 +181,7 @@
         "as_of": "2026-12-01"
       },
       "notes": "Type changed from VC to CVC (subsidiary of KB Financial Group; KB Investment is a captive-affiliated VC). Removed Xpanner (press release dateline is Santa Fe Springs, CA and Seoul; founded in Korea, HQ not clearly US). Bright Peak Therapeutics (named in thebell, KB in Series C per Silverwood) and Crystalys Therapeutics (Ethan Shin LinkedIn post) not listed: US HQ not verified. Ethan Shin (Managing Director, Cambridge MA, LinkedIn linkedin.com/in/ethan-shin-5797b881) works in Boston but no source says he heads it. Kuk's us_lead role: thebell says he leads the Korea and Boston bio teams; his LinkedIn says he commutes between Korea and Boston; team page lists him as CIO.",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "atinum-investment",
@@ -194,7 +194,7 @@
         "city": "Seoul",
         "country": "South Korea",
         "source": "https://www.atinuminvest.co.kr/en/contact-en",
-        "as_of": "2026-12-01"
+        "as_of": "2026-12-21"
       },
       "us_offices": [],
       "us_presence_note": "No operating US office yet. Thebell (Nov 17, 2026, paywalled; snippet read) reports a 100%-owned Delaware subsidiary 'Atinum Investment US' formed May 13, 2026 with no local base; NewsTop (Jul 29, 2026) says a first US branch is being set up, location undisclosed. No New York office, though portfolio company LinqAlpha is NYC-headquartered.",
@@ -203,7 +203,7 @@
         "usd": 1400000000,
         "note": "As stated on firm site: '$1.4B+ Current AUM'",
         "source": "https://www.atinuminvest.co.kr/en/home-en",
-        "as_of": "2026-12-01"
+        "as_of": "2026-12-21"
       },
       "stages": [
         "Series B",
@@ -274,7 +274,7 @@
         "as_of": "2026-12-01"
       },
       "notes": "Firm team page lists three CEO-titled leaders; Shin is CEO/Vice Chairman. No leader LinkedIn URL seen unambiguously (two different 'DooJin Maeng' profiles appear in search with differing titles, so none is recorded). Firm company LinkedIn page: https://kr.linkedin.com/company/atinum-investment (seen in search). Apptronik and Subtle Medical are on the firm's portfolio page; Apptronik investment confirmed by KED Global.",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "samsung-ventures",
@@ -294,7 +294,7 @@
           "city": "Silicon Valley",
           "state": "CA",
           "source": "https://www.samsungventures.com/en/company.do",
-          "as_of": "2026-12-01"
+          "as_of": "2026-12-21"
         },
         {
           "city": "Boston",
@@ -372,7 +372,7 @@
         "as_of": "2026-12-01"
       },
       "notes": "The firm runs two mirror domains (samsungventures.com and samsungventure.co.kr) with the same content. Firm site names CEO Jonghyuk Lee (appointed 2025); fnnews (Nov 30, 2026) reports his term was extended. US-team people seen on LinkedIn in search (Michael Pachos, Managing Director; Siddharth Gupta, Managing Director; Jihong Kim, VP/MD Samsung Ventures America) were not added because no source states who heads the US team; Sung Hoon Yang's LinkedIn says he led the Menlo Park office but now appears as Head of Deep Tech Investment Office at HQ. Portfolio HQ cities for Anthropic not stated on firm pages.",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "lg-technology-ventures",
@@ -385,14 +385,14 @@
         "city": "Santa Clara",
         "country": "United States",
         "source": "https://www.lgtechventures.com/en/contact",
-        "as_of": "2026-12-01"
+        "as_of": "2026-12-21"
       },
       "us_offices": [
         {
           "city": "Santa Clara",
           "state": "CA",
           "source": "https://www.lgtechventures.com/en/contact",
-          "as_of": "2026-12-01"
+          "as_of": "2026-12-21"
         }
       ],
       "us_presence_note": "US-based LG Group CVC (founded 2018, 'headquartered in Silicon Valley' per firm site; office at 2755 Great America Way, Suite 425, Santa Clara, CA per its contact page). The contact page lists only the California office; no New York office found.",
@@ -459,7 +459,7 @@
         "as_of": "2026-12-01"
       },
       "notes": "AUM left null: no firm-published figure. Dong-Su Kim's LinkedIn headline says '$425M AUM'; an Ayna Insights podcast blurb (Sep 15, 2025) says 'nearly $900M'; neither is firm or press-verified. Claroty (previously listed) removed: source describes it as an Israeli company. Figure AI's HQ city is not stated in the cited source (KoreaJoongAng Daily says its HQ is in California). Firm's US HQ is the Santa Clara office; the firm site says 'Silicon Valley'.",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "lotte-ventures",
@@ -479,7 +479,7 @@
           "city": "San Francisco",
           "state": "CA",
           "source": "https://www.lotteventures.us/",
-          "as_of": "2026-12-01"
+          "as_of": "2026-12-21"
         }
       ],
       "us_presence_note": "Lotte Ventures U.S. (595 Pacific Ave., 4th Floor, San Francisco, CA 94133) opened in 2023 and focuses on seed to Series A (LinkedIn page); firm site lists US, Japan and Vietnam bases. Head of U.S. Leo Ahn left for Octen AI (his LinkedIn post, Sep 2026). No New York office; several portfolio companies are NYC-based.",
@@ -541,7 +541,7 @@
         "as_of": "2026-12-01"
       },
       "notes": "Previous CEO Jeon Young-min was replaced; firm team page lists Kim Seung-wook as CEO (also GCV Powerlist 2025). Contact emails: Seoul startup@lotte.net (firm footer); US admin@lotteventures.us (US site footer). Nuvig Therapeutics (listed by Gaebler) excluded: the press release is from Lotte Holdings' (Japan) CVC, not Lotte Ventures Korea. Lotte Ventures US team members other than Leo Ahn were not found.",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "hanwha-asset-management-usa",
