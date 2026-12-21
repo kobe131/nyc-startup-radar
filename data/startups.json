@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "companies": [
     {
       "id": "257",
@@ -3297,7 +3297,7 @@
       "notes": "Amount from AlleyWatch headline ('Raises $15M'); date is the report date; lead not found. Dealroom lists New York City. | Role list not readable on careers page; YC listing shows only Customer Success Manager (NYC); LinkedIn mentions GTM roles like Account Associate.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-21",
       "founders": [
         {
           "name": "Sohan Choudhury",
@@ -3327,7 +3327,7 @@
       "careers": {
         "url": "https://flintk12.com/careers",
         "platform": "company",
-        "open_roles": null,
+        "open_roles": 1,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -3335,7 +3335,7 @@
             "url": "https://flintk12.com/careers/customer-success-manager"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-21",
         "source": "https://flintk12.com/careers"
       }
     },
@@ -3382,7 +3382,7 @@
       "notes": "Press release says headquartered in New York and hiring GTM and engineering. Homepage fetch rendered an error page but the domain and llms.txt link match the press release. | Careers page shows Software Engineer role; full list not counted.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-21",
       "founders": [
         {
           "name": "Thomas Neckel",
@@ -3415,7 +3415,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-21",
         "source": "https://fragment.dev/careers"
       }
     },
@@ -3454,7 +3454,7 @@
       "notes": "Dealroom shows June 2026 with no day. Serves about 30 mid-market and enterprise customers. | Two roles listed: Demand Generation Manager and Senior Account Executive.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-21",
       "founders": [
         {
           "name": "Will Messina",
@@ -3484,15 +3484,23 @@
       "careers": {
         "url": "https://www.grailpay.com/career/grailpay-team",
         "platform": "company",
-        "open_roles": 2,
+        "open_roles": 5,
         "mba_friendly": true,
         "fit_roles": [
           {
+            "title": "GTM Engineer",
+            "url": "https://www.grailpay.com/careers/gtm-engineer"
+          },
+          {
             "title": "Demand Generation Manager",
-            "url": "https://www.grailpay.com/career/grailpay-team#open-roles"
+            "url": "https://www.grailpay.com/careers/demand-generation-manager"
+          },
+          {
+            "title": "Enterprise Account Executive",
+            "url": "https://www.grailpay.com/careers/enterprise-account-executive"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-21",
         "source": "https://www.grailpay.com/career/grailpay-team"
       }
     },
@@ -3533,7 +3541,7 @@
       "notes": "Headcount went 14 to ~60 but the period is not stated, so no growth pct set. Expanding Flatiron footprint and hiring FDEs. | Ashby board shows 1 role; company About page also lists a Senior Software Engineer, Fullstack (also on hatz-ai.breezy.hr).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-21",
       "founders": [
         {
           "name": "Jimmy Hatzell",
@@ -3564,7 +3572,7 @@
             "url": "https://jobs.ashbyhq.com/hatz-ai/7fd51bee-3f63-4bf9-aa79-9942c1d5cd72"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-21",
         "source": "https://jobs.ashbyhq.com/hatz-ai"
       }
     },
@@ -3605,7 +3613,7 @@
       "notes": "Founded in New York in 2022 per CEO post; Tether participated. | All 6 roles NYC on-site.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-21",
       "founders": [
         {
           "name": "Zach Walsh",
@@ -3628,7 +3636,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/hifi",
         "platform": "ashby",
-        "open_roles": 6,
+        "open_roles": 7,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -3644,7 +3652,7 @@
             "url": "https://jobs.ashbyhq.com/hifi/3e23cea8-0e01-47dc-b662-41745f76fff7"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-21",
         "source": "https://jobs.ashbyhq.com/hifi"
       }
     },
@@ -8515,10 +8523,10 @@
       "careers": {
         "url": "https://www.northstar.security/careers",
         "platform": "company",
-        "open_roles": null,
-        "mba_friendly": null,
+        "open_roles": 1,
+        "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-21",
         "source": "https://www.northstar.security/careers"
       },
       "sources": [
@@ -8529,7 +8537,7 @@
       "notes": "BORDERLINE HQ: funding article says San Francisco company; company LinkedIn lists San Mateo, California. Both Bay Area. Only one source (aggregator) for the round; headcount not found.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "infinity",
@@ -8581,9 +8589,9 @@
         "url": "https://infinity.inc/careers",
         "platform": "company",
         "open_roles": 7,
-        "mba_friendly": null,
+        "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-21",
         "source": "https://infinity.inc/careers"
       },
       "sources": [
@@ -8595,7 +8603,7 @@
       "notes": "Seed at $100M post-money; lead investor not named (Touring Capital 'significant participation'). Careers page: 7 open roles, 6 engineering.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "inferact",
@@ -8649,7 +8657,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-21",
         "source": "https://inferact.ai/careers"
       },
       "sources": [
@@ -8661,7 +8669,7 @@
       "notes": "Very large seed ($150M); lead not captured. Round source is a crypto-news site; HQ San Francisco per it and LinkedIn.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "metano",
@@ -8711,7 +8719,7 @@
             "url": "https://metano.ai/careers"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-21",
         "source": "https://metano.ai/careers"
       },
       "sources": [
@@ -8723,7 +8731,7 @@
       "notes": "HQ San Jose per company announcement dateline and LinkedIn. Brand new (emerged from stealth Nov 2026); founders not found.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "crafting",
@@ -9293,7 +9301,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-21",
         "source": null
       },
       "sources": [
@@ -9304,7 +9312,7 @@
       "notes": "HQ San Francisco per VC Tavern. Headcount not found. No careers page found at standard paths.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-21"
     },
     {
       "id": "afterquery",
@@ -19295,6 +19303,352 @@
         "https://www.startupresearcher.com/news/quadrillion-raises-us-18-5-million-seed-round-for-qualia",
         "https://careers.quadrillion.ai/"
       ]
+    },
+    {
+      "id": "goodfire",
+      "name": "Goodfire",
+      "homepage": "https://www.goodfire.ai",
+      "value_prop": "Interpretability research lab that audits, debugs and aligns frontier AI models, embedding inside labs including OpenAI.",
+      "sector": "AI Infrastructure",
+      "neighborhood": null,
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2024,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series C",
+        "amount_usd": 200000000,
+        "date": "2026-12-15",
+        "lead": "NEA",
+        "source": "https://www.goodfire.ai/blog/our-series-c"
+      },
+      "total_raised_usd": 407000000,
+      "founders": [
+        {
+          "name": "Eric Ho",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+        },
+        {
+          "name": "Dan Balsam",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://research.contrary.com/report/goodfire"
+        },
+        {
+          "name": "Tom McGrath",
+          "title": "Co-founder & Chief Scientist",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://research.contrary.com/report/goodfire"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://www.goodfire.ai/careers",
+        "platform": "company",
+        "open_roles": 16,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Policy Lead",
+            "url": "https://www.goodfire.ai/careers"
+          },
+          {
+            "title": "Head of Brand & Communications",
+            "url": "https://www.goodfire.ai/careers"
+          },
+          {
+            "title": "Product Marketing Lead",
+            "url": "https://www.goodfire.ai/careers"
+          }
+        ],
+        "as_of": "2026-12-21",
+        "source": "https://www.goodfire.ai/careers"
+      },
+      "sources": [
+        "https://www.goodfire.ai",
+        "https://www.goodfire.ai/blog/our-series-c",
+        "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+        "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-21-26/",
+        "https://research.contrary.com/report/goodfire",
+        "https://www.goodfire.ai/careers"
+      ],
+      "notes": "Series C led by NEA at a reported $2.1B valuation (TechCrunch citing Semafor). HQ San Francisco per goodfire.ai/about. Total raised $407M per AlleyWatch weekly report; company says over $400M. Careers page lists 16 openings including two 'General Interest' applications. Headcount not stated by a first-party source, left n/a.",
+      "status": "active",
+      "added": "2026-12-21",
+      "last_verified": "2026-12-21"
+    },
+    {
+      "id": "brain-co",
+      "name": "Brain Co.",
+      "homepage": "https://brain.co",
+      "value_prop": "Deploys AI agents inside insurers, banks, real estate firms and governments to run workflows like underwriting, claims and permitting.",
+      "sector": "AI Applications",
+      "neighborhood": null,
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 150000000,
+        "date": "2026-12-08",
+        "lead": "Kleiner Perkins",
+        "source": "https://brain.co/blog/brain-co-raises-150-million-series-b"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Dan Ashton",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://brain.co/blog/brain-co-raises-150-million-series-b"
+        },
+        {
+          "name": "Revant Kapoor",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.linkedin.com/posts/founder-reporter_brainco-enterpriseai-aiagents-activity-7536814540500533249-VHTU"
+        },
+        {
+          "name": "Mircea Pașoi",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.linkedin.com/posts/founder-reporter_brainco-enterpriseai-aiagents-activity-7536814540500533249-VHTU"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/brainco",
+        "platform": "ashby",
+        "open_roles": 38,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "BizOps",
+            "url": "https://jobs.ashbyhq.com/brainco"
+          },
+          {
+            "title": "GTM Lead",
+            "url": "https://jobs.ashbyhq.com/brainco"
+          },
+          {
+            "title": "Product Manager",
+            "url": "https://jobs.ashbyhq.com/brainco"
+          }
+        ],
+        "as_of": "2026-12-21",
+        "source": "https://jobs.ashbyhq.com/brainco"
+      },
+      "sources": [
+        "https://brain.co",
+        "https://brain.co/blog/brain-co-raises-150-million-series-b",
+        "https://www.linkedin.com/posts/founder-reporter_brainco-enterpriseai-aiagents-activity-7536814540500533249-VHTU",
+        "https://jobs.ashbyhq.com/brainco"
+      ],
+      "notes": "Series B at a $1B valuation. HQ San Francisco per the press-release dateline; the company also lists offices in New York, London, Abu Dhabi and Doha. Total raised and founding year not stated in fetched sources. Co-founders beyond the CEO per a LinkedIn post by Founder Reporter.",
+      "status": "active",
+      "added": "2026-12-21",
+      "last_verified": "2026-12-21"
+    },
+    {
+      "id": "datologyai",
+      "name": "DatologyAI",
+      "homepage": "https://www.datologyai.com",
+      "value_prop": "Data curation platform that builds high-quality training datasets so enterprises can train and own specialized AI models.",
+      "sector": "AI Infrastructure",
+      "neighborhood": null,
+      "city": "SF Bay Area",
+      "city_detail": "San Mateo",
+      "founded": 2023,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 100000000,
+        "date": "2026-12-07",
+        "lead": "Bain Capital Ventures and New Enterprise Associates",
+        "source": "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Ari Morcos",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/arimorcos",
+          "x": null,
+          "website": "http://www.arimorcos.com/",
+          "source": "https://www.datologyai.com/about"
+        },
+        {
+          "name": "Bogdan Gaza",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.datologyai.com/about"
+        },
+        {
+          "name": "Matthew Leavitt",
+          "title": "Co-founder & Chief Science Officer",
+          "linkedin": null,
+          "x": null,
+          "website": "https://mleavitt.net/",
+          "source": "https://www.therecursive.com/datologyai-co-founded-by-romanian-engineer-bogdan-gaza-raises-eur86m-at-a-1b-dollars-valuation/"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://www.datologyai.com/careers",
+        "platform": "company",
+        "open_roles": 18,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Product Manager",
+            "url": "https://www.datologyai.com/careers/3a85fc73-c989-450d-93da-058376463e82"
+          },
+          {
+            "title": "People Operations Manager",
+            "url": "https://www.datologyai.com/careers/96893f84-c9e3-44c5-8d22-adf45c6823ff"
+          },
+          {
+            "title": "AI Developer Experience & Media Lead",
+            "url": "https://www.datologyai.com/careers/4088fa05-de51-45ac-a7bf-fd8fafd8cb5a"
+          }
+        ],
+        "as_of": "2026-12-21",
+        "source": "https://www.datologyai.com/careers"
+      },
+      "sources": [
+        "https://www.datologyai.com",
+        "https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html",
+        "https://www.datologyai.com/about",
+        "https://www.datologyai.com/careers",
+        "https://www.therecursive.com/datologyai-co-founded-by-romanian-engineer-bogdan-gaza-raises-eur86m-at-a-1b-dollars-valuation/"
+      ],
+      "notes": "Series B at a $1B valuation. Press release says headquartered in San Mateo and the careers page labels it 'San Mateo HQ' (The Recursive says Redwood City). Release says revenue grew tenfold and the team doubled; no headcount number given. Total raised not stated in fetched sources.",
+      "status": "active",
+      "added": "2026-12-21",
+      "last_verified": "2026-12-21"
+    },
+    {
+      "id": "scaledown",
+      "name": "ScaleDown",
+      "homepage": "https://www.scaledown.ai",
+      "value_prop": "Small task-specific models for classification, extraction and tool calling that run far cheaper and faster than frontier LLMs.",
+      "sector": "AI Infrastructure",
+      "neighborhood": null,
+      "city": "NYC",
+      "city_detail": null,
+      "founded": 2025,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Pre-seed",
+        "amount_usd": 5000000,
+        "date": "2026-12",
+        "lead": "Menlo Ventures",
+        "source": "https://alleywatch.com/2026/12/scaledown-ai-inference-cost-specialized-constrained-decoding-models-task-specific-infrastructure-optimization-neal-patel-soham-chatterjee/"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Neal Patel",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://alleywatch.com/2026/12/scaledown-ai-inference-cost-specialized-constrained-decoding-models-task-specific-infrastructure-optimization-neal-patel-soham-chatterjee/"
+        },
+        {
+          "name": "Soham Chatterjee",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://alleywatch.com/2026/12/scaledown-ai-inference-cost-specialized-constrained-decoding-models-task-specific-infrastructure-optimization-neal-patel-soham-chatterjee/"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": "ScaleDown",
+        "url": "https://www.linkedin.com/company/scaledown-ai",
+        "source": "https://www.scaledown.ai/about",
+        "as_of": "2026-12-21"
+      },
+      "careers": {
+        "url": "https://scaledown.ai/careers",
+        "platform": "company",
+        "open_roles": 3,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Founding Generalist",
+            "url": "https://scaledown.ai/careers/founding-generalist"
+          }
+        ],
+        "as_of": "2026-12-21",
+        "source": "https://scaledown.ai/careers"
+      },
+      "sources": [
+        "https://www.scaledown.ai",
+        "https://alleywatch.com/2026/12/scaledown-ai-inference-cost-specialized-constrained-decoding-models-task-specific-infrastructure-optimization-neal-patel-soham-chatterjee/",
+        "https://www.scaledown.ai/about",
+        "https://scaledown.ai/careers"
+      ],
+      "notes": "$5M pre-seed led by Menlo Ventures per AlleyWatch (NYC coverage; day of announcement not shown, so month only). Company is hiring in New York; one co-founder is based in Berlin and the other in New York. Founded Nov 2025 per the same interview. Total raised not stated.",
+      "status": "active",
+      "added": "2026-12-21",
+      "last_verified": "2026-12-21"
     }
   ]
 }

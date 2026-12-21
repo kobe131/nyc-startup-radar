@@ -2,6 +2,16 @@
 
 Newest first. One line per added, updated, or retired company.
 
+## 2026-12-21
+
+- Added Goodfire (SF Bay Area, San Francisco, Series C, $200M led by NEA, https://www.goodfire.ai/blog/our-series-c)
+- Added Brain Co. (SF Bay Area, San Francisco, Series B, $150M led by Kleiner Perkins, https://brain.co/blog/brain-co-raises-150-million-series-b)
+- Added DatologyAI (SF Bay Area, San Mateo, Series B, $100M co-led by Bain Capital Ventures and NEA, https://www.prnewswire.com/news-releases/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data-302958381.html)
+- Added ScaleDown (NYC, Pre-seed, $5M led by Menlo Ventures, https://alleywatch.com/2026/12/scaledown-ai-inference-cost-specialized-constrained-decoding-models-task-specific-infrastructure-optimization-neal-patel-soham-chatterjee/)
+- Updated careers: Flint open roles n/a → 1 (company careers page, Customer Success Manager); GrailPay 2 → 5 (company careers page, now lists GTM Engineer, Demand Generation Manager and three AE roles); HIFI 6 → 7 (Ashby board); Northstar Security n/a → 1 (company careers page, ML Engineer only, no MBA-fit role); Infinity MBA-fit flag set to false (all 7 roles are engineering or research), all 2026-12-21
+- Re-verified homepages and careers (no changes beyond the date) for Fragment (page lists roles but count not readable, left n/a), Hatz AI (1 role), Inferact (no role list, count left n/a), Metano (2 roles) and Kilo Code (no careers page found)
+- Skipped SuperDial (Series B $38.5M; press dateline San Francisco but AlleyWatch says Burlingame, HQ not clear), Freebuff (Series A $13.3M; no founder or round source fetched), Aurascape, Plumber, All Purpose and Zoomlogi (not verified in time), Physical Intelligence, Cyera and Ramp (too late-stage)
+
 ## 2026-12-20
 
 - Added Catharos (SF Bay Area, Palo Alto, Seed + Series A, $68M combined, no lead named, https://www.globenewswire.com/news-release/2026/12/18/3424315/0/en/nobel-laureate-dr-steve-chu-s-catharos-raises-68-million-and-acquires-flux-xii-to-engineer-carbon-capture-for-commercial-deployment.html)
