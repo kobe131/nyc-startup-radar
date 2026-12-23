@@ -2,6 +2,15 @@
 
 Newest first. One line per added, updated, or retired company.
 
+## 2026-12-23
+
+- Added Westmag (SF Bay Area, South San Francisco, Series A, $80M co-led by Andreessen Horowitz and Lightspeed, https://www.westmag.com/series-a)
+- Added Lenora Health (NYC, Series A, $7.5M led by Edison Partners, https://www.edisonpartners.com/blog/lenora-health-raises-7.5-million-led-by-edison-partners-to-help-mid-market-companies-bring-healthcare-in-house)
+- Added Loops (NYC, Series A, $5M led by Springdale Ventures, https://www.beautyindependent.com/loops-raises-5m-funding-face-masks/)
+- Updated careers: Hook open roles 8 → 10; Hyphenate 15 → 20; Kalepa 12 → 17; Simple AI 11 → 9 (Ashby and Greenhouse boards, 2026-12-23); Sela careers URL moved to sela.io/company/careers, open roles n/a → 15 (Ashby-backed list, MBA-fit flag set), Sela headcount 17 → 23 (careers page, 2026-12-23)
+- Re-verified homepages and careers (no changes beyond the date) for Jedify (4 roles), Lumaril (5 roles), Orthogonal (3 roles, board URL now www.orthogonal.com/careers), SciFin and Newo (no careers page found)
+- Skipped Kira ($35M Series B; HQ conflict: Palo Alto per AlleyWatch/Venture5 vs. New York per VC News Daily), Cyera, Physical Intelligence, Ramp (too late-stage), SuperDial, Aurascape (HQ/stage unclear, already skipped earlier); Launchpoint, NetBox Labs, Spectral Labs, Ellipsis Health, Goodfire and Crux already on the radar
+
 ## 2026-12-21
 
 - Added Goodfire (SF Bay Area, San Francisco, Series C, $200M led by NEA, https://www.goodfire.ai/blog/our-series-c)

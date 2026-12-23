@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-23",
   "companies": [
     {
       "id": "257",
@@ -3699,7 +3699,7 @@
       "notes": "Total is 'north of $16M' per Digital Music News. Active users grew 45x in 12 months. Licensing deals with UMG, Downtown and others. | Internship roles available.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-23",
       "founders": [
         {
           "name": "Gaurav Sharma",
@@ -3721,19 +3721,23 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/hookmusic",
         "platform": "ashby",
-        "open_roles": 8,
+        "open_roles": 10,
         "mba_friendly": true,
         "fit_roles": [
           {
-            "title": "Product Intern (NYC)",
-            "url": "https://jobs.ashbyhq.com/hookmusic"
+            "title": "Social Media Lead (NYC)",
+            "url": "https://jobs.ashbyhq.com/hookmusic/07f1c352-365e-4887-9472-92c5656e43da"
           },
           {
-            "title": "Social Media Lead (NYC)",
-            "url": "https://jobs.ashbyhq.com/hookmusic"
+            "title": "Product Intern (NYC)",
+            "url": "https://jobs.ashbyhq.com/hookmusic/fb45d28d-625f-490d-8a59-701d53fa22c1"
+          },
+          {
+            "title": "Content Licensing Intern (NYC)",
+            "url": "https://jobs.ashbyhq.com/hookmusic/66339265-ef2f-4c67-976a-ba59e6a14484"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-23",
         "source": "https://jobs.ashbyhq.com/hookmusic"
       }
     },
@@ -3775,7 +3779,7 @@
       "notes": "Company reports 86x revenue growth in the past 12 months. Founded 2024 per the funding article; LinkedIn lists 2025. | Formerly Maximor. 13 of 15 roles in NYC.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-23",
       "founders": [
         {
           "name": "Ramnandan Krishnamurthy",
@@ -3805,23 +3809,23 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/Hyphenate",
         "platform": "ashby",
-        "open_roles": 15,
+        "open_roles": 20,
         "mba_friendly": true,
         "fit_roles": [
           {
-            "title": "Startup Generalist (New Grad)",
-            "url": "https://jobs.ashbyhq.com/Hyphenate/b75360eb-63dc-4cb0-99b7-67e25986c584"
-          },
-          {
-            "title": "Founding Sr. Product Marketing Manager",
-            "url": "https://jobs.ashbyhq.com/Hyphenate/54b457bf-dfaf-451d-9742-32021a3835b1"
+            "title": "Startup Generalist",
+            "url": "https://jobs.ashbyhq.com/hyphenate/b75360eb-63dc-4cb0-99b7-67e25986c584"
           },
           {
             "title": "Founding Content Marketing Manager",
-            "url": "https://jobs.ashbyhq.com/Hyphenate/da54a4bb-61f6-4693-ac42-94a60a4e475d"
+            "url": "https://jobs.ashbyhq.com/hyphenate/da54a4bb-61f6-4693-ac42-94a60a4e475d"
+          },
+          {
+            "title": "Private Equity Partnerships Lead",
+            "url": "https://jobs.ashbyhq.com/hyphenate/b8f28d2f-ba42-482f-91aa-2caaacef2f0e"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-23",
         "source": "https://jobs.ashbyhq.com/Hyphenate"
       }
     },
@@ -3862,7 +3866,7 @@
       "notes": "Total is 'more than $33M' per Pulse 2 (floor). Flatiron and founding year 2023 per NY Business Journal headline/snippet. | Roles are AI Engineer, Data Scientist (Tel Aviv), AI Solutions Engineer and Account Executive (NYC).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-23",
       "founders": [
         {
           "name": "Assaf Henkin",
@@ -3895,7 +3899,7 @@
         "open_roles": 4,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-23",
         "source": "https://jedify.com/careers/"
       }
     },
@@ -3936,7 +3940,7 @@
       "notes": "Press release dateline New York. Says it tripled revenue and customers over the past year and plans to double headcount in 2027. Cash-flow positive 2+ years. | Business roles are senior; no internship listed. Hillman founder status from his LinkedIn headline (Co-Founder at Kalepa).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-23",
       "founders": [
         {
           "name": "Paul Monasterio",
@@ -3966,19 +3970,23 @@
       "careers": {
         "url": "https://job-boards.greenhouse.io/kalepa",
         "platform": "greenhouse",
-        "open_roles": 12,
+        "open_roles": 17,
         "mba_friendly": true,
         "fit_roles": [
           {
-            "title": "Senior Manager, Revenue Operations (New York, hybrid)",
+            "title": "Senior Manager, Revenue Strategy and Operations (New York, hybrid)",
             "url": "https://job-boards.greenhouse.io/kalepa/jobs/6207812004"
           },
           {
             "title": "Strategic Partnerships Manager",
             "url": "https://job-boards.greenhouse.io/kalepa/jobs/5983587004"
+          },
+          {
+            "title": "Senior Demand Generation Manager (New York, hybrid)",
+            "url": "https://job-boards.greenhouse.io/kalepa/jobs/6279480004"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-23",
         "source": "https://job-boards.greenhouse.io/kalepa"
       }
     },
@@ -4020,7 +4028,7 @@
       "notes": "Founded by ex-Palantir Foundry creators; $400M valuation. PitchBook lists corporate office at 350 7th Ave, New York. Large for a Series A but still startup-scale. | Co-founder titles (CEO/CTO) not confirmed.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-23",
       "founders": [
         {
           "name": "Ben Duffield",
@@ -4058,7 +4066,7 @@
             "url": "https://jobs.lever.co/lumaril-corporation/dbb88f12-0d44-4704-a341-6526edf90868"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-23",
         "source": "https://jobs.lever.co/lumaril-corporation"
       }
     },
@@ -9448,7 +9456,7 @@
         "as_of": "2026-12-01"
       },
       "careers": {
-        "url": "https://orthogonal.com/careers",
+        "url": "https://www.orthogonal.com/careers",
         "platform": "other",
         "open_roles": 3,
         "mba_friendly": true,
@@ -9458,8 +9466,8 @@
             "url": "https://orthogonal.com/careers"
           }
         ],
-        "as_of": "2026-12-01",
-        "source": "https://orthogonal.com/careers"
+        "as_of": "2026-12-23",
+        "source": "https://www.orthogonal.com/careers"
       },
       "sources": [
         "https://orthogonal.com",
@@ -9470,7 +9478,7 @@
       "notes": "YC W26 per LinkedIn. Careers via Dover job board; 3 roles on company page.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "arcade-dev",
@@ -9875,7 +9883,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/simple-ai",
         "platform": "ashby",
-        "open_roles": 11,
+        "open_roles": 9,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -9887,7 +9895,7 @@
             "url": "https://jobs.ashbyhq.com/simple-ai/80b2b39d-54cb-4937-b19a-7c09d7ed22e3"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-23",
         "source": "https://api.ashbyhq.com/posting-api/job-board/simple-ai"
       },
       "sources": [
@@ -9898,7 +9906,7 @@
       "notes": "Press release is datelined San Francisco; Y Combinator, Massive Tech Ventures and True Ventures participated. No headcount source found.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "sela",
@@ -9911,13 +9919,13 @@
       "city_detail": "San Francisco",
       "founded": 2024,
       "headcount": {
-        "value": 17,
+        "value": 23,
         "min": null,
         "max": null,
         "estimate": false,
-        "as_of": "2026-09-22",
-        "source": "https://www.prnewswire.com/news-releases/selas-ai-agents-help-originate-1b-in-loans-per-month-company-raises-21m-302885941.html",
-        "note": "Press release: 17 full-time employees, plans to reach 50 over the next year"
+        "as_of": "2026-12-23",
+        "source": "https://www.sela.io/company/careers",
+        "note": "Sela careers page: 23 team (previously 17 per the 2026-09-22 press release)"
       },
       "headcount_growth": null,
       "last_round": {
@@ -9955,24 +9963,39 @@
         "as_of": "2026-12-01"
       },
       "careers": {
-        "url": "https://www.sela.io/careers",
-        "platform": "company",
-        "open_roles": null,
-        "mba_friendly": null,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": "https://www.sela.io/careers"
+        "url": "https://www.sela.io/company/careers",
+        "platform": "ashby",
+        "open_roles": 15,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Chief of Staff & Business Operations",
+            "url": "https://jobs.ashbyhq.com/sela/929e9aeb-6105-466f-83d3-d8f419f29f5c"
+          },
+          {
+            "title": "Founding Strategy & Operations Generalist",
+            "url": "https://jobs.ashbyhq.com/sela/f0f5d380-ac9f-4dca-ac96-2155c595985d"
+          },
+          {
+            "title": "Founding Strategic Finance",
+            "url": "https://jobs.ashbyhq.com/sela/297e7e67-1db4-45aa-b940-e4e783aab78d"
+          }
+        ],
+        "as_of": "2026-12-23",
+        "source": "https://www.sela.io/company/careers"
       },
       "sources": [
         "https://www.sela.io",
         "https://www.prnewswire.com/news-releases/selas-ai-agents-help-originate-1b-in-loans-per-month-company-raises-21m-302885941.html",
         "https://www.linkedin.com/company/sela-ai",
-        "https://www.sela.io/careers"
+        "https://www.sela.io/careers",
+        "https://www.sela.io/company/careers",
+        "https://jobs.ashbyhq.com/sela"
       ],
-      "notes": "Press release announces $21M total across Seed and Series A, led by Costanoa with Emergence Capital; per-round split not disclosed, so amount_usd is null and total_raised_usd uses the $21M. Founded year taken from LinkedIn job-post snippet (Founded in 2024). Careers page lists no countable roles in rendered text.",
+      "notes": "Press release announces $21M total across Seed and Series A, led by Costanoa with Emergence Capital; per-round split not disclosed, so amount_usd is null and total_raised_usd uses the $21M. Founded year taken from LinkedIn job-post snippet (Founded in 2024). Careers page moved to sela.io/company/careers with an Ashby-backed list of 15 open roles (2026-12-23).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "scifin",
@@ -10026,7 +10049,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-23",
         "source": null
       },
       "sources": [
@@ -10037,7 +10060,7 @@
       "notes": "Emerged from stealth Sep 2026; seed co-led by Altimeter and Madrona. Founded by Nutanix co-founder and Cohesity founder Mohit Aron. No public careers page found (scifin.ai/careers is a 404; site shows careers@scifin.com).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "convey",
@@ -10162,7 +10185,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-23",
         "source": null
       },
       "sources": [
@@ -10172,7 +10195,7 @@
       "notes": "GlobeNewswire release datelined San Francisco; round led by Ratmir Timashev (Veeam co-founder). Press release says total capital raised is approximately $32M. No headcount or careers page found; newo.ai/careers redirects to the About page.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-23"
     },
     {
       "id": "automat",
@@ -19649,6 +19672,231 @@
       "status": "active",
       "added": "2026-12-21",
       "last_verified": "2026-12-21"
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "notes": "Series A co-led by a16z and Lightspeed; $94M raised since 2025 per the company press release (dateline South San Francisco, Factory 01 HQ). Careers page lists 11 open roles by category (1 Business Operations, 1 Finance) but no titles, so the MBA-fit flag is left n/a. Founding year not stated in fetched sources.",
+      "status": "active",
+      "added": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "id": "westmag",
+      "name": "Westmag",
+      "homepage": "https://www.westmag.com",
+      "value_prop": "Designs and manufactures BLDC drone motors and robot actuators in US factories for drone and robot makers.",
+      "sector": "Robotics & Hardware",
+      "city": "SF Bay Area",
+      "city_detail": "South San Francisco",
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 80000000,
+        "date": "2026-12-14",
+        "lead": "Andreessen Horowitz and Lightspeed Venture Partners",
+        "source": "https://www.westmag.com/series-a"
+      },
+      "total_raised_usd": 94000000,
+      "founders": [
+        {
+          "name": "David Hansen",
+          "title": "Founder & CEO",
+          "linkedin": "https://linkedin.com/in/boxcardavid",
+          "x": "https://x.com/boxcardavid",
+          "website": null,
+          "source": "https://www.westmag.com/series-a"
+        },
+        {
+          "name": "Jordan Sanders",
+          "title": "Founder & COO",
+          "linkedin": "https://linkedin.com/in/jordansanders1",
+          "x": null,
+          "website": null,
+          "source": "https://www.westmag.com/series-a"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Hiring email",
+        "value": "hiring@westmag.com",
+        "url": "https://www.westmag.com/careers",
+        "source": "https://www.westmag.com/careers",
+        "as_of": "2026-12-23"
+      },
+      "careers": {
+        "url": "https://www.westmag.com/careers",
+        "platform": "company",
+        "open_roles": 11,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-23",
+        "source": "https://www.westmag.com/careers"
+      },
+      "sources": [
+        "https://www.westmag.com",
+        "https://www.westmag.com/series-a",
+        "https://www.westmag.com/careers",
+        "https://www.alleywatch.com/2026/12/the-weekly-notable-startup-funding-report-12-21-26/",
+        "https://a16zjobs.substack.com/p/westmag-just-raised-80m-to-build"
+      ]
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "notes": "Edison Partners release is dated New York, NY, Dec 10 2026; AlleyWatch profiled the round on Dec 22. Total raised and headcount not stated in fetched sources. No careers page found (lenorahealth.com/careers returns 404).",
+      "status": "active",
+      "added": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "id": "lenora-health",
+      "name": "Lenora Health",
+      "homepage": "https://www.lenorahealth.com",
+      "value_prop": "Acts as mid-market employers' outsourced health department, running plans and clinician-led care for a savings-based fee.",
+      "sector": "Health & Bio",
+      "city": "NYC",
+      "city_detail": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 7500000,
+        "date": "2026-12-10",
+        "lead": "Edison Partners",
+        "source": "https://www.edisonpartners.com/blog/lenora-health-raises-7.5-million-led-by-edison-partners-to-help-mid-market-companies-bring-healthcare-in-house"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Lorne Brown",
+          "title": "Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/lornejbrown",
+          "x": null,
+          "website": null,
+          "source": "https://www.lenorahealth.com/team"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-23",
+        "source": null
+      },
+      "sources": [
+        "https://www.lenorahealth.com",
+        "https://www.lenorahealth.com/team",
+        "https://www.edisonpartners.com/blog/lenora-health-raises-7.5-million-led-by-edison-partners-to-help-mid-market-companies-bring-healthcare-in-house",
+        "https://alleywatch.com/2026/12/lenora-health-mid-market-employer-health-plans-healthcare-costs-optimization-first-party-lorne-brown/"
+      ]
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "notes": "First institutional raise, its Series A per CEO Meg Bedford (Beauty Independent, Dec 17 2026); AlleyWatch listed it on Dec 21. HQ New York per LinkedIn, CB Insights and AlleyWatch; the company FAQ says it is 'based in NY and LA', so the HQ is flagged. Profitable since 2024; products made in Korea. No careers page found.",
+      "status": "active",
+      "added": "2026-12-23",
+      "last_verified": "2026-12-23",
+      "id": "loops-beauty",
+      "name": "Loops",
+      "homepage": "https://www.loopsbeauty.com",
+      "value_prop": "Korean-made hydrogel face and eye mask brand sold in 16,000+ US retail doors, including Target and Amazon.",
+      "sector": "Commerce & Consumer",
+      "city": "NYC",
+      "city_detail": null,
+      "founded": 2020,
+      "headcount": {
+        "value": 26,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-23",
+        "source": "https://www.linkedin.com/company/loopsbeauty",
+        "note": "LinkedIn snippet: employs 26 people"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 5000000,
+        "date": "2026-12-17",
+        "lead": "Springdale Ventures",
+        "source": "https://www.beautyindependent.com/loops-raises-5m-funding-face-masks/"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Meg Bedford",
+          "title": "CEO",
+          "linkedin": "https://www.linkedin.com/in/meg-bedford-9760715",
+          "x": null,
+          "website": null,
+          "source": "https://www.beautyindependent.com/loops-raises-5m-funding-face-masks/"
+        },
+        {
+          "name": "Colin Peek",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-21-2026/"
+        },
+        {
+          "name": "Tushar Adya",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-21-2026/"
+        },
+        {
+          "name": "Aditya Julka",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-21-2026/"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/loopsbeauty",
+        "source": "https://www.linkedin.com/company/loopsbeauty",
+        "as_of": "2026-12-23"
+      },
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-23",
+        "source": null
+      },
+      "sources": [
+        "https://www.loopsbeauty.com",
+        "https://www.beautyindependent.com/loops-raises-5m-funding-face-masks/",
+        "https://alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-21-2026/",
+        "https://www.linkedin.com/company/loopsbeauty",
+        "https://www.loopsbeauty.com/pages/faq"
+      ]
     }
   ]
 }
