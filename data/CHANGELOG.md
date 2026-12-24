@@ -8,7 +8,7 @@ Newest first. One line per added, updated, or retired company.
 - Updated Obin round: Series A amount $35M → $28M (Peak XV-led; the $35M on Dec 8 included the $7M seed; AlleyWatch Dec 22 interview, https://alleywatch.com/2026/12/obin-ai-ai-agents-for-banks-and-insurers-regulated-financial-services-apoorv-saxena/)
 - Updated careers: Lumesa open roles 4 → 5; Fragment (fragment.ai) 7 → 8 (PMM added as fit role); Fulcrum 10 → 14; Forage 4 → 2 (Gem board; fit role now Account Executive, Consumer), all 2026-12-24
 - Re-verified homepages and careers (no changes beyond the date) for Makora (board says not actively hiring, 5 listings), Melius (5 roles), Luzern Risk (HQ New York per company newsroom; Built In shows Norwalk, CT, left as NYC), Medici Brands (careers widget did not render, count left n/a), Forerunner (no roles listed) and Ground (no careers page)
-- Skipped ScienceAI ($50M; only an unverified aggregator repost, no HQ), Quantum Systems, Mujin, Earendil, Petrichor (non-US), The Snow League (SEC filing, not a tech startup), Teamworks, Ramp, Cyera, Physical Intelligence (too late-stage); Converge ($25M Series B), Daytona, Runlayer, Kernel and Tera AI already on the radar
+- Skipped ScienceAI ($50M; only an unverified aggregator repost, no HQ), Quantum Systems, Mujin, Earendil, Petrichor (non-US), The Snow League (SEC filing, not a tech startup), Teamworks, Ramp, Cyera, Physical Intelligence (too late-stage); Converge ($25M Series B), Daytona, Runlayer and Tera AI already on the radar (Kernel $60M Series B from Dec 2 is not on the radar yet; outside this window, to check next run)
 
 ## 2026-12-23
 
