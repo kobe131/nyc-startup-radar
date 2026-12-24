@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "companies": [
     {
       "id": "257",
@@ -4107,7 +4107,7 @@
       "notes": "Rebranded from Flock AI in 2026. Founding year 2021 is from PitchBook. | Small board; only one NYC role. recruiting@lumesa.ai also published.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-24",
       "founders": [
         {
           "name": "Vita (Manvitha) Mallela",
@@ -4137,7 +4137,7 @@
       "careers": {
         "url": "https://www.lumesa.ai/careers-open-roles",
         "platform": "company",
-        "open_roles": 4,
+        "open_roles": 5,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -4145,7 +4145,7 @@
             "url": "https://www.lumesa.ai/careers-open-roles"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-24",
         "source": "https://www.lumesa.ai/careers-open-roles"
       }
     },
@@ -4187,7 +4187,7 @@
       "notes": "DevCuration describes it as a New York captive manager. It is a services-plus-software model, so more insurance operations than pure SaaS. | No readable first-party jobs board found; careers@luzernrisk.com appears on the company site.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-24",
       "founders": [
         {
           "name": "Gabriel Weiss",
@@ -4228,7 +4228,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-24",
         "source": "https://builtin.com/company/luzern-risk"
       }
     },
@@ -4269,7 +4269,7 @@
       "notes": "Cornell Tech faculty-led startup; LinkedIn HQ New York, NY. | Board states not actively hiring as of Oct 2026; lists general application plus 4 engineering roles.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-24",
       "founders": [
         {
           "name": "Waleed Atallah",
@@ -4302,7 +4302,7 @@
         "open_roles": 5,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-24",
         "source": "https://jobs.makora.com/"
       }
     },
@@ -4344,7 +4344,7 @@
       "notes": "$2.25B valuation and more than $300M revenue expected in 2026, so it's much later-stage than the label suggests. Followed a $75M Series A in 2025. Sources disagree on the founding year (2023, 2024 and 2025). | Careers page links Workable jobs; count not verified.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-24",
       "founders": [
         {
           "name": "Peter Rahal",
@@ -4382,7 +4382,7 @@
             "url": "https://apply.workable.com/j/2DBF9181B8"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-24",
         "source": "https://davidprotein.com/pages/careers"
       }
     },
@@ -4423,7 +4423,7 @@
       "notes": "Founded by ex-Ramp engineers. A $5M seed (General Catalyst) and the $20M A were announced together. Seven-figure run rate within two months of launch. | The about page lists Alex Bouaziz as CEO, conflicting with the blog (Joowon Kim, CEO); went with the funding blog post.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-24",
       "founders": [
         {
           "name": "Joowon Kim",
@@ -4473,7 +4473,7 @@
             "url": "https://jobs.ashbyhq.com/melius/898ccb55-b976-4343-8223-ebd4becf99ee"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-24",
         "source": "https://jobs.ashbyhq.com/melius"
       }
     },
@@ -11265,16 +11265,20 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/fragmentai",
         "platform": "ashby",
-        "open_roles": 7,
+        "open_roles": 8,
         "mba_friendly": true,
         "fit_roles": [
           {
             "title": "Deployment Strategist",
             "url": "https://jobs.ashbyhq.com/fragmentai/390ebd23-ccad-48ff-8915-a8b1f4f091b3"
+          },
+          {
+            "title": "Product Marketing Manager",
+            "url": "https://jobs.ashbyhq.com/fragmentai/85c5edf1-1f4a-451c-bc7d-6033339e8709"
           }
         ],
-        "as_of": "2026-12-01",
-        "source": "https://api.ashbyhq.com/posting-api/job-board/fragmentai"
+        "as_of": "2026-12-24",
+        "source": "https://jobs.ashbyhq.com/fragmentai"
       },
       "sources": [
         "https://fragment.ai",
@@ -11286,7 +11290,7 @@
       "notes": "Different company from the NYC radar entry 'fragment' (fragment.dev). Launch release is datelined San Francisco, Oct 28, 2026: $56M total, comprising a Series A led by 8VC and a seed co-led by General Catalyst and A*; the Series A amount alone is not disclosed so amount_usd is null.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-24"
     },
     {
       "id": "numa",
@@ -12057,7 +12061,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/with-fulcrum",
         "platform": "ashby",
-        "open_roles": 10,
+        "open_roles": 14,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -12069,7 +12073,7 @@
             "url": "https://jobs.ashbyhq.com/with-fulcrum/bd9ac2d0-5395-4a16-bf28-347ed321489b"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-24",
         "source": "https://jobs.ashbyhq.com/with-fulcrum"
       },
       "sources": [
@@ -12081,7 +12085,7 @@
       "notes": "$25M was a combined Seed and Series A led by CRV (Business Wire release with San Francisco dateline; BrokerTech reposted it Feb 10, 2026; date taken from the Business Wire item id 20260127).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-24"
     },
     {
       "id": "harper",
@@ -12389,7 +12393,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-24",
         "source": null
       },
       "sources": [
@@ -12401,7 +12405,7 @@
       "notes": "Very small team (3 FTE in June 2026, expects to hire 2-4 across engineering, GTM, legal and operations). Round was a SAFE with token warrants. HQ San Francisco per The Block; the CTO's LinkedIn lists New York. No careers page found.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-24"
     },
     {
       "id": "arceus",
@@ -13162,15 +13166,15 @@
       "careers": {
         "url": "https://jobs.gem.com/-joinforage",
         "platform": "other",
-        "open_roles": 4,
+        "open_roles": 2,
         "mba_friendly": true,
         "fit_roles": [
           {
-            "title": "Growth Marketing Manager",
-            "url": "https://jobs.gem.com/-joinforage/am9icG9zdDqfEX_dfPM23geestLg_zDh"
+            "title": "Account Executive, Consumer",
+            "url": "https://jobs.gem.com/-joinforage"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-24",
         "source": "https://jobs.gem.com/-joinforage"
       },
       "sources": [
@@ -13180,10 +13184,10 @@
         "https://www.linkedin.com/company/forage-payments",
         "https://jobs.gem.com/-joinforage"
       ],
-      "notes": "Series B led by Mouro Capital with Nyca, PayPal Ventures, Intuit Ventures and others; headcount growth is modest (+11.5%). Careers board is on Gem (4 roles; some New York-based). Co-founder status of the CEO is not stated in the source; listed as CEO.",
+      "notes": "Series B led by Mouro Capital with Nyca, PayPal Ventures, Intuit Ventures and others; headcount growth is modest (+11.5%). Careers board is on Gem (2 roles on 2026-12-24: Account Executive, Consumer and Senior Software Engineer, Mobile; both New York hybrid). Co-founder status of the CEO is not stated in the source; listed as CEO.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-24"
     },
     {
       "id": "firstwork",
@@ -15406,7 +15410,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-24",
         "source": "https://www.withforerunner.com/careers"
       },
       "sources": [
@@ -15418,7 +15422,7 @@
       "notes": "$39M total = $26.3M Series B plus a previously unannounced $12.7M Series A.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-24"
     },
     {
       "id": "nationgraph",
@@ -17704,7 +17708,7 @@
       "headcount_growth": null,
       "status": "active",
       "added": "2026-12-15",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-24",
       "id": "obin",
       "name": "Obin",
       "homepage": "https://www.obin.ai",
@@ -17724,10 +17728,10 @@
       },
       "last_round": {
         "stage": "Series A",
-        "amount_usd": 35000000,
+        "amount_usd": 28000000,
         "date": "2026-12-08",
         "lead": "Peak XV Partners",
-        "source": "https://www.businesswire.com/news/home/20261208931832/en/Obin-Raises-%2435-Million-to-Scale-Agentic-Transformation-Across-Financial-Services"
+        "source": "https://alleywatch.com/2026/12/obin-ai-ai-agents-for-banks-and-insurers-regulated-financial-services-apoorv-saxena/"
       },
       "total_raised_usd": 35000000,
       "founders": [
@@ -17776,9 +17780,10 @@
         "https://www.businesswire.com/news/home/20261208931832/en/Obin-Raises-%2435-Million-to-Scale-Agentic-Transformation-Across-Financial-Services",
         "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-8-2026/",
         "https://www.obin.ai/careers",
-        "https://jobs.gem.com/obin-ai"
+        "https://jobs.gem.com/obin-ai",
+        "https://alleywatch.com/2026/12/obin-ai-ai-agents-for-banks-and-insurers-regulated-financial-services-apoorv-saxena/"
       ],
-      "notes": "Business Wire dateline New York; AlleyWatch lists it as an NYC round. $35M is 'Series A and prior funding' per the release, so the Series A alone is smaller (not disclosed); total raised is $35M per AlleyWatch. Gem board lists 23 roles (company careers page groups them slightly differently). No contact channel or headcount source found."
+      "notes": "Business Wire dateline New York (Dec 8); AlleyWatch (Dec 22 interview with CEO Apoorv Saxena) states the Series A is $28M led by Peak XV with New York Life Ventures and Motive Partners, on top of a $7M seed in March 2026, for $35M total; the Dec 8 release's $35M was 'Series A and prior funding'. Gem board listed 23 roles on 2026-12-15 (not re-counted). No contact channel or headcount source found."
     },
     {
       "neighborhood": null,
@@ -19897,6 +19902,97 @@
         "https://www.linkedin.com/company/loopsbeauty",
         "https://www.loopsbeauty.com/pages/faq"
       ]
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2026-12-24",
+      "last_verified": "2026-12-24",
+      "id": "pickle-ai",
+      "name": "Pickle (AI agent)",
+      "homepage": "https://www.pickle.com",
+      "value_prop": "Consumer AI agent that makes calls, books reservations and runs errands for users, with 1M+ monthly users in South Korea.",
+      "sector": "AI Applications",
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2024,
+      "headcount": {
+        "value": 6,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-22",
+        "source": "https://dealroom.co/news/184024-ai-agent-pickle-raises-73m-series-a-to-scale-in-south-korea/",
+        "note": "Dealroom: team has just six employees; YC company page also lists team size 6"
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 73000000,
+        "date": "2026-12-22",
+        "lead": "Altos Ventures",
+        "source": "https://dealroom.co/news/184024-ai-agent-pickle-raises-73m-series-a-to-scale-in-south-korea/"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Daniel Park",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.ycombinator.com/companies/pickle-2"
+        },
+        {
+          "name": "Sanio Jung",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.eomag.io/article/pickle-series-a"
+        },
+        {
+          "name": "Emmett Kim",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.eomag.io/article/pickle-series-a"
+        },
+        {
+          "name": "Hojin Yu",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.eomag.io/article/pickle-series-a"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/get-pickle-ai/",
+        "source": "https://www.ycombinator.com/companies/pickle-2/jobs",
+        "as_of": "2026-12-24"
+      },
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-24",
+        "source": "https://www.ycombinator.com/companies/pickle-2/jobs"
+      },
+      "sources": [
+        "https://www.pickle.com",
+        "https://dealroom.co/news/184024-ai-agent-pickle-raises-73m-series-a-to-scale-in-south-korea/",
+        "https://www.ycombinator.com/companies/pickle-2",
+        "https://www.eomag.io/article/pickle-series-a",
+        "https://mlq.ai/news/ai-assistant-startup-pickle-raises-73-million-from-altos-ventures-and-hongshan-as-korea-users-hit-1-million/"
+      ],
+      "notes": "YC W25; San Francisco per YC company page and press. Different company from the NYC radar entry 'pickle' (shoponpickle.com). $73M is described as a Series A by Dealroom/MLQ; EO Magazine says it is all funding raised since a ~$4M June 2025 seed, so total_raised is left n/a. Korea-first (invite-only Japan beta); no first-party careers page found and YC lists no jobs."
     }
   ]
 }
