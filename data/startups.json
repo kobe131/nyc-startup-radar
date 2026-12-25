@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "companies": [
     {
       "id": "257",
@@ -4613,7 +4613,7 @@
       "notes": "Press release dateline New York, NY. | Applications via Google Form.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-25",
       "founders": [
         {
           "name": "Austin Mao",
@@ -4649,18 +4649,18 @@
         "as_of": "2026-12-01"
       },
       "careers": {
-        "url": "https://www.modernindustrials.com/careers",
+        "url": "https://careers.modernindustrials.com/",
         "platform": "company",
         "open_roles": 2,
         "mba_friendly": true,
         "fit_roles": [
           {
             "title": "GTM & Ops (NYC in person)",
-            "url": "https://www.modernindustrials.com/careers"
+            "url": "https://jobs.ashbyhq.com/modern-industrials/426e07b2-9d9d-4eeb-9f48-9f24981e749f"
           }
         ],
-        "as_of": "2026-12-01",
-        "source": "https://www.modernindustrials.com/careers"
+        "as_of": "2026-12-25",
+        "source": "https://api.ashbyhq.com/posting-api/job-board/modern-industrials"
       }
     },
     {
@@ -4706,7 +4706,7 @@
       "notes": "AlleyWatch calls it 'pre-seed/seed' and TFN calls it seed. Headcount is flat. | Only UX Designer and Senior Game Developer open (remote/LA).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-25",
       "founders": [
         {
           "name": "Kelsey Falter",
@@ -4774,7 +4774,7 @@
       "notes": "SoHo from a Mural exec's LinkedIn hiring post ('lean, dynamic team in SoHo, NYC'); the post is older (Dec 2024). | Company page also lists Business Development (NYC) not on Ashby board.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-25",
       "founders": [
         {
           "name": "Sinclair Toffa",
@@ -4804,16 +4804,11 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/careers.mural",
         "platform": "ashby",
-        "open_roles": 6,
-        "mba_friendly": true,
-        "fit_roles": [
-          {
-            "title": "Founding Marketing Lead",
-            "url": "https://jobs.ashbyhq.com/careers.mural"
-          }
-        ],
-        "as_of": "2026-12-01",
-        "source": "https://jobs.ashbyhq.com/careers.mural"
+        "open_roles": 4,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-25",
+        "source": "https://api.ashbyhq.com/posting-api/job-board/careers.mural"
       }
     },
     {
@@ -4853,7 +4848,7 @@
       "notes": "$30M combined: pre-seed led by Costanoa plus seed led by Kleiner Perkins. Upstarts describes a Flatiron office and 'New York HQ'; founded 2026 per 'earlier this year'. >$1M bookings in four months. | Count includes a General Application; other roles are hardware/robotics.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-25",
       "founders": [
         {
           "name": "Justin Sealy",
@@ -4876,8 +4871,8 @@
             "url": "https://jobs.ashbyhq.com/nidus-technologies/106ae0f0-f34d-4c85-be8e-2badd0306b29"
           }
         ],
-        "as_of": "2026-12-01",
-        "source": "https://jobs.ashbyhq.com/nidus-technologies"
+        "as_of": "2026-12-25",
+        "source": "https://api.ashbyhq.com/posting-api/job-board/nidus-technologies"
       }
     },
     {
@@ -4923,7 +4918,7 @@
       "notes": "Exact round day not confirmed; TechCrunch article dated 2026-02-24 says 'recently raised'. Team also in Tel Aviv. | Careers page is JS-rendered so roles could not be counted; third-party trackers show roughly 20 to 23 (unverified).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-25",
       "founders": [
         {
           "name": "Uriel Knorovich",
@@ -11571,9 +11566,22 @@
         "url": "https://jobs.ashbyhq.com/hedra",
         "platform": "ashby",
         "open_roles": 9,
-        "mba_friendly": false,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Head of Marketing",
+            "url": "https://jobs.ashbyhq.com/hedra/66cfa88a-0eac-4c46-a1b0-912c5143f85c"
+          },
+          {
+            "title": "Product Marketing Lead",
+            "url": "https://jobs.ashbyhq.com/hedra/8cd2294b-dee4-44ea-ad54-427cd35b4415"
+          },
+          {
+            "title": "Account Executive",
+            "url": "https://jobs.ashbyhq.com/hedra/a6ebd151-a8f8-4350-b5fc-e94f28df6c25"
+          }
+        ],
+        "as_of": "2026-12-25",
         "source": "https://api.ashbyhq.com/posting-api/job-board/hedra"
       },
       "sources": [
@@ -11585,7 +11593,7 @@
       "notes": "GlobeNewswire release datelined San Francisco, May 15, 2025 (existing investors a16z speedrun, Abstract, Index Ventures participated). No later round found in searches, so Series A May 2025 is treated as latest; creative-AI overlap with Media & Creator.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-25"
     },
     {
       "id": "orange-slice",
@@ -11722,8 +11730,8 @@
             "url": "https://jobs.ashbyhq.com/harbor/4cd4d6e1-8907-44e5-b2bb-8dbfb2d3ac88"
           }
         ],
-        "as_of": "2026-12-01",
-        "source": "https://jobs.ashbyhq.com/harbor"
+        "as_of": "2026-12-25",
+        "source": "https://api.ashbyhq.com/posting-api/job-board/harbor"
       },
       "sources": [
         "https://harbor.ai",
@@ -11736,7 +11744,7 @@
       "notes": "Emerged from stealth Oct 13, 2026; lead investor per founder LinkedIn post (Base10 Partners, Abstract, 8VC). Total raised not stated in sources.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-25"
     },
     {
       "id": "aiuc",
@@ -12142,7 +12150,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/harperinsure",
         "platform": "ashby",
-        "open_roles": 36,
+        "open_roles": 41,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -12158,8 +12166,8 @@
             "url": "https://jobs.ashbyhq.com/harperinsure/535218dd-ce2a-4e3b-bf97-a3945a26cd7f"
           }
         ],
-        "as_of": "2026-12-01",
-        "source": "https://jobs.ashbyhq.com/harperinsure"
+        "as_of": "2026-12-25",
+        "source": "https://api.ashbyhq.com/posting-api/job-board/harperinsure"
       },
       "sources": [
         "https://www.harperinsure.com",
@@ -12172,7 +12180,7 @@
       "notes": "$46.8M was a combined seed and Series A (Series A led by Emergence Capital; investors include YC, Peak XV). HQ San Francisco per Crunchbase profile and LinkedIn (offices also in New York and Atlanta). YC W25. Note this is an insurance brokerage (operating agency), larger than most 0-to-1 teams.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-25"
     },
     {
       "id": "alta",
@@ -12914,7 +12922,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/Kastle",
         "platform": "ashby",
-        "open_roles": 18,
+        "open_roles": 19,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -12922,8 +12930,8 @@
             "url": "https://jobs.ashbyhq.com/Kastle/2277f75c-be5c-47e3-8fd0-f71b74db3d68"
           }
         ],
-        "as_of": "2026-12-01",
-        "source": "https://jobs.ashbyhq.com/Kastle"
+        "as_of": "2026-12-25",
+        "source": "https://api.ashbyhq.com/posting-api/job-board/Kastle"
       },
       "sources": [
         "https://www.kastle.ai",
@@ -12935,7 +12943,7 @@
       "notes": "YC-backed (S24). Announcement dated Sept 17, 2026 per Raydar; CFOTech article published Sept 22. Not the physical-security company at kastle.com.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-25"
     },
     {
       "id": "natural",
@@ -14206,13 +14214,13 @@
         "as_of": "2026-12-01"
       },
       "careers": {
-        "url": null,
-        "platform": "none",
-        "open_roles": null,
-        "mba_friendly": null,
+        "url": "https://jobs.lever.co/humble-robotics",
+        "platform": "lever",
+        "open_roles": 20,
+        "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": null
+        "as_of": "2026-12-25",
+        "source": "https://api.lever.co/v0/postings/humble-robotics?mode=json"
       },
       "sources": [
         "https://humblerobotics.ai/",
@@ -14222,7 +14230,7 @@
       "notes": "Press release: founded less than a year ago.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-25"
     },
     {
       "id": "aurelius-systems",
@@ -19993,6 +20001,241 @@
         "https://mlq.ai/news/ai-assistant-startup-pickle-raises-73-million-from-altos-ventures-and-hongshan-as-korea-users-hit-1-million/"
       ],
       "notes": "YC W25; San Francisco per YC company page and press. Different company from the NYC radar entry 'pickle' (shoponpickle.com). $73M is described as a Series A by Dealroom/MLQ; EO Magazine says it is all funding raised since a ~$4M June 2025 seed, so total_raised is left n/a. Korea-first (invite-only Japan beta); no first-party careers page found and YC lists no jobs."
+    },
+    {
+      "id": "kernel",
+      "name": "Kernel",
+      "homepage": "https://www.kernel.sh",
+      "value_prop": "Browser infrastructure for AI agents, with identity, login and payment layers so websites can trust them.",
+      "sector": "AI Infrastructure",
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2025,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 60000000,
+        "date": "2026-12-01",
+        "lead": "Lightspeed Venture Partners",
+        "source": "https://www.businesswire.com/news/home/20261201371001/en/KERNEL-Raises-%2460M-Series-B-Led-by-Lightspeed-to-Build-the-Best-Infrastructure-Layer-for-AI-Agents-to-Use-the-Internet"
+      },
+      "founders": [
+        {
+          "name": "Catherine Jue",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/juecd",
+          "x": null,
+          "website": null,
+          "source": "https://www.ycombinator.com/companies/kernel"
+        },
+        {
+          "name": "Rafael Garcia",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://linkedin.com/in/rafgarcia",
+          "x": null,
+          "website": null,
+          "source": "https://github.com/rgarcia"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/trykernel",
+        "source": "https://linkedin.com/in/rafgarcia",
+        "as_of": "2026-12-25"
+      },
+      "careers": {
+        "url": "https://www.kernel.sh/careers",
+        "platform": "company",
+        "open_roles": 17,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Partnerships",
+            "url": "https://jobs.ashbyhq.com/usekernel/39795500-85e7-4b80-83c0-01e2a86804ed"
+          },
+          {
+            "title": "Growth Marketer",
+            "url": "https://jobs.ashbyhq.com/usekernel/5554a2fb-90ea-4470-84ba-2e7ce9c18ae0"
+          },
+          {
+            "title": "Account Executive",
+            "url": "https://jobs.ashbyhq.com/usekernel/eefe949b-7bd6-4983-b21e-d8549c46c0ce"
+          }
+        ],
+        "as_of": "2026-12-25",
+        "source": "https://www.kernel.sh/careers"
+      },
+      "sources": [
+        "https://www.kernel.sh",
+        "https://www.kernel.sh/blog/series-b-announcement",
+        "https://www.businesswire.com/news/home/20261201371001/en/KERNEL-Raises-%2460M-Series-B-Led-by-Lightspeed-to-Build-the-Best-Infrastructure-Layer-for-AI-Agents-to-Use-the-Internet",
+        "https://www.kernel.sh/careers",
+        "https://www.ycombinator.com/companies/kernel"
+      ],
+      "neighborhood": null,
+      "headcount_growth": null,
+      "total_raised_usd": 82000000,
+      "notes": "Total raised $82M per the Series B announcement. Founded year from YC Summer 2025 listing.",
+      "status": "active",
+      "added": "2026-12-25",
+      "last_verified": "2026-12-25"
+    },
+    {
+      "id": "starlight",
+      "name": "Starlight",
+      "homepage": "https://www.get-starlight.com",
+      "value_prop": "Helps banks and credit unions match customers to government benefits and financial assistance inside their banking apps.",
+      "sector": "Fintech",
+      "city": "NYC",
+      "city_detail": null,
+      "founded": 2023,
+      "headcount": {
+        "value": null,
+        "min": 1,
+        "max": 10,
+        "estimate": false,
+        "as_of": "2026-12-10",
+        "source": "https://www.linkedin.com/in/shreenathr",
+        "note": "LinkedIn size band 1-10 on the founder profile's company data"
+      },
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 5300000,
+        "date": "2026-12-16",
+        "lead": "Castle Creek Launchpad",
+        "source": "https://www.businesswire.com/news/home/20261216225458/en/Starlight-Raises-%245.3-Million-to-Expand-Financial-Assistance-Access-Through-Banks-and-Credit-Unions"
+      },
+      "founders": [
+        {
+          "name": "Shreenath Regunathan",
+          "title": "Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/shreenathr",
+          "x": null,
+          "website": null,
+          "source": "https://www.get-starlight.com/about"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/get-starlight",
+        "source": "https://www.linkedin.com/in/shreenathr",
+        "as_of": "2026-12-25"
+      },
+      "careers": {
+        "url": "https://www.get-starlight.com/careers",
+        "platform": "company",
+        "open_roles": 1,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Founding Account Executive",
+            "url": "https://get-starlight.notion.site/Founding-Account-Executive-4006e08890c580e78aceed1487fbb182?pvs=143"
+          }
+        ],
+        "as_of": "2026-12-25",
+        "source": "https://www.get-starlight.com/careers"
+      },
+      "sources": [
+        "https://www.get-starlight.com",
+        "https://www.get-starlight.com/blog/starlight-raises-5-3-million-to-expand-access-to-financial-assistance-through-banks-and-credit-unions",
+        "https://www.businesswire.com/news/home/20261216225458/en/Starlight-Raises-%245.3-Million-to-Expand-Financial-Assistance-Access-Through-Banks-and-Credit-Unions",
+        "https://finovate.com/starlight-raises-5-3-million-to-help-credit-union-members-secure-financial-assistance/",
+        "https://www.get-starlight.com/careers"
+      ],
+      "neighborhood": null,
+      "headcount_growth": null,
+      "total_raised_usd": null,
+      "notes": "HQ Brooklyn, New York and founded 2023 per Finovate.",
+      "status": "active",
+      "added": "2026-12-25",
+      "last_verified": "2026-12-25"
+    },
+    {
+      "id": "farmevo",
+      "name": "Farmevo",
+      "homepage": "https://farmevo.ai",
+      "value_prop": "Autonomous sensing software and hardware that flies drone missions and turns imagery into insights for agriculture and forestry.",
+      "sector": "Robotics & Hardware",
+      "city": "NYC",
+      "city_detail": null,
+      "founded": 2024,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 4000000,
+        "date": "2026-12-21",
+        "lead": "Gutter Capital",
+        "source": "https://www.dawn.com/news/2052735"
+      },
+      "founders": [
+        {
+          "name": "Ali Fawad",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.brecorder.com/news/40454799/pakistani-founded-farmevo-raises-4mn-from-us-investor"
+        },
+        {
+          "name": "Habab Idrees",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.brecorder.com/news/40454799/pakistani-founded-farmevo-raises-4mn-from-us-investor"
+        },
+        {
+          "name": "Rana Waqar",
+          "title": "Co-founder & Chief R&D Officer",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.brecorder.com/news/40454799/pakistani-founded-farmevo-raises-4mn-from-us-investor"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-25",
+        "source": "https://farmevo.ai/careers"
+      },
+      "sources": [
+        "https://farmevo.ai/",
+        "https://www.dawn.com/news/2052735",
+        "https://dealroom.co/news/183571-farmevo-lands-4m-seed-to-help-machines-measure-the-physical-world/",
+        "https://www.brecorder.com/news/40454799/pakistani-founded-farmevo-raises-4mn-from-us-investor"
+      ],
+      "neighborhood": null,
+      "headcount_growth": null,
+      "total_raised_usd": null,
+      "notes": "HQ New York per Dawn and Dealroom; engineering base in Karachi. Gutter Capital also led an undisclosed round in Dec 2025, so the $4M may include earlier money (Frontier Edit).",
+      "status": "active",
+      "added": "2026-12-25",
+      "last_verified": "2026-12-25"
     }
   ]
 }

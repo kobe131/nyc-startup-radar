@@ -2,6 +2,15 @@
 
 Newest first. One line per added, updated, or retired company.
 
+## 2026-12-25
+
+- Added Kernel (SF Bay Area, San Francisco, Series B, $60M led by Lightspeed Venture Partners, announced 2026-12-01, https://www.businesswire.com/news/home/20261201371001/en/KERNEL-Raises-%2460M-Series-B-Led-by-Lightspeed-to-Build-the-Best-Infrastructure-Layer-for-AI-Agents-to-Use-the-Internet)
+- Added Starlight (NYC, Seed, $5.3M led by Castle Creek Launchpad, https://www.businesswire.com/news/home/20261216225458/en/Starlight-Raises-%245.3-Million-to-Expand-Financial-Assistance-Access-Through-Banks-and-Credit-Unions)
+- Added Farmevo (NYC, Seed, $4M led by Gutter Capital, https://www.dawn.com/news/2052735; HQ New York per Dawn and Dealroom, engineering base in Karachi, the $4M may overlap with a Dec 2025 Gutter round)
+- Updated careers: Mural open roles 6 → 4 (Ashby board; MBA-fit flag now false, only engineering and product roles); Harper 36 → 41; Kastle 18 → 19; Humble Robotics n/a → 20 (Lever board, none MBA-fit); Hedra MBA-fit flag set to true (Head of Marketing, Product Marketing Lead, Account Executive); Modern Industrials careers URL moved to careers.modernindustrials.com (Ashby board, still 2 roles), all 2026-12-25
+- Re-verified homepages and careers (no changes beyond the date) for Nidus (7 listings, one is a general application), Harbor (5 roles), Mother (careers page does not render, count left as is) and Nimble (careers page uses a Comeet board that did not load, count left n/a)
+- Skipped Plaud (HQ unclear, only low-quality reposts), Ascertain ($24M strategic round, stage not stated), Episteme Prognostics, Understand Tech, brightplace, Petrichor, Meadowport (small or non-startup-stage or HQ unverified), Ramp, Cyera, Rogo (too late-stage); Polyphron, Plastic Labs, Launchpoint, Crux, NetBox Labs, Hercules, Pickle and Obin already on the radar
+
 ## 2026-12-24
 
 - Added Pickle (SF Bay Area, San Francisco, Series A, $73M led by Altos Ventures, https://dealroom.co/news/184024-ai-agent-pickle-raises-73m-series-a-to-scale-in-south-korea/)
