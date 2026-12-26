@@ -2,6 +2,15 @@
 
 Newest first. One line per added, updated, or retired company.
 
+## 2026-12-26
+
+- Added Freckle (NYC, Seed, $4.9M led by Reach Capital, $6.7M total with pre-seed, announced 2026-12-16, https://dealroom.co/news/182646-freckle-raises-6-7m-to-build-a-first-phone-for-kids/; HQ New York per AlleyWatch)
+- Added Formal (SF Bay Area, San Francisco, Series A, $35M led by Andreessen Horowitz, announced 2026-12-08, https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html)
+- Added Zoomlogi (SF Bay Area, San Francisco, Series A, $28M combined seed and Series A led by Flare Capital Partners and General Catalyst, announced 2026-12-10, https://www.prnewswire.com/news-releases/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments-302963306.html)
+- Updated careers: Nova Intelligence open roles 11 → 15 (Ashby API; Founding Recruiter added as fit role); Nectar Social 26 → 16 (fit roles now three business roles); OpenArt 31 → 33; Notch n/a → 5 (company careers page; Strategic Account Executive, Insurance as fit role), all 2026-12-26
+- Re-verified homepages and careers (no changes beyond the date) for Niteshift (1 role), Norbert Health (9 roles), Novella (9 roles), Overwatch Data (no careers page), NavigateAI (no careers page), Onyx (4 roles)
+- Skipped Sterling Labs (SF and New York both named as bases), Casa (round is from May 2026), Plaud (HQ unclear), Margaux (SEC Form D only), Eon, Rogo and Ramp (too late-stage), Coframe, Manifest, Effective AI (no first-party HQ source fetched in time)
+
 ## 2026-12-25
 
 - Added Kernel (SF Bay Area, San Francisco, Series B, $60M led by Lightspeed Venture Partners, announced 2026-12-01, https://www.businesswire.com/news/home/20261201371001/en/KERNEL-Raises-%2460M-Series-B-Led-by-Lightspeed-to-Build-the-Best-Infrastructure-Layer-for-AI-Agents-to-Use-the-Internet)

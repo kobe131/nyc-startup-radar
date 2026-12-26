@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-26",
   "companies": [
     {
       "id": "257",
@@ -4993,7 +4993,7 @@
       "notes": "NYC HQ per PitchBook corporate office (169 Madison Ave) and Exa; founded by two early Datadog engineers. | Other co-founders not identified.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-26",
       "founders": [
         {
           "name": "Sajid Mehmood",
@@ -5023,7 +5023,7 @@
             "url": "https://jobs.ashbyhq.com/niteshift/2a71939d-a6d4-4617-bdc9-f57f57d5f611"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-26",
         "source": "https://jobs.ashbyhq.com/niteshift"
       }
     },
@@ -5070,7 +5070,7 @@
       "notes": "Press release dateline Brooklyn, N.Y.; headcount shrank YoY per LinkedIn snippet. | Breezy HR board: 9 roles across Brooklyn, Montreal, Paris; only 1 ops role. About page lists Winter as CEO/CTO; other co-founders not named.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-26",
       "founders": [
         {
           "name": "Alexandre (Alex) Winter, PhD",
@@ -5100,7 +5100,7 @@
             "url": "https://norbert-health.breezy.hr/p/81c316960d1f-deployment-operations-manager"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-26",
         "source": "https://norbert-health.breezy.hr/"
       }
     },
@@ -5140,7 +5140,7 @@
       "notes": "Company site lists HQ at 261 Madison Ave, New York, but the company has Israeli roots, so confirm where the team sits. | Careers page loads but roles not reliably countable; many roles listed are in Israel (NYC office opened).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-26",
       "founders": [
         {
           "name": "Rafael Broshi",
@@ -5178,10 +5178,15 @@
       "careers": {
         "url": "https://www.notch.cx/careers",
         "platform": "company",
-        "open_roles": null,
-        "mba_friendly": null,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
+        "open_roles": 5,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Strategic Account Executive, Insurance",
+            "url": "https://www.notch.cx/careers"
+          }
+        ],
+        "as_of": "2026-12-26",
         "source": "https://www.notch.cx/careers"
       }
     },
@@ -5223,7 +5228,7 @@
       "notes": "The $21M raise includes a Series A; the Ctech article calls $21M total funding. Has an R&D office in Tel Aviv and offices in Miami and Houston. | Only generalist-type role is Operations Manager and it is in Tel Aviv; NYC roles are brokerage/engineering/recruiting. Founder titles not verified beyond co-founder.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-26",
       "founders": [
         {
           "name": "Max Kane",
@@ -5262,7 +5267,7 @@
             "url": "https://ats.rippling.com/novella/jobs/fa6310f9-1518-4997-8024-ff0b57227773"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-26",
         "source": "https://ats.rippling.com/novella/jobs"
       }
     },
@@ -5309,7 +5314,7 @@
       "notes": "Fortune calls it New York-based. | No careers page verified.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-26",
       "founders": [
         {
           "name": "Arjun Bisen",
@@ -5342,7 +5347,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-26",
         "source": null
       }
     },
@@ -10325,7 +10330,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/novaintelligence",
         "platform": "ashby",
-        "open_roles": 11,
+        "open_roles": 15,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -10335,9 +10340,13 @@
           {
             "title": "Growth Marketer",
             "url": "https://jobs.ashbyhq.com/novaintelligence/dd611028-54db-45cc-8590-908cb97148b9"
+          },
+          {
+            "title": "Founding Recruiter",
+            "url": "https://jobs.ashbyhq.com/novaintelligence/e0f48933-8222-4236-b76f-04a918d5052a"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-26",
         "source": "https://api.ashbyhq.com/posting-api/job-board/novaintelligence"
       },
       "sources": [
@@ -10348,7 +10357,7 @@
       "notes": "Fortune calls Nova a San Francisco-based startup; total funding stated as 'more than $40 million', so total_raised_usd is a floor.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "nectar-social",
@@ -10413,15 +10422,23 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/nectar",
         "platform": "ashby",
-        "open_roles": 26,
+        "open_roles": 16,
         "mba_friendly": true,
         "fit_roles": [
           {
             "title": "Revenue Strategy & Operations Manager",
             "url": "https://jobs.ashbyhq.com/nectar/f052780c-a772-4066-b7bd-5e5a280c16cb"
+          },
+          {
+            "title": "Strategic Finance & Operations Lead",
+            "url": "https://jobs.ashbyhq.com/nectar/69752a21-e67b-4160-b969-c76e3ec9f584"
+          },
+          {
+            "title": "Senior Growth / Demand Generation Manager",
+            "url": "https://jobs.ashbyhq.com/nectar/040eb4a2-8197-408a-af29-0e4a957b55e9"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-26",
         "source": "https://api.ashbyhq.com/posting-api/job-board/nectar"
       },
       "sources": [
@@ -10433,7 +10450,7 @@
       "notes": "Business Wire release datelined Palo Alto, Calif.; also participating: True Ventures, GV and Kinship Ventures. Emerged from stealth in 2025.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "navigateai",
@@ -10487,7 +10504,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-26",
         "source": null
       },
       "sources": [
@@ -10497,7 +10514,7 @@
       "notes": "Launch press release datelined San Francisco (GlobeNewswire, May 26, 2026); founded by Opendoor co-founder Eric Wu. Khosla Ventures, Lennar, Tishman Speyer and Helix Electric participated. No headcount or careers page found.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "cactus",
@@ -10642,7 +10659,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/openart",
         "platform": "ashby",
-        "open_roles": 31,
+        "open_roles": 33,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -10654,7 +10671,7 @@
             "url": "https://jobs.ashbyhq.com/openart/2a7c559f-9d91-49cd-8201-bb9086e20074"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-26",
         "source": "https://api.ashbyhq.com/posting-api/job-board/openart"
       },
       "sources": [
@@ -10667,7 +10684,7 @@
       "notes": "TheSaaSNews calls OpenArt a San Francisco, CA-based company and its About page says it is based in San Francisco; Series A co-investors Basis Set Ventures and DCM. No primary headcount source found. Ashby job posts list San Carlos, California locations for several roles.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "dreamteam",
@@ -10816,7 +10833,7 @@
             "url": "https://jobs.ashbyhq.com/onyx/065a86bc-b273-4d9f-a4b3-ea402008512d"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-26",
         "source": "https://api.ashbyhq.com/posting-api/job-board/onyx"
       },
       "sources": [
@@ -10828,7 +10845,7 @@
       "notes": "CityBiz calls Onyx a San Francisco, CA-based company; formerly known as Danswer. Founded year is inferred from the March 2025 post saying the founders started Onyx nearly one year earlier. No headcount source found; last round is Mar 2025 so it is the oldest in this batch.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-26"
     },
     {
       "id": "parahelp",
@@ -20236,6 +20253,241 @@
       "status": "active",
       "added": "2026-12-25",
       "last_verified": "2026-12-25"
+    },
+    {
+      "id": "freckle",
+      "name": "Freckle",
+      "homepage": "https://freckle.tech",
+      "value_prop": "Makes a $199 phone for kids 7 to 13 on its own OS with no browser or app store, so parents unlock features as kids grow.",
+      "sector": "Commerce & Consumer",
+      "city": "NYC",
+      "city_detail": null,
+      "founded": 2025,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 4900000,
+        "date": "2026-12-16",
+        "lead": "Reach Capital",
+        "source": "https://dealroom.co/news/182646-freckle-raises-6-7m-to-build-a-first-phone-for-kids/"
+      },
+      "founders": [
+        {
+          "name": "Sam Terris",
+          "title": "Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/samuelterris",
+          "x": "https://x.com/samterris",
+          "website": null,
+          "source": "https://www.alleywatch.com/2026/12/freckle-first-phone-for-kids-clayos-sam-terris/"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://linkedin.com/company/freckleworld",
+        "source": "https://linkedin.com/company/freckleworld",
+        "as_of": "2026-12-26"
+      },
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-26",
+        "source": "https://freckle.tech"
+      },
+      "sources": [
+        "https://freckle.tech",
+        "https://www.alleywatch.com/2026/12/freckle-first-phone-for-kids-clayos-sam-terris/",
+        "https://dealroom.co/news/182646-freckle-raises-6-7m-to-build-a-first-phone-for-kids/",
+        "https://www.reachcapital.com/resources/news/why-we-invested-in-freckle/",
+        "https://funding.alleywatch.com/companies/freckle"
+      ],
+      "neighborhood": null,
+      "headcount_growth": null,
+      "total_raised_usd": 6700000,
+      "notes": "Seed of $4.9M led by Reach Capital per Dealroom; $6.7M total across pre-seed ($1.8M led by Seven Seven Six) and seed per AlleyWatch. HQ New York per AlleyWatch (NYC funding index) and Dealroom. No careers page found on freckle.tech.",
+      "status": "active",
+      "added": "2026-12-26",
+      "last_verified": "2026-12-26"
+    },
+    {
+      "id": "formal",
+      "name": "Formal",
+      "homepage": "https://www.formal.ai",
+      "value_prop": "Network-layer proxies that enforce least-privilege access and audit every request for AI agents and humans, for enterprise security teams.",
+      "sector": "Security",
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 35000000,
+        "date": "2026-12-08",
+        "lead": "Andreessen Horowitz",
+        "source": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html"
+      },
+      "founders": [
+        {
+          "name": "Mokhtar Bacha",
+          "title": "Founder & CEO",
+          "linkedin": "https://linkedin.com/in/ahmb84",
+          "x": null,
+          "website": "https://mokhtar.ai/",
+          "source": "https://www.formal.ai/about/"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Request a demo",
+        "value": null,
+        "url": "https://www.formal.ai/demo/",
+        "source": "https://www.formal.ai",
+        "as_of": "2026-12-26"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/formal",
+        "platform": "ashby",
+        "open_roles": 11,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Product Marketing Manager",
+            "url": "https://jobs.ashbyhq.com/formal/644ac896-4320-4157-b20e-7484ab8ee5c9"
+          },
+          {
+            "title": "Field Marketing Manager",
+            "url": "https://jobs.ashbyhq.com/formal/eab3b9dd-381f-4742-af59-3fb05b293995"
+          },
+          {
+            "title": "Channel Account Specialist",
+            "url": "https://jobs.ashbyhq.com/formal/7e7ea2d2-c07e-447c-8f74-6da8b8fefa94"
+          }
+        ],
+        "as_of": "2026-12-26",
+        "source": "https://jobs.ashbyhq.com/formal"
+      },
+      "sources": [
+        "https://www.formal.ai",
+        "https://www.formal.ai/about/",
+        "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+        "https://jobs.ashbyhq.com/formal",
+        "https://www.ycombinator.com/companies/formal"
+      ],
+      "neighborhood": null,
+      "headcount_growth": null,
+      "total_raised_usd": null,
+      "notes": "Press release dateline San Francisco. Participants: Thrive Capital, Y Combinator, Definition Capital. Founded year and total raised not stated in fetched sources (Forbes and YC pages disagree on start date), left null.",
+      "status": "active",
+      "added": "2026-12-26",
+      "last_verified": "2026-12-26"
+    },
+    {
+      "id": "zoomlogi",
+      "name": "Zoomlogi",
+      "homepage": "https://www.zoomlogi.com",
+      "value_prop": "AI operating system that monitors and autonomously resolves issues for critical shipments, starting with healthcare logistics teams.",
+      "sector": "Vertical SaaS",
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 28000000,
+        "date": "2026-12-10",
+        "lead": "Flare Capital Partners and General Catalyst",
+        "source": "https://www.prnewswire.com/news-releases/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments-302963306.html"
+      },
+      "founders": [
+        {
+          "name": "Olivier Causse",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/olivier-causse",
+          "x": null,
+          "website": null,
+          "source": "https://www.prnewswire.com/news-releases/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments-302963306.html"
+        },
+        {
+          "name": "Saad Shahzad",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.cerberus-ventures.com/perspectives/why-we-invested-in-zoomlogi"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General email",
+        "value": "info@zoomlogi.com",
+        "url": "https://www.zoomlogi.com/careers",
+        "source": "https://www.zoomlogi.com/careers",
+        "as_of": "2026-12-26"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/zoomlogi",
+        "platform": "ashby",
+        "open_roles": 10,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Founding Biz Ops / BD (SF)",
+            "url": "https://jobs.ashbyhq.com/zoomlogi/bf9bb182-6fef-463d-90e7-5ca456e7b7c9"
+          },
+          {
+            "title": "Founding Head of Marketing",
+            "url": "https://jobs.ashbyhq.com/zoomlogi/f1585d12-bda3-4b82-a77c-46cb42cf2a97"
+          },
+          {
+            "title": "Founding Product Manager",
+            "url": "https://jobs.ashbyhq.com/zoomlogi/79cef20a-79ba-426d-ad3a-8234671de1aa"
+          }
+        ],
+        "as_of": "2026-12-26",
+        "source": "https://jobs.ashbyhq.com/zoomlogi"
+      },
+      "sources": [
+        "https://www.zoomlogi.com",
+        "https://www.prnewswire.com/news-releases/zoomlogi-emerges-from-stealth-with-28m-and-the-ai-operating-system-for-critical-shipments-302963306.html",
+        "https://www.cerberus-ventures.com/perspectives/why-we-invested-in-zoomlogi",
+        "https://jobs.ashbyhq.com/zoomlogi",
+        "https://www.zoomlogi.com/careers"
+      ],
+      "neighborhood": null,
+      "headcount_growth": null,
+      "total_raised_usd": 28000000,
+      "notes": "Emerged from stealth with $28M combined Seed and Series A (stage recorded as Series A); press release dateline and careers page both give San Francisco HQ. Also lists a Chicago office.",
+      "status": "active",
+      "added": "2026-12-26",
+      "last_verified": "2026-12-26"
     }
   ]
 }
