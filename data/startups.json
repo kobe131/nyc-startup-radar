@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "companies": [
     {
       "id": "257",
@@ -5394,7 +5394,7 @@
       "notes": "Founded 2021 per Tracxn and Latka snippets. | Remote-only roles; one is a talent-pool placeholder and Operations Analyst is Argentina-based.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-27",
       "founders": [
         {
           "name": "Pauline Roteta",
@@ -5432,19 +5432,19 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/pasito",
         "platform": "ashby",
-        "open_roles": 3,
+        "open_roles": 5,
         "mba_friendly": true,
         "fit_roles": [
           {
             "title": "Sales Manager, Broker Partnerships",
-            "url": "https://jobs.ashbyhq.com/pasito"
+            "url": "https://jobs.ashbyhq.com/pasito/88396cc2-a366-4a66-ba2c-1d940c3e5917"
           },
           {
-            "title": "Operations Analyst (Argentina)",
-            "url": "https://jobs.ashbyhq.com/pasito"
+            "title": "Operations Analyst",
+            "url": "https://jobs.ashbyhq.com/pasito/292ab65e-4b0b-440d-8778-5ef47613869d"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-27",
         "source": "https://jobs.ashbyhq.com/pasito"
       }
     },
@@ -5491,7 +5491,7 @@
       "notes": "HQ caveat: built in Berlin and announced its move to New York in June 2026. LinkedIn and the Series A coverage say NYC, but Tracxn and PitchBook still list Berlin. Sources also disagree on the founding year (2021 or 2022). | Count includes an unsolicited-application slot. Other co-founders not identified.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-27",
       "founders": [
         {
           "name": "Jennifer Phan",
@@ -5511,18 +5511,18 @@
         "fit_roles": [
           {
             "title": "Creator Program Manager",
-            "url": "https://www.passionfroot.me/careers/creator-program-manager-7ec071cb"
+            "url": "https://jobs.ashbyhq.com/passionfroot/7ec071cb-7eec-496d-8d9d-a14d665f6ea1"
           },
           {
-            "title": "Head of Growth",
-            "url": "https://www.passionfroot.me/careers/head-of-growth-10a08e6d"
+            "title": "Head of Growth Marketing",
+            "url": "https://jobs.ashbyhq.com/passionfroot/10a08e6d-573d-44f7-9ad2-2c7d85e62c68"
           },
           {
-            "title": "Account Executive (Creator Marketing)",
-            "url": "https://jobs.ashbyhq.com/passionfroot"
+            "title": "Founding GTM",
+            "url": "https://jobs.ashbyhq.com/passionfroot/e0d49cd3-a957-4c29-8fef-85c149d68858"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-27",
         "source": "https://jobs.ashbyhq.com/passionfroot"
       }
     },
@@ -5563,7 +5563,7 @@
       "notes": "More than 200,000 items from 2,000+ brands at the time of the Series A.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-27",
       "founders": [
         {
           "name": "Brian McMahon",
@@ -5586,9 +5586,13 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/shoponpickle",
         "platform": "ashby",
-        "open_roles": 8,
+        "open_roles": 7,
         "mba_friendly": true,
         "fit_roles": [
+          {
+            "title": "Director of Operations & Logistics",
+            "url": "https://jobs.ashbyhq.com/shoponpickle/446a87a9-ad9a-4d92-844d-ef07ca4f5486"
+          },
           {
             "title": "Pickle Growth Fellow",
             "url": "https://jobs.ashbyhq.com/shoponpickle/a4b99007-abc7-4efe-9fea-53839a94c669"
@@ -5596,13 +5600,9 @@
           {
             "title": "Comms & Content Intern",
             "url": "https://jobs.ashbyhq.com/shoponpickle/992d0fe9-4616-4620-a0f0-2a0468861008"
-          },
-          {
-            "title": "Director of Operations & Logistics",
-            "url": "https://jobs.ashbyhq.com/shoponpickle/446a87a9-ad9a-4d92-844d-ef07ca4f5486"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-27",
         "source": "https://jobs.ashbyhq.com/shoponpickle"
       }
     },
@@ -5649,7 +5649,7 @@
       "notes": "Release says revenue grew 5x in six months. | Founder titles not stated on source; listed as Co-founder.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-27",
       "founders": [
         {
           "name": "Xavier de Gracia",
@@ -5679,23 +5679,23 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/prosper-ai",
         "platform": "ashby",
-        "open_roles": 17,
+        "open_roles": 20,
         "mba_friendly": true,
         "fit_roles": [
           {
-            "title": "AI Product Manager (NYC)",
-            "url": "https://jobs.ashbyhq.com/prosper-ai"
+            "title": "Partnership Growth Lead",
+            "url": "https://jobs.ashbyhq.com/prosper-ai/90586858-e2eb-4051-a8a6-eff2868a5d55"
           },
           {
-            "title": "Strategic GTM, Manager (NYC)",
-            "url": "https://jobs.ashbyhq.com/prosper-ai"
+            "title": "Strategic GTM, Manager",
+            "url": "https://jobs.ashbyhq.com/prosper-ai/9b88908b-09be-45d5-b1cc-a8b1a1af5480"
           },
           {
-            "title": "Founding GTM Recruiter (NYC)",
-            "url": "https://jobs.ashbyhq.com/prosper-ai"
+            "title": "GTM Strategy & Operations Associate",
+            "url": "https://jobs.ashbyhq.com/prosper-ai/7ff57a2e-954b-4541-98fd-d93fdb78ec6d"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-27",
         "source": "https://jobs.ashbyhq.com/prosper-ai"
       }
     },
@@ -5743,7 +5743,7 @@
       "notes": "Union Square comes from a job post ('about 50 people in Union Square'). ARR doubled in the first six weeks of 2026. | 11 of 12 roles NYC on-site. Mostly senior roles.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-27",
       "founders": [
         {
           "name": "Evan Brown",
@@ -5773,23 +5773,23 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/rebar",
         "platform": "ashby",
-        "open_roles": 12,
+        "open_roles": 10,
         "mba_friendly": true,
         "fit_roles": [
           {
-            "title": "Founding Revenue Operations Lead",
-            "url": "https://jobs.ashbyhq.com/rebar/c5dfd2ac-8af3-4c13-a500-3c1e4af9aae1"
-          },
-          {
-            "title": "Head of Marketing",
-            "url": "https://jobs.ashbyhq.com/rebar/804c39e8-9e33-45cf-86b3-bdf0ef38d0e6"
+            "title": "Strategic Account Executive, Manufacturer Partnerships",
+            "url": "https://jobs.ashbyhq.com/rebar/4a41a9ac-436d-4826-b3cd-2f49273cf7b3"
           },
           {
             "title": "Director of Implementation & Onboarding",
             "url": "https://jobs.ashbyhq.com/rebar/92a09758-cb5f-4619-a09f-4da61fbe7908"
+          },
+          {
+            "title": "Founding Talent Partner",
+            "url": "https://jobs.ashbyhq.com/rebar/6c96bacf-8ce8-463d-9e48-9cd68eb56520"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-27",
         "source": "https://jobs.ashbyhq.com/rebar"
       }
     },
@@ -10907,7 +10907,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-27",
         "source": null
       },
       "sources": [
@@ -10919,7 +10919,7 @@
       "notes": "Series A $18M plus a previously undisclosed $3.2M seed (total $21.2M) announced Sep 11, 2025. LinkedIn lists HQ as San Francisco; Founderland says a seven-person startup in San Francisco. parahelp.com/careers returns 404 so no careers page recorded.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-27"
     },
     {
       "id": "qurrent",
@@ -10970,16 +10970,20 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/qurrent",
         "platform": "ashby",
-        "open_roles": 4,
+        "open_roles": 3,
         "mba_friendly": true,
         "fit_roles": [
           {
             "title": "AI Strategist",
             "url": "https://jobs.ashbyhq.com/qurrent/29ee912c-e3de-42ac-a556-3995d0332a9e"
+          },
+          {
+            "title": "Senior Enterprise Account Executive",
+            "url": "https://jobs.ashbyhq.com/qurrent/988dc92f-be70-4bb8-b313-b0cbe956a911"
           }
         ],
-        "as_of": "2026-12-01",
-        "source": "https://api.ashbyhq.com/posting-api/job-board/qurrent"
+        "as_of": "2026-12-27",
+        "source": "https://jobs.ashbyhq.com/qurrent"
       },
       "sources": [
         "https://qurrent.com",
@@ -10990,7 +10994,7 @@
       "notes": "PR Newswire release for the Series A is datelined San Francisco, March 12, 2026; Streamlined Ventures participated.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-27"
     },
     {
       "id": "rox",
@@ -11041,16 +11045,24 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/Rox-Data-Corp",
         "platform": "ashby",
-        "open_roles": 41,
+        "open_roles": 47,
         "mba_friendly": true,
         "fit_roles": [
           {
             "title": "Growth Strategist",
             "url": "https://jobs.ashbyhq.com/Rox-Data-Corp/e02d74f2-a50e-4822-a1c2-7f2374b94172"
+          },
+          {
+            "title": "Growth Strategist (NYC)",
+            "url": "https://jobs.ashbyhq.com/Rox-Data-Corp/7a77dbc6-97b6-45f3-b823-a1c08863b38e"
+          },
+          {
+            "title": "Demand Generation and Growth Marketing Lead",
+            "url": "https://jobs.ashbyhq.com/Rox-Data-Corp/4e24244b-3041-40f6-80cb-2f8c65b960dd"
           }
         ],
-        "as_of": "2026-12-01",
-        "source": "https://api.ashbyhq.com/posting-api/job-board/Rox-Data-Corp"
+        "as_of": "2026-12-27",
+        "source": "https://jobs.ashbyhq.com/Rox-Data-Corp"
       },
       "sources": [
         "https://www.rox.com",
@@ -11063,7 +11075,7 @@
       "notes": "Reuters (via WTVB) and the company's PR Newswire/Rox releases describe a San Francisco-based company; Series B valued it at $1.3B with Sequoia and Factory participating, so it is the most mature entry here despite a 51-200 LinkedIn band.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-27"
     },
     {
       "id": "final-round-ai",
@@ -11205,7 +11217,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-27",
         "source": null
       },
       "sources": [
@@ -11218,7 +11230,7 @@
       "notes": "PhocusWire (Nov 19, 2026) says Voyage Labs is based in Menlo Park, California; LinkedIn lists Palo Alto. Seed participants include SignalFire and SV Angel. voyagelabs.ai/careers returns 404 so no careers page recorded.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-27"
     },
     {
       "id": "fragment-ai",
@@ -11353,10 +11365,19 @@
       "careers": {
         "url": "https://job-boards.greenhouse.io/numa",
         "platform": "greenhouse",
-        "open_roles": 8,
-        "mba_friendly": false,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
+        "open_roles": 4,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Sales Development Representative (SDR)",
+            "url": "https://job-boards.greenhouse.io/numa/jobs/4284352009"
+          },
+          {
+            "title": "Regional Sales Manager",
+            "url": "https://job-boards.greenhouse.io/numa/jobs/4337300009"
+          }
+        ],
+        "as_of": "2026-12-27",
         "source": "https://boards-api.greenhouse.io/v1/boards/numa/jobs"
       },
       "sources": [
@@ -11368,7 +11389,7 @@
       "notes": "Fortune (Nov 16, 2026) calls Numa Oakland-based; the Series C brings total funding to $96M with Threshold, Costanoa, Touring Capital and Gradient participating. Founded in 2017, so older and larger than most entries (150 people per LinkedIn).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-27"
     },
     {
       "id": "littlebird",
@@ -20488,6 +20509,429 @@
       "status": "active",
       "added": "2026-12-26",
       "last_verified": "2026-12-26"
+    },
+    {
+      "id": "mecka",
+      "name": "Mecka",
+      "homepage": "https://www.mecka.ai",
+      "value_prop": "Data and deployment layer for physical AI: sensors and gloves capture human motion and force data to train robots.",
+      "sector": "Robotics & Hardware",
+      "neighborhood": null,
+      "city": "NYC",
+      "city_detail": null,
+      "founded": 2025,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series C",
+        "amount_usd": 126000000,
+        "date": "2026-12-08",
+        "lead": "Lightspeed Venture Partners",
+        "source": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Josh Gao",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://ca.linkedin.com/in/joshgao",
+          "x": null,
+          "website": null,
+          "source": "https://dealroom.co/news/180091-mecka-raises-126m-series-c-at-1-4b-valuation-for-robot-training-data/"
+        },
+        {
+          "name": "Jason Chong",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://dealroom.co/news/180091-mecka-raises-126m-series-c-at-1-4b-valuation-for-robot-training-data/"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/mecka-ai",
+        "source": "https://www.mecka.ai",
+        "as_of": "2026-12-27"
+      },
+      "careers": {
+        "url": "https://www.mecka.ai/careers",
+        "platform": "company",
+        "open_roles": 44,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Growth Marketing, Associate",
+            "url": "https://jobs.ashbyhq.com/mecka.ai/6feb5614-06a7-48cb-9d62-7e16434eac04"
+          },
+          {
+            "title": "Events & Community Lead",
+            "url": "https://jobs.ashbyhq.com/mecka.ai/517613aa-cd9b-433c-a698-26058c64396c"
+          },
+          {
+            "title": "Strategic Project Lead, Delivery Ops",
+            "url": "https://jobs.ashbyhq.com/mecka.ai/7617ec0c-f0b2-45a8-bd6b-ded57fa2222a"
+          }
+        ],
+        "as_of": "2026-12-27",
+        "source": "https://www.mecka.ai/careers"
+      },
+      "sources": [
+        "https://www.mecka.ai",
+        "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+        "https://dealroom.co/news/180091-mecka-raises-126m-series-c-at-1-4b-valuation-for-robot-training-data/",
+        "https://fortune.com/2026/06/01/mecka-ai-series-a-60-million-robotics-data-training/",
+        "https://www.mecka.ai/news/series-b",
+        "https://www.mecka.ai/careers"
+      ],
+      "notes": "HQ New York City per Fortune (June 2026) and Dealroom; the careers page also lists many Toronto roles. Total raised not stated in a single source, so left n/a. Series C came about two months after a $60M Series B led by Sequoia (Oct 2026).",
+      "status": "active",
+      "added": "2026-12-27",
+      "last_verified": "2026-12-27"
+    },
+    {
+      "id": "inco-ai",
+      "name": "Inco AI",
+      "homepage": "https://inco.ai",
+      "value_prop": "Inference platform for agentic AI that continuously re-tunes the serving stack on live traffic to cut token cost and latency.",
+      "sector": "AI Infrastructure",
+      "neighborhood": null,
+      "city": "SF Bay Area",
+      "city_detail": "Palo Alto",
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 45000000,
+        "date": "2026-12-08",
+        "lead": "B Capital, E14 and Tectonic",
+        "source": "https://www.businesswire.com/news/home/20261208039220/en/Inco-AI-Emerges-From-Stealth-With-%2445-Million-Seed-Round-to-Help-Solve-the-Agentic-AI-Inference-Bottleneck"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Lucas Liebenwein",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.businesswire.com/news/home/20261208039220/en/Inco-AI-Emerges-From-Stealth-With-%2445-Million-Seed-Round-to-Help-Solve-the-Agentic-AI-Inference-Bottleneck"
+        },
+        {
+          "name": "Zhijian Liu",
+          "title": "Co-founder & Chief Scientist",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.businesswire.com/news/home/20261208039220/en/Inco-AI-Emerges-From-Stealth-With-%2445-Million-Seed-Round-to-Help-Solve-the-Agentic-AI-Inference-Bottleneck"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Support email",
+        "value": "support@inco.ai",
+        "url": "mailto:support@inco.ai",
+        "source": "https://inco.ai",
+        "as_of": "2026-12-27"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/inco",
+        "platform": "ashby",
+        "open_roles": 9,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Founding Account Executive",
+            "url": "https://jobs.ashbyhq.com/inco/3cefde5d-958d-4be9-b3a1-964052c99db7"
+          },
+          {
+            "title": "Head of Revenue",
+            "url": "https://jobs.ashbyhq.com/inco/d26abb00-4b70-435b-aa09-e8aac49fe774"
+          }
+        ],
+        "as_of": "2026-12-27",
+        "source": "https://jobs.ashbyhq.com/inco"
+      },
+      "sources": [
+        "https://inco.ai",
+        "https://www.businesswire.com/news/home/20261208039220/en/Inco-AI-Emerges-From-Stealth-With-%2445-Million-Seed-Round-to-Help-Solve-the-Agentic-AI-Inference-Bottleneck",
+        "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+        "https://inco.ai/careers",
+        "https://jobs.ashbyhq.com/inco"
+      ],
+      "notes": "HQ Palo Alto per the Business Wire dateline and TechCrunch; the careers page also lists Brooklyn, NY, and the Ashby board labels locations 'Bay Area HQ'. Total raised not stated, left n/a.",
+      "status": "active",
+      "added": "2026-12-27",
+      "last_verified": "2026-12-27"
+    },
+    {
+      "id": "aesona",
+      "name": "Aesona",
+      "homepage": "https://www.aesona.com",
+      "value_prop": "Trains open-source AI models to mirror one person's beliefs, preferences and decision-making style.",
+      "sector": "AI Applications",
+      "neighborhood": null,
+      "city": "SF Bay Area",
+      "city_detail": "Palo Alto",
+      "founded": 2026,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 6200000,
+        "date": "2026-12-17",
+        "lead": "Work-Bench",
+        "source": "https://www.finsmes.com/2026/12/aesona-raises-6-2m-in-seed-funding.html"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Ian Huang",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.finsmes.com/2026/12/aesona-raises-6-2m-in-seed-funding.html"
+        },
+        {
+          "name": "Jason Xiao",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.finsmes.com/2026/12/aesona-raises-6-2m-in-seed-funding.html"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Careers email",
+        "value": "careers@aesona.com",
+        "url": "mailto:careers@aesona.com",
+        "source": "https://www.aesona.com",
+        "as_of": "2026-12-27"
+      },
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-27",
+        "source": null
+      },
+      "sources": [
+        "https://www.aesona.com",
+        "https://www.finsmes.com/2026/12/aesona-raises-6-2m-in-seed-funding.html"
+      ],
+      "notes": "HQ Palo Alto per FinSMEs (single secondary source). The website has no jobs board, only a careers@ mailbox. Total raised not stated, left n/a.",
+      "status": "active",
+      "added": "2026-12-27",
+      "last_verified": "2026-12-27"
+    },
+    {
+      "id": "ludwig-computing",
+      "name": "Ludwig Computing",
+      "homepage": "https://ludwigcomputing.com",
+      "value_prop": "AI inference chips built on probabilistic computing that need far less memory and energy per token.",
+      "sector": "Robotics & Hardware",
+      "neighborhood": null,
+      "city": "SF Bay Area",
+      "city_detail": "Palo Alto",
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 16000000,
+        "date": "2026-12-03",
+        "lead": "Congruent Ventures (TI Capital co-lead)",
+        "source": "https://ludwigcomputing.com/writings/ludwig-computing-seed-round"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Behtash Behin-Aein",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://ludwigcomputing.com/writings/ludwig-computing-seed-round"
+        },
+        {
+          "name": "Raj Yavatkar",
+          "title": "Co-founder & Chief Product Officer",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://ludwigcomputing.com/writings/ludwig-computing-seed-round"
+        },
+        {
+          "name": "Ram Sunder",
+          "title": "Co-founder & Chief Hardware Officer",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://ludwigcomputing.com/writings/ludwig-computing-seed-round"
+        },
+        {
+          "name": "Anirudh Ghantasala",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://ludwigcomputing.com/writings/ludwig-computing-seed-round"
+        }
+      ],
+      "contact": {
+        "type": "form",
+        "label": "Contact the founders form",
+        "value": null,
+        "url": "https://ludwigcomputing.com/contact",
+        "source": "https://ludwigcomputing.com/contact",
+        "as_of": "2026-12-27"
+      },
+      "careers": {
+        "url": "https://ludwigcomputing.com/careers",
+        "platform": "company",
+        "open_roles": 8,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-27",
+        "source": "https://ludwigcomputing.com/careers"
+      },
+      "sources": [
+        "https://ludwigcomputing.com",
+        "https://ludwigcomputing.com/writings/ludwig-computing-seed-round",
+        "https://ludwigcomputing.com/careers",
+        "https://ludwigcomputing.com/contact"
+      ],
+      "notes": "HQ Palo Alto per the company's own press release dateline. All 8 open roles are algorithm, chip or systems engineering. Total raised not stated, left n/a.",
+      "status": "active",
+      "added": "2026-12-27",
+      "last_verified": "2026-12-27"
+    },
+    {
+      "id": "aktoria-robotics",
+      "name": "Aktoria Robotics",
+      "homepage": "https://aktoria.com",
+      "value_prop": "Teleoperation data and managed remote operators for robotics companies training and deploying robots.",
+      "sector": "Robotics & Hardware",
+      "neighborhood": null,
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2026,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 6000000,
+        "date": "2026-12-22",
+        "lead": "Accel",
+        "source": "https://robottoday.com/industry-briefing/aktoria-raises-6-million-seed-led-by-accel-and-plans-five-humanoid-platforms/21058"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Jaskaran Singh Walia",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.ycombinator.com/companies/aktoria-robotics"
+        },
+        {
+          "name": "Shreenabh Agrawal",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.ycombinator.com/companies/aktoria-robotics"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Founders email",
+        "value": "founders@aktoria.com",
+        "url": "mailto:founders@aktoria.com",
+        "source": "https://www.ycombinator.com/companies/aktoria-robotics",
+        "as_of": "2026-12-27"
+      },
+      "careers": {
+        "url": "https://www.ycombinator.com/companies/aktoria-robotics/jobs",
+        "platform": "yc",
+        "open_roles": 7,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Head of Marketing",
+            "url": "https://www.ycombinator.com/companies/aktoria-robotics/jobs"
+          },
+          {
+            "title": "Robotics Operations Lead",
+            "url": "https://www.ycombinator.com/companies/aktoria-robotics/jobs"
+          },
+          {
+            "title": "Egocentric Operations Lead",
+            "url": "https://www.ycombinator.com/companies/aktoria-robotics/jobs"
+          }
+        ],
+        "as_of": "2026-12-27",
+        "source": "https://www.ycombinator.com/companies/aktoria-robotics/jobs"
+      },
+      "sources": [
+        "https://aktoria.com",
+        "https://robottoday.com/industry-briefing/aktoria-raises-6-million-seed-led-by-accel-and-plans-five-humanoid-platforms/21058",
+        "https://www.ycombinator.com/companies/aktoria-robotics",
+        "https://www.ycombinator.com/companies/aktoria-robotics/jobs",
+        "https://www.accel.com/companies/aktoria-robotics"
+      ],
+      "notes": "HQ San Francisco per the round coverage (Humanoids Daily via RobotToday) and the YC profile (S26). Operators are based in Mexico, Morocco and India and most listed roles are in India; fit-role links point to the YC jobs list. Total raised not stated, left n/a.",
+      "status": "active",
+      "added": "2026-12-27",
+      "last_verified": "2026-12-27"
     }
   ]
 }

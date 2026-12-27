@@ -2,6 +2,18 @@
 
 Newest first. One line per added, updated, or retired company.
 
+## 2026-12-27
+
+- Added Mecka (NYC, Series C, $126M led by Lightspeed Venture Partners, announced 2026-12-08, https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/; HQ New York City per Fortune, careers page lists 44 roles)
+- Added Inco AI (SF Bay Area, Palo Alto, Seed, $45M led by B Capital, E14 and Tectonic, announced 2026-12-08, https://www.businesswire.com/news/home/20261208039220/en/Inco-AI-Emerges-From-Stealth-With-%2445-Million-Seed-Round-to-Help-Solve-the-Agentic-AI-Inference-Bottleneck)
+- Added Ludwig Computing (SF Bay Area, Palo Alto, Seed, $16M led by Congruent Ventures with TI Capital, announced 2026-12-03, https://ludwigcomputing.com/writings/ludwig-computing-seed-round)
+- Added Aesona (SF Bay Area, Palo Alto, Seed, $6.2M led by Work-Bench, 2026-12-17, https://www.finsmes.com/2026/12/aesona-raises-6-2m-in-seed-funding.html; HQ from a single secondary source)
+- Added Aktoria Robotics (SF Bay Area, San Francisco, Seed, $6M led by Accel, 2026-12-22, https://robottoday.com/industry-briefing/aktoria-raises-6-million-seed-led-by-accel-and-plans-five-humanoid-platforms/21058; YC S26 profile lists San Francisco)
+- Updated careers: Pasito open roles 3 → 5 (Ashby board, includes one talent-pool listing); Prosper AI 17 → 20; Rebar 12 → 10 (fit roles refreshed, Head of Marketing and Founding RevOps Lead no longer listed); Pickle (shoponpickle.com) 8 → 7; Qurrent 4 → 3 (Senior Enterprise AE added as fit role); Rox 41 → 47; Numa 8 → 4 (Greenhouse board; MBA-fit flag now true for SDR and Regional Sales Manager); Passionfroot stays 6 (fit roles refreshed), all 2026-12-27
+- Re-verified homepages and careers (no changes beyond the date) for Parahelp (no jobs on its YC page, no careers link on the site) and Voyage Labs (no careers page); founders and contacts were not re-checked beyond what the boards show
+- Skipped Acai Travel (NYC $4M seed; the Dec 25 article looks like a repost of older news, round date unclear), Plaud (HQ unclear), Sterling Labs (SF and New York both named as bases), Quantivly (Boston), The Snow League (SEC filing, not a tech startup), Apkudo (Baltimore), Ramp, Cyera, Databricks, Physical Intelligence, ClickHouse (too late-stage); Pickle, Revyl, Kernel, Petual, Zo Computer, Pangram, Narrative, Crux, Launchpoint and NetBox Labs already on the radar
+- Korean VCs page not refreshed (weekly Monday pass)
+
 ## 2026-12-26
 
 - Added Freckle (NYC, Seed, $4.9M led by Reach Capital, $6.7M total with pre-seed, announced 2026-12-16, https://dealroom.co/news/182646-freckle-raises-6-7m-to-build-a-first-phone-for-kids/; HQ New York per AlleyWatch)
