@@ -2,6 +2,18 @@
 
 Newest first. One line per added, updated, or retired company.
 
+## 2026-12-28
+
+- Added New Lantern (SF Bay Area, San Francisco, Series B, $55M led by Bessemer Venture Partners, announced 2026-11-30, https://newlantern.ai/blog/new-lantern-raises-55m-series-b-led-by-bessemer-venture-partners; 4 open roles on Ashby)
+- Added Roger Healthcare (SF Bay Area, San Francisco, Series A, $30M led by M13, announced 2026-12-03, https://www.rogerhealthcare.com/blog/roger-healthcare-raises-30m-to-give-clinicians-their-evenings-back; Fortune and Fierce Healthcare call it a Series A, 10 open roles on Ashby)
+- Added Freebuff (SF Bay Area, San Francisco, Series A, $13.3M led by Standard Capital, announced 2026-12-15, https://freebuff.com/blog/freebuff-series-a; ten-person team per the company, 8 roles on the YC board)
+- Added Aurascape (SF Bay Area, Santa Clara, Series B, $55M co-led by Seligman Ventures and Mayfield, announced 2026-12-15, https://www.prnewswire.com/news-releases/aurascape-unveils-industrys-first-zero-bypass-ai-security-platform-and-raises-55-million-series-b-co-led-by-seligman-ventures-and-mayfield-302967461.html; headcount 85 from a Silicon Valley Business Journal summary, careers page count not readable)
+- Added Perimeter Compute (NYC, Seed, $41M led by Prelude Ventures, announced 2026-12-09, https://www.prnewswire.com/news-releases/perimeter-compute-raises-41m-to-turn-stranded-building-power-into-ai-compute-302962380.html; 12 open roles on Ashby)
+- Updated careers: Sandstone open roles 14 → 11 (fit roles refreshed); Shade 9 → 10 (fit roles refreshed); ShopMy 34 → 32 (fit roles refreshed, Associate, Enterprise Client Strategy no longer listed); Siena 13 → 3 (board moved to jobs.ashbyhq.com/siena, no MBA-fit roles now); Klaimee 5 → 2 (YC board, Founding Broker Partnerships Lead gone); Longeye stays 3 (MBA-fit flag now true for the two Account Executive roles); Magrathea careers page added (no open roles, hiring in Salt Lake City planned for 2027, hello@magratheametals.com published there); Moonwalk Biosciences careers page added (no open roles listed), all 2026-12-28
+- Re-verified (no changes beyond the date) Sava (2 roles on the YC board, founders match the YC page), Littlebird (8 roles on the Gem board), Mara (careers page lists no roles), Snag (homepage loads); founders and contacts were not re-checked beyond what the boards show
+- Skipped Apptor AI (NYC dateline but Tel Aviv engineering roles, HQ unclear), Avartha (HQ not stated), Plaud, Sterling Labs, Quantivly (Boston), The Snow League (SEC filing, not a tech startup), Apkudo (Baltimore), Neuralwatt (Seattle), Ramp, Cyera, Databricks, Physical Intelligence, ClickHouse, Doppel, Mercor, Micro1 (too late-stage); Goodfire, Brain Co., DatologyAI, Manifest, Hercules, Crux, Launchpoint, Plastic Labs, Resolvd, Quadrillion and Loops Beauty were already on the radar
+- Korean VCs page not refreshed (weekly Monday pass)
+
 ## 2026-12-27
 
 - Added Mecka (NYC, Series C, $126M led by Lightspeed Venture Partners, announced 2026-12-08, https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/; HQ New York City per Fortune, careers page lists 44 roles)

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "companies": [
     {
       "id": "257",
@@ -5928,7 +5928,7 @@
       "notes": "Company states HQ in New York, NY. Follows $10M Sequoia-led seed (Jan 2026). AlleyWatch reported a conflicting $49.6M total from SEC filings, so total left null. | Co-founder Jarryd (surname not found) omitted.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-28",
       "founders": [
         {
           "name": "Nick Fleisher",
@@ -5950,23 +5950,23 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/sandstone",
         "platform": "ashby",
-        "open_roles": 14,
+        "open_roles": 11,
         "mba_friendly": true,
         "fit_roles": [
           {
-            "title": "Founding Growth Marketer",
-            "url": "https://jobs.ashbyhq.com/sandstone/6a86aaf7-ced3-436b-b41c-62187a6c7ce4"
-          },
-          {
-            "title": "Customer Strategy Lead",
-            "url": "https://jobs.ashbyhq.com/sandstone/accdad85-3fb5-4c80-af1e-12e4baeb77bc"
+            "title": "Talent Lead",
+            "url": "https://jobs.ashbyhq.com/Sandstone/40248622-485c-45f4-98b5-d2da21b527e4"
           },
           {
             "title": "Founding Product Manager",
-            "url": "https://jobs.ashbyhq.com/sandstone/361e960c-776a-4dbe-8da2-c779feb240a4"
+            "url": "https://jobs.ashbyhq.com/Sandstone/361e960c-776a-4dbe-8da2-c779feb240a4"
+          },
+          {
+            "title": "Founding Sales Development Representative",
+            "url": "https://jobs.ashbyhq.com/Sandstone/df9ef4c9-7fc7-49f4-9acd-fccc3921a227"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-28",
         "source": "https://jobs.ashbyhq.com/sandstone"
       }
     },
@@ -6006,7 +6006,7 @@
       "notes": "Emerged from stealth with the round; founders Nimit Maru (Fullstack Academy) and Rush Sadiwala. | Second open role is Founding Engineer. Roles require US citizen/visa.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-28",
       "founders": [
         {
           "name": "Nimit Maru",
@@ -6044,7 +6044,7 @@
             "url": "https://www.ycombinator.com/companies/sava-trust-company/jobs/mFu7om9-founding-product-manager"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-28",
         "source": "https://www.ycombinator.com/companies/sava-trust-company/jobs"
       }
     },
@@ -6086,7 +6086,7 @@
       "notes": "TechCrunch doesn't name the stage; 'Series B' comes from Tracxn and F4 Fund. Founding year conflicts (TechCrunch says both 2024 and 'nearly four years old'). | All roles NYC hybrid. Job-level URLs not captured, board URL used.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-28",
       "founders": [
         {
           "name": "Brandon Fan",
@@ -6109,23 +6109,23 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/shade-inc",
         "platform": "ashby",
-        "open_roles": 9,
+        "open_roles": 10,
         "mba_friendly": true,
         "fit_roles": [
           {
-            "title": "Founding GTM Engineer",
-            "url": "https://jobs.ashbyhq.com/shade-inc"
-          },
-          {
             "title": "Business Development Representative",
-            "url": "https://jobs.ashbyhq.com/shade-inc"
+            "url": "https://jobs.ashbyhq.com/shade-inc/365cf572-c0b4-4d62-9968-ed0ffadb5d30"
           },
           {
             "title": "Head of Finance",
-            "url": "https://jobs.ashbyhq.com/shade-inc"
+            "url": "https://jobs.ashbyhq.com/shade-inc/aae17417-29e6-4036-b54c-0a15b9645d4a"
+          },
+          {
+            "title": "HR & Recruiting Lead",
+            "url": "https://jobs.ashbyhq.com/shade-inc/72a7e9b4-c0bc-4673-9444-bd207ebe6f85"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-28",
         "source": "https://jobs.ashbyhq.com/shade-inc"
       }
     },
@@ -6166,7 +6166,7 @@
       "notes": "$1.5B valuation and 200% YoY revenue growth. The press release doesn't name the stage; 'Series C' comes from secondary trackers. Totals conflict across trackers ($169M-$175M), so left null.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-28",
       "founders": [
         {
           "name": "Harry Rein",
@@ -6204,7 +6204,7 @@
       "careers": {
         "url": "https://job-boards.greenhouse.io/shopmy",
         "platform": "greenhouse",
-        "open_roles": 34,
+        "open_roles": 32,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -6216,11 +6216,11 @@
             "url": "https://job-boards.greenhouse.io/shopmy/jobs/4085872008"
           },
           {
-            "title": "Associate, Enterprise Client Strategy",
-            "url": "https://job-boards.greenhouse.io/shopmy/jobs/5167043008"
+            "title": "Senior Associate, Strategic Finance (GTM)",
+            "url": "https://job-boards.greenhouse.io/shopmy/jobs/5511230008"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-28",
         "source": "https://job-boards.greenhouse.io/shopmy"
       }
     },
@@ -6267,7 +6267,7 @@
       "notes": "Lead investor not confirmed in fetched text. | Careers page says 13 roles but the Ashby board (jobs.ashbyhq.com/siena) listed only 5 at fetch time. Team is remote/global.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-28",
       "founders": [
         {
           "name": "Andrei Negrau",
@@ -6295,22 +6295,13 @@
         "as_of": "2026-12-01"
       },
       "careers": {
-        "url": "https://www.siena.cx/careers",
+        "url": "https://jobs.ashbyhq.com/siena",
         "platform": "ashby",
-        "open_roles": 13,
-        "mba_friendly": true,
-        "fit_roles": [
-          {
-            "title": "Strategic Account Manager (New York, remote)",
-            "url": "https://jobs.ashbyhq.com/siena"
-          },
-          {
-            "title": "Product Manager, Agent Platform",
-            "url": "https://jobs.ashbyhq.com/siena"
-          }
-        ],
-        "as_of": "2026-12-01",
-        "source": "https://www.siena.cx/careers"
+        "open_roles": 3,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-28",
+        "source": "https://jobs.ashbyhq.com/siena"
       }
     },
     {
@@ -6349,7 +6340,7 @@
       "notes": "Consumer proptech. Listings growing about 30% month over month (4,500+ NYC listings) per AlleyWatch. a16z speedrun company. | No careers page found.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-28",
       "founders": [
         {
           "name": "Selin Sonmez",
@@ -6382,7 +6373,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-28",
         "source": null
       }
     },
@@ -11468,8 +11459,8 @@
             "url": "https://jobs.gem.com/littlebird/am9icG9zdDqi-y222tVeoibOKM3-Lt7I"
           }
         ],
-        "as_of": "2026-12-01",
-        "source": "https://api.gem.com/job_board/v0/littlebird/job_posts/"
+        "as_of": "2026-12-28",
+        "source": "https://jobs.gem.com/littlebird"
       },
       "sources": [
         "https://littlebird.ai",
@@ -11481,7 +11472,7 @@
       "notes": "PR Newswire release datelined San Francisco, Mar 24, 2026, and Built In SF calls it San Francisco-based; one co-founder's LinkedIn profile shows New York. Seed participants include Lenny Rachitsky and Scott Belsky. No headcount source found; open roles counted via the public Gem job-board API.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-28"
     },
     {
       "id": "wabi",
@@ -12013,7 +12004,7 @@
       "careers": {
         "url": "https://www.ycombinator.com/companies/klaimee/jobs",
         "platform": "yc",
-        "open_roles": 5,
+        "open_roles": 2,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -12021,15 +12012,11 @@
             "url": "https://www.ycombinator.com/companies/klaimee/jobs/HHgwmHa-gtm-intern-founding-team"
           },
           {
-            "title": "Founding Broker Partnerships Lead",
-            "url": "https://www.ycombinator.com/companies/klaimee/jobs/z9edN2S-founding-broker-partnerships-lead"
-          },
-          {
             "title": "Head of Insurance Partnerships (Capacity & Growth)",
             "url": "https://www.ycombinator.com/companies/klaimee/jobs/5hZIgNL-head-of-insurance-partnerships-capacity-growth"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-28",
         "source": "https://www.ycombinator.com/companies/klaimee/jobs"
       },
       "sources": [
@@ -12042,7 +12029,7 @@
       "notes": "YC Spring 2026 (P26). Seed announced July 2026 per YesPress and the company homepage banner; total $5.625M per LinkedIn profile financials ($5.5M seed + $125K earlier). Funding source is a secondary press-aggregator; no primary release found. Offers a founding GTM internship.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-28"
     },
     {
       "id": "fulcrum",
@@ -12586,9 +12573,18 @@
         "url": "https://ats.rippling.com/longeye/jobs",
         "platform": "rippling",
         "open_roles": 3,
-        "mba_friendly": false,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Enterprise Account Executive",
+            "url": "https://ats.rippling.com/longeye/jobs"
+          },
+          {
+            "title": "Mid-Market Account Executive",
+            "url": "https://ats.rippling.com/longeye/jobs"
+          }
+        ],
+        "as_of": "2026-12-28",
         "source": "https://ats.rippling.com/longeye/jobs"
       },
       "sources": [
@@ -12600,7 +12596,7 @@
       "notes": "Series A led by N47 with a16z American Dynamism participating (Business Wire, San Francisco dateline). Sells to justice agencies; sector tagged Legal & Compliance as the closest fit.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-28"
     },
     {
       "id": "petual",
@@ -13913,15 +13909,22 @@
           "source": "https://www.finsmes.com/2026/05/magrathea-raises-24m-in-series-a-funding.html"
         }
       ],
-      "contact": null,
+      "contact": {
+        "type": "email",
+        "label": "General email",
+        "value": "hello@magratheametals.com",
+        "url": "https://www.magratheametals.com/careers",
+        "source": "https://www.magratheametals.com/careers",
+        "as_of": "2026-12-28"
+      },
       "careers": {
-        "url": null,
-        "platform": "none",
-        "open_roles": null,
-        "mba_friendly": null,
+        "url": "https://www.magratheametals.com/careers",
+        "platform": "company",
+        "open_roles": 0,
+        "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": null
+        "as_of": "2026-12-28",
+        "source": "https://www.magratheametals.com/careers"
       },
       "sources": [
         "https://www.magratheametals.com/",
@@ -13932,7 +13935,7 @@
       "notes": "FinSMEs calls it San Francisco-based; pilot facility is in Oakland. Exact day of announcement not stated (May 2026).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-28"
     },
     {
       "id": "moonwalk-biosciences",
@@ -13974,13 +13977,13 @@
       ],
       "contact": null,
       "careers": {
-        "url": null,
-        "platform": "none",
-        "open_roles": null,
-        "mba_friendly": null,
+        "url": "https://moonwalk.bio/careers/",
+        "platform": "company",
+        "open_roles": 0,
+        "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": null
+        "as_of": "2026-12-28",
+        "source": "https://moonwalk.bio/careers/"
       },
       "sources": [
         "https://moonwalk.bio/",
@@ -13990,7 +13993,7 @@
       "notes": "Dateline 'SOUTH SAN FRANCISCO & SAN DIEGO'; FinSMEs lists South San Francisco as HQ. Date is the FinSMEs publication date.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-28"
     },
     {
       "id": "nura-bio",
@@ -14446,7 +14449,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-28",
         "source": "https://mara.inc/career"
       },
       "sources": [
@@ -14457,7 +14460,7 @@
       "notes": "Date is Vestbee publication date.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-28"
     },
     {
       "id": "optivolt",
@@ -20932,6 +20935,409 @@
       "status": "active",
       "added": "2026-12-27",
       "last_verified": "2026-12-27"
+    },
+    {
+      "neighborhood": "Jackson Square",
+      "headcount_growth": null,
+      "total_raised_usd": null,
+      "notes": "San Francisco (Jackson Square office) per company careers page and the press release dateline. Founding year 2021 per FinSMEs (2024 Series A coverage). Earlier $19M Series A led by Benchmark in Nov 2024; total raised not restated in the Series B release. Four open roles are engineering, research, clinical customer success and an executive assistant, so none counted as MBA-fit.",
+      "status": "active",
+      "added": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "contact": null,
+      "id": "new-lantern",
+      "name": "New Lantern",
+      "homepage": "https://newlantern.ai",
+      "value_prop": "Cloud-native radiology platform combining viewer, worklist and AI reporting so radiologists read more cases with less clerical work.",
+      "sector": "Health & Bio",
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2021,
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 55000000,
+        "date": "2026-11-30",
+        "lead": "Bessemer Venture Partners",
+        "source": "https://newlantern.ai/blog/new-lantern-raises-55m-series-b-led-by-bessemer-venture-partners"
+      },
+      "founders": [
+        {
+          "name": "Shiva Suri",
+          "title": "Founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://newlantern.ai/blog/new-lantern-raises-55m-series-b-led-by-bessemer-venture-partners"
+        }
+      ],
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/newlantern",
+        "platform": "ashby",
+        "open_roles": 4,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-28",
+        "source": "https://jobs.ashbyhq.com/newlantern"
+      },
+      "sources": [
+        "https://newlantern.ai",
+        "https://newlantern.ai/blog/new-lantern-raises-55m-series-b-led-by-bessemer-venture-partners",
+        "https://dealroom.co/news/178886-new-lantern-raises-55m-to-replace-radiology-s-legacy-software/",
+        "https://www.finsmes.com/2024/11/new-lantern-raises-19m-in-series-a-funding.html",
+        "https://newlantern.ai/careers",
+        "https://jobs.ashbyhq.com/newlantern"
+      ]
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "total_raised_usd": null,
+      "notes": "Press release dateline is San Francisco; careers roles are San Francisco Office. The company release says only '$30M in funding led by M13'; Fortune and Fierce Healthcare call it a Series A. Founded 2023 per Fierce Healthcare. Spun out of Cornell per the company about page. Total raised not stated.",
+      "status": "active",
+      "added": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "contact": {
+        "type": "email",
+        "label": "Support email",
+        "value": "support@rogerhealthcare.com",
+        "url": "https://www.rogerhealthcare.com/",
+        "source": "https://www.rogerhealthcare.com/",
+        "as_of": "2026-12-28"
+      },
+      "id": "roger-healthcare",
+      "name": "Roger Healthcare",
+      "homepage": "https://www.rogerhealthcare.com",
+      "value_prop": "AI platform that automates documentation, coding and intake for home health agencies, including OASIS assessments and visit notes.",
+      "sector": "Health & Bio",
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2023,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 30000000,
+        "date": "2026-12-03",
+        "lead": "M13",
+        "source": "https://www.rogerhealthcare.com/blog/roger-healthcare-raises-30m-to-give-clinicians-their-evenings-back"
+      },
+      "founders": [
+        {
+          "name": "Yusef Iskandar",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.rogerhealthcare.com/about"
+        },
+        {
+          "name": "Yunus Ansari",
+          "title": "Co-founder & COO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.rogerhealthcare.com/about"
+        },
+        {
+          "name": "Keyur Shah",
+          "title": "Co-founder & CTO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.rogerhealthcare.com/about"
+        }
+      ],
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/rogerhealthcare",
+        "platform": "ashby",
+        "open_roles": 10,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Business Operations",
+            "url": "https://jobs.ashbyhq.com/rogerhealthcare/cfe7352e-6dcc-4ffd-8bc7-75c2f19ec203"
+          },
+          {
+            "title": "Founding Recruiter",
+            "url": "https://jobs.ashbyhq.com/rogerhealthcare/27d09584-cd8e-49cd-8dc4-a51eb200cb20"
+          },
+          {
+            "title": "People Operations Lead",
+            "url": "https://jobs.ashbyhq.com/rogerhealthcare/8be3ecaf-b389-4006-8a69-97ea1e76fb7c"
+          }
+        ],
+        "as_of": "2026-12-28",
+        "source": "https://jobs.ashbyhq.com/rogerhealthcare"
+      },
+      "sources": [
+        "https://www.rogerhealthcare.com",
+        "https://www.rogerhealthcare.com/blog/roger-healthcare-raises-30m-to-give-clinicians-their-evenings-back",
+        "https://fortune.com/2026/12/03/roger-healthcare-lands-30-million-series-a-to-take-the-paperwork-off-nurses-plates/",
+        "https://www.fiercehealthcare.com/finance/roger-healthcare-nabs-30m-series-backed-m13-home-health-ai-platform",
+        "https://www.rogerhealthcare.com/about",
+        "https://jobs.ashbyhq.com/rogerhealthcare"
+      ]
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "total_raised_usd": 15000000,
+      "notes": "YC F24. San Francisco per the company release dateline and YC profile. The release says the earlier co-founder left and several YC founders joined the current ten-person team; only founders named in the release or on the YC profile are listed. Total funding $15M per the release.",
+      "status": "active",
+      "added": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "headcount": {
+        "value": 10,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-15",
+        "source": "https://freebuff.com/blog/freebuff-series-a",
+        "note": "Company release: 'extremely talented team of ten' in San Francisco; the YC profile lists a team size of 12"
+      },
+      "contact": null,
+      "id": "freebuff",
+      "name": "Freebuff",
+      "homepage": "https://freebuff.com",
+      "value_prop": "Ad-supported free AI assistant and coding agent built on open-weight models for consumers and developers.",
+      "sector": "Developer Tools",
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2024,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 13300000,
+        "date": "2026-12-15",
+        "lead": "Standard Capital",
+        "source": "https://freebuff.com/blog/freebuff-series-a"
+      },
+      "founders": [
+        {
+          "name": "James Grugett",
+          "title": "Founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://freebuff.com/blog/freebuff-series-a"
+        },
+        {
+          "name": "Dawson Chen",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.ycombinator.com/companies/freebuff"
+        }
+      ],
+      "careers": {
+        "url": "https://www.ycombinator.com/companies/freebuff/jobs",
+        "platform": "yc",
+        "open_roles": 8,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Founding Growth Marketer",
+            "url": "https://www.workatastartup.com/jobs/95411"
+          },
+          {
+            "title": "Founding Account Executive",
+            "url": "https://www.workatastartup.com/jobs/113139"
+          },
+          {
+            "title": "Head of Growth",
+            "url": "https://www.ycombinator.com/companies/freebuff/jobs"
+          }
+        ],
+        "as_of": "2026-12-28",
+        "source": "https://www.ycombinator.com/companies/freebuff/jobs"
+      },
+      "sources": [
+        "https://freebuff.com",
+        "https://freebuff.com/blog/freebuff-series-a",
+        "https://dealroom.co/news/182094-freebuff-raises-13-3m-to-fund-free-ai-tools-with-ads/",
+        "https://www.ycombinator.com/companies/freebuff",
+        "https://www.ycombinator.com/companies/freebuff/jobs"
+      ]
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "total_raised_usd": null,
+      "notes": "Headquartered in Santa Clara per the press release. Total funding is 'more than $100 million' per the release (left null as no exact figure). The careers page loads its job list dynamically, so the open-role count could not be read.",
+      "status": "active",
+      "added": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "headcount": {
+        "value": 85,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-15",
+        "source": "https://www.bizjournals.com/sanjose/news/2026/12/15/aurascape-55-million-funding-santa-clara-expansion.html",
+        "note": "Silicon Valley Business Journal summary: grew from 60 to 85 employees (full article not read)"
+      },
+      "contact": null,
+      "id": "aurascape",
+      "name": "Aurascape",
+      "homepage": "https://aurascape.ai",
+      "value_prop": "AI security platform that enforces one policy over employee AI use and enterprise AI agents across endpoints, networks and cloud.",
+      "sector": "Security",
+      "city": "SF Bay Area",
+      "city_detail": "Santa Clara",
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 55000000,
+        "date": "2026-12-15",
+        "lead": "Seligman Ventures and Mayfield",
+        "source": "https://www.prnewswire.com/news-releases/aurascape-unveils-industrys-first-zero-bypass-ai-security-platform-and-raises-55-million-series-b-co-led-by-seligman-ventures-and-mayfield-302967461.html"
+      },
+      "founders": [
+        {
+          "name": "Moinul Khan",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/moinulkhan",
+          "x": null,
+          "website": null,
+          "source": "https://aurascape.ai/company/"
+        },
+        {
+          "name": "Viswesh Ananthakrishnan",
+          "title": "Co-founder, Product Management",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://aurascape.ai/company/"
+        },
+        {
+          "name": "Liang Li",
+          "title": "Co-founder, Engineering",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://aurascape.ai/company/"
+        }
+      ],
+      "careers": {
+        "url": "https://aurascape.ai/join-our-team/",
+        "platform": "company",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-28",
+        "source": "https://aurascape.ai/join-our-team/"
+      },
+      "sources": [
+        "https://aurascape.ai",
+        "https://aurascape.ai/company/",
+        "https://www.prnewswire.com/news-releases/aurascape-unveils-industrys-first-zero-bypass-ai-security-platform-and-raises-55-million-series-b-co-led-by-seligman-ventures-and-mayfield-302967461.html",
+        "https://fortune.com/2026/12/15/exclusive-aurascape-raises-55-million-series-b-to-do-what-cybersecurity-giants-cant/",
+        "https://www.bizjournals.com/sanjose/news/2026/12/15/aurascape-55-million-funding-santa-clara-expansion.html",
+        "https://aurascape.ai/join-our-team/"
+      ]
+    },
+    {
+      "neighborhood": null,
+      "headcount_growth": null,
+      "total_raised_usd": null,
+      "notes": "New York dateline on the press release; several open roles are New York City-based. Founded in 2026 ('six months after its founding' per Commercial Observer). Early support from Montauk Capital; total raised not stated beyond the $41M seed.",
+      "status": "active",
+      "added": "2026-12-28",
+      "last_verified": "2026-12-28",
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "contact": {
+        "type": "email",
+        "label": "General email",
+        "value": "info@perimetercompute.com",
+        "url": "https://perimetercompute.com/company/",
+        "source": "https://perimetercompute.com/company/",
+        "as_of": "2026-12-28"
+      },
+      "id": "perimeter-compute",
+      "name": "Perimeter Compute",
+      "homepage": "https://perimetercompute.com",
+      "value_prop": "Retrofits unused power in existing buildings into GPU Inference Hubs, a low-latency inference cloud for AI labs and enterprises.",
+      "sector": "AI Infrastructure",
+      "city": "NYC",
+      "city_detail": null,
+      "founded": 2026,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 41000000,
+        "date": "2026-12-09",
+        "lead": "Prelude Ventures",
+        "source": "https://www.prnewswire.com/news-releases/perimeter-compute-raises-41m-to-turn-stranded-building-power-into-ai-compute-302962380.html"
+      },
+      "founders": [
+        {
+          "name": "David Hall",
+          "title": "Founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://perimetercompute.com/company/"
+        },
+        {
+          "name": "Maxx Garrison",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://perimetercompute.com/company/"
+        }
+      ],
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/perimetercompute",
+        "platform": "ashby",
+        "open_roles": 12,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Senior Transaction Manager",
+            "url": "https://jobs.ashbyhq.com/perimetercompute/7eeb93b4-eb09-4445-bd5b-e027084e4a76"
+          },
+          {
+            "title": "Infrastructure Deployment Manager",
+            "url": "https://jobs.ashbyhq.com/perimetercompute/be8a1984-94a9-4b60-bd07-497308751bef"
+          },
+          {
+            "title": "Utility Manager",
+            "url": "https://jobs.ashbyhq.com/perimetercompute/25178692-e9ab-4599-b74e-e8ebb10efb54"
+          }
+        ],
+        "as_of": "2026-12-28",
+        "source": "https://jobs.ashbyhq.com/perimetercompute"
+      },
+      "sources": [
+        "https://perimetercompute.com",
+        "https://www.prnewswire.com/news-releases/perimeter-compute-raises-41m-to-turn-stranded-building-power-into-ai-compute-302962380.html",
+        "https://commercialobserver.com/2026/12/perimeter-compute-seed-round/",
+        "https://perimetercompute.com/company/",
+        "https://jobs.ashbyhq.com/perimetercompute"
+      ]
     }
   ]
 }
