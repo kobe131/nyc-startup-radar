@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "companies": [
     {
       "id": "257",
@@ -6415,7 +6415,7 @@
       "notes": "Stage labeled 'Series B+ growth' in a LinkedIn post and 'growth equity' by Caplight; lead per that post; total per AlleyWatch. NYC HQ per Caplight/Dealroom snippets. | All roles listed as remote; count of 23 parsed from the board.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-29",
       "founders": [
         {
           "name": "Jeffrey Chivers",
@@ -6445,24 +6445,24 @@
       "careers": {
         "url": "https://job-boards.greenhouse.io/syllo",
         "platform": "greenhouse",
-        "open_roles": 23,
+        "open_roles": 22,
         "mba_friendly": true,
         "fit_roles": [
-          {
-            "title": "Operations and Change Enablement Strategist",
-            "url": "https://job-boards.greenhouse.io/syllo/jobs/4374446009"
-          },
           {
             "title": "Senior Strategy and Corporate Development Analyst",
             "url": "https://job-boards.greenhouse.io/syllo/jobs/4526907009"
           },
           {
-            "title": "Sales Enablement Manager",
-            "url": "https://job-boards.greenhouse.io/syllo/jobs/4329185009"
+            "title": "Senior Product & Engineering Operations Manager",
+            "url": "https://job-boards.greenhouse.io/syllo/jobs/4533137009"
+          },
+          {
+            "title": "Change Management Director",
+            "url": "https://job-boards.greenhouse.io/syllo/jobs/4329173009"
           }
         ],
-        "as_of": "2026-12-01",
-        "source": "https://job-boards.greenhouse.io/syllo"
+        "as_of": "2026-12-29",
+        "source": "https://boards-api.greenhouse.io/v1/boards/syllo/jobs"
       }
     },
     {
@@ -6501,7 +6501,7 @@
       "notes": "Total from homepage ('We raised $17M'). Serves healthcare employers but the product is recruiting software (HR tech). | All 4 open roles are engineering. Founder titles (CEO/CTO) not stated on source.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-29",
       "founders": [
         {
           "name": "Kaushik Narasimhan",
@@ -6534,8 +6534,8 @@
         "open_roles": 4,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": "https://jobs.ashbyhq.com/take2"
+        "as_of": "2026-12-29",
+        "source": "https://api.ashbyhq.com/posting-api/job-board/take2"
       }
     },
     {
@@ -6574,7 +6574,7 @@
       "notes": "Press release: 'NYC based company spun off from Columbia University'. | Visible roles are Research Scientist (Robot Learning) and Robotics Software Engineer; page text did not allow a reliable count.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-29",
       "founders": [
         {
           "name": "Pedro Piacenza",
@@ -6615,7 +6615,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-29",
         "source": "https://www.tangentrobotics.ai/careers/"
       }
     },
@@ -6656,7 +6656,7 @@
       "notes": "LinkedIn lists New York HQ and 51-200 size band (later than Fortune's 29). | Roles are sales/solutions/engineering.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-29",
       "founders": [
         {
           "name": "Elizabeth Nammour",
@@ -6679,11 +6679,24 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/teleskope",
         "platform": "ashby",
-        "open_roles": 8,
-        "mba_friendly": false,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": "https://jobs.ashbyhq.com/teleskope"
+        "open_roles": 6,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Enterprise Account Executive – San Francisco Bay Area",
+            "url": "https://jobs.ashbyhq.com/teleskope/43876110-cf0d-4e7e-97a0-ed01636f883e"
+          },
+          {
+            "title": "Enterprise Account Executive – Mountain West",
+            "url": "https://jobs.ashbyhq.com/teleskope/961c2210-bb79-4bc6-8d22-770800668425"
+          },
+          {
+            "title": "Enterprise Account Executive – Central Region",
+            "url": "https://jobs.ashbyhq.com/teleskope/f24df80f-f91e-4c23-9dc0-2dba4fa42430"
+          }
+        ],
+        "as_of": "2026-12-29",
+        "source": "https://api.ashbyhq.com/posting-api/job-board/teleskope"
       }
     },
     {
@@ -6755,7 +6768,7 @@
     {
       "id": "texture",
       "name": "Texture",
-      "homepage": "https://www.texture.energy",
+      "homepage": "https://www.texturehq.com",
       "value_prop": "Grid software platform giving utilities, especially co-ops, one view of every device and data source on the network.",
       "sector": "Climate & Energy",
       "neighborhood": null,
@@ -6783,12 +6796,13 @@
       "sources": [
         "https://www.texture.energy",
         "https://www.eznewswire.com/newsroom/texture-raises-12-5-million-to-tackle-modern-grid-operational-complexity",
-        "https://pulse2.com/texture-12-5-million-series-a/"
+        "https://pulse2.com/texture-12-5-million-series-a/",
+        "https://www.texturehq.com"
       ],
-      "notes": "Pulse 2.0 describes it as New York-based. | Real domain is texturehq.com (seed lists texture.energy). A Gusto board showed a Chief of Staff role, unverified as current.",
+      "notes": "Pulse 2.0 describes it as New York-based. | Homepage updated 2026-12-29 to texturehq.com, where texture.energy now redirects. A Gusto board showed a Chief of Staff role, unverified as current.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-29",
       "founders": [
         {
           "name": "Sanjiv Sanghavi",
@@ -6829,8 +6843,8 @@
         "open_roles": 4,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": "https://jobs.ashbyhq.com/texture"
+        "as_of": "2026-12-29",
+        "source": "https://api.ashbyhq.com/posting-api/job-board/texture"
       }
     },
     {
@@ -11526,7 +11540,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-29",
         "source": null
       },
       "sources": [
@@ -11537,7 +11551,7 @@
       "notes": "SiliconANGLE (Oct 29, 2026) calls Wabi San Francisco-based and says IVP led a $55M seed at a $1.25B valuation (Amazon Alexa Fund, a16z and Forerunner participated). Founded by Replika founder Eugenia Kuyda. No careers page found.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-29"
     },
     {
       "id": "hedra",
@@ -11635,13 +11649,13 @@
       "city_detail": "San Francisco",
       "founded": null,
       "headcount": {
-        "value": null,
+        "value": 2,
         "min": null,
         "max": null,
         "estimate": false,
-        "as_of": null,
-        "source": null,
-        "note": null
+        "as_of": "2026-12-29",
+        "source": "https://www.ycombinator.com/companies/orange-slice/jobs",
+        "note": "YC company page lists team size 2"
       },
       "headcount_growth": null,
       "last_round": {
@@ -11676,7 +11690,7 @@
         "open_roles": 1,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-29",
         "source": "https://www.ycombinator.com/companies/orange-slice/jobs"
       },
       "sources": [
@@ -11685,10 +11699,10 @@
         "https://www.ycombinator.com/companies/orange-slice",
         "https://www.ycombinator.com/companies/orange-slice/jobs"
       ],
-      "notes": "Y Combinator S25 company listed in San Francisco; Business Insider (Feb 6, 2026) reports the $5.3M seed co-led by 1984 Ventures and Moxxie Ventures and names co-founders Vihaar Nandigala and Kishan Sripada (Sripada's LinkedIn snippet shows another current employer, so only Nandigala is listed). Dealroom lists 2-10 people but no primary headcount source was found. The single open role is an engineering hire.",
+      "notes": "Y Combinator S25 company listed in San Francisco; Business Insider (Feb 6, 2026) reports the $5.3M seed co-led by 1984 Ventures and Moxxie Ventures and names co-founders Vihaar Nandigala and Kishan Sripada (Sripada's LinkedIn snippet shows another current employer, so only Nandigala is listed). YC page lists team size 2 (2026-12-29). The single open role is an engineering hire.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-29"
     },
     {
       "id": "harbor",
@@ -11920,7 +11934,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/Outmarket",
         "platform": "ashby",
-        "open_roles": 19,
+        "open_roles": 20,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -11930,10 +11944,14 @@
           {
             "title": "Head of Growth",
             "url": "https://jobs.ashbyhq.com/outmarket/ff06aca3-7747-4806-940e-f924ded089cd"
+          },
+          {
+            "title": "Head of Content",
+            "url": "https://jobs.ashbyhq.com/outmarket/69393dfa-b9fc-4553-ab7a-2fc6834b2235"
           }
         ],
-        "as_of": "2026-12-01",
-        "source": "https://jobs.ashbyhq.com/Outmarket"
+        "as_of": "2026-12-29",
+        "source": "https://api.ashbyhq.com/posting-api/job-board/outmarket"
       },
       "sources": [
         "https://outmarket.ai",
@@ -11945,7 +11963,7 @@
       "notes": "HQ San Francisco per Series A press release dateline (May 13, 2026) and LinkedIn; most job listings are remote (US/India), so the team is largely distributed. Series B valued the company at about $335M per TechCrunch's source. Prior round: $17M Series A (May 2026).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-29"
     },
     {
       "id": "klaimee",
@@ -12653,16 +12671,24 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/petual",
         "platform": "ashby",
-        "open_roles": 9,
+        "open_roles": 10,
         "mba_friendly": true,
         "fit_roles": [
           {
+            "title": "CS Strategy & Ops Lead",
+            "url": "https://jobs.ashbyhq.com/petual/1c43ce6a-103d-4387-a1df-73ff3e1d2c5e"
+          },
+          {
             "title": "Growth Marketing",
             "url": "https://jobs.ashbyhq.com/petual/76952432-b9ae-4f6f-9992-45371bfbb485"
+          },
+          {
+            "title": "Community, Customers and Events",
+            "url": "https://jobs.ashbyhq.com/petual/c06102b9-9609-490f-a52c-08db8307eda6"
           }
         ],
-        "as_of": "2026-12-01",
-        "source": "https://jobs.ashbyhq.com/petual"
+        "as_of": "2026-12-29",
+        "source": "https://api.ashbyhq.com/posting-api/job-board/petual"
       },
       "sources": [
         "https://petual.com",
@@ -12674,7 +12700,7 @@
       "notes": "Series A announced Dec 1, 2026; second round of 2026 after a $20M a16z-led seed in April. Total $45M per the release.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-29"
     },
     {
       "id": "readily",
@@ -12726,9 +12752,18 @@
         "url": "https://www.ycombinator.com/companies/readily/jobs",
         "platform": "yc",
         "open_roles": 7,
-        "mba_friendly": false,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Account Executive - Sales",
+            "url": "https://www.ycombinator.com/companies/readily/jobs/VTSA8uM-account-executive-sales"
+          },
+          {
+            "title": "Marketing Manager",
+            "url": "https://www.ycombinator.com/companies/readily/jobs/VKVtK8S-marketing-manager"
+          }
+        ],
+        "as_of": "2026-12-29",
         "source": "https://www.ycombinator.com/companies/readily/jobs"
       },
       "sources": [
@@ -12737,10 +12772,10 @@
         "https://www.linkedin.com/company/readilyai",
         "https://www.ycombinator.com/companies/readily/jobs"
       ],
-      "notes": "Backed by Define Ventures, Y Combinator and the CHCF Innovation Fund. Open roles are mostly engineering plus a founding AE, marketing and a senior compliance program manager (6+ yrs), so not marked MBA-friendly.",
+      "notes": "Backed by Define Ventures, Y Combinator and the CHCF Innovation Fund. Open roles are mostly engineering plus a founding AE, marketing and a senior compliance program manager (6+ yrs), MBA-friendly flag now true for the Account Executive and Marketing Manager roles (2026-12-29).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-29"
     },
     {
       "id": "sphinx",
@@ -21338,6 +21373,180 @@
         "https://perimetercompute.com/company/",
         "https://jobs.ashbyhq.com/perimetercompute"
       ]
+    },
+    {
+      "id": "superdial",
+      "name": "SuperDial",
+      "homepage": "https://superdial.com",
+      "value_prop": "Voice AI agents that call payers, work portals and APIs, and return verified answers for healthcare revenue cycle teams.",
+      "sector": "Health & Bio",
+      "neighborhood": null,
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2021,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": "LinkedIn shows an 11-50 band in one snapshot and 67 in a search snippet; conflicting, left n/a"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 38500000,
+        "date": "2026-12-16",
+        "lead": "N47",
+        "source": "https://siliconangle.com/2026/12/16/superdial-bags-38-5m-in-funding-to-automate-communications-between-healthcare-providers-and-insurers/"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Sam Schwager",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/sam-schwager-064634ab",
+          "x": null,
+          "website": null,
+          "source": "https://siliconangle.com/2026/12/16/superdial-bags-38-5m-in-funding-to-automate-communications-between-healthcare-providers-and-insurers/"
+        },
+        {
+          "name": "Harrison Caruthers",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://linkedin.com/in/harrison-caruthers-88777792",
+          "x": null,
+          "website": null,
+          "source": "https://thesaasnews.com/news/superdial-raises-38-5m-series-b"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/superdial",
+        "source": "https://www.linkedin.com/company/superdial",
+        "as_of": "2026-12-29"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/superdial",
+        "platform": "ashby",
+        "open_roles": 11,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Chief Operating Officer",
+            "url": "https://jobs.ashbyhq.com/superdial/4e414297-722a-4f59-b56e-0a37953f1563"
+          },
+          {
+            "title": "Deployment Strategist Lead",
+            "url": "https://jobs.ashbyhq.com/superdial/e074cc5c-af88-400e-b4d7-2c5f1e57666a"
+          },
+          {
+            "title": "Growth Marketing Manager",
+            "url": "https://jobs.ashbyhq.com/superdial/39e89198-c2f0-4adb-892a-bfd968a22266"
+          }
+        ],
+        "as_of": "2026-12-29",
+        "source": "https://jobs.ashbyhq.com/superdial"
+      },
+      "sources": [
+        "https://superdial.com",
+        "https://www.superdial.com/about",
+        "https://siliconangle.com/2026/12/16/superdial-bags-38-5m-in-funding-to-automate-communications-between-healthcare-providers-and-insurers/",
+        "https://thesaasnews.com/news/superdial-raises-38-5m-series-b",
+        "https://justraised.io/rounds/4851",
+        "https://pitchbook.com/profiles/company/496116-37",
+        "https://www.linkedin.com/company/superdial",
+        "https://jobs.ashbyhq.com/superdial"
+      ],
+      "notes": "HQ San Francisco per LinkedIn, PitchBook (Burlingame office) and Forbes; the company calls itself bicoastal with a New York office at 322 Eighth Ave, and most open roles are New York-based. Total raised 'past $50 million' per SiliconANGLE (left null, no exact figure). Co-founder surname spelled Caruthers on LinkedIn and Carruthers in SaaS News.",
+      "status": "active",
+      "added": "2026-12-29",
+      "last_verified": "2026-12-29"
+    },
+    {
+      "id": "pinkdx",
+      "name": "PinkDx",
+      "homepage": "https://www.pinkdx.com",
+      "value_prop": "Non-invasive vaginal swab test using RNA sequencing and machine learning to help rule out endometrial cancer in women with abnormal bleeding.",
+      "sector": "Health & Bio",
+      "neighborhood": null,
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2022,
+      "headcount": {
+        "value": null,
+        "min": 11,
+        "max": 50,
+        "estimate": false,
+        "as_of": "2026-12-10",
+        "source": "https://www.linkedin.com/company/pinkdx",
+        "note": "LinkedIn size band"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 45000000,
+        "date": "2026-12-08",
+        "lead": "Mountain Group Partners and Catalio Capital Management (co-led), with Hologic",
+        "source": "https://www.pinkdx.com/news/pinkdx-raises-45-million-in-series-b-financing"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Bonnie Anderson",
+          "title": "Co-founder, Chair & CEO",
+          "linkedin": "https://www.linkedin.com/in/bonnie-anderson-6496002",
+          "x": null,
+          "website": null,
+          "source": "https://www.pinkdx.com/team-bios"
+        },
+        {
+          "name": "Giulia Kennedy",
+          "title": "Co-founder & Chief Scientific Officer",
+          "linkedin": "https://linkedin.com/in/giulia-kennedy-5176481",
+          "x": null,
+          "website": null,
+          "source": "https://www.pinkdx.com/team-bios"
+        },
+        {
+          "name": "Timothy McMeekan",
+          "title": "Co-founder & Chief Financial and Business Officer",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.pinkdx.com/team-bios"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "General inquiries",
+        "value": "info@pinkdx.com",
+        "url": "https://www.pinkdx.com",
+        "source": "https://www.pinkdx.com",
+        "as_of": "2026-12-29"
+      },
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-29",
+        "source": "https://www.pinkdx.com"
+      },
+      "sources": [
+        "https://www.pinkdx.com",
+        "https://www.pinkdx.com/team-bios",
+        "https://www.pinkdx.com/news/pinkdx-raises-45-million-in-series-b-financing",
+        "https://www.pinkdx.com/seriesa",
+        "https://www.linkedin.com/company/pinkdx"
+      ],
+      "notes": "Press release dateline and boilerplate say headquartered in San Francisco; the website lists a Daly City address (2001 Junipero Serra Blvd). Series B co-led by Mountain Group Partners and Catalio Capital Management with a strategic investment from Hologic; a second close for Mayo Clinic is planned for early 2027. Series A was $40M in April 2024 (pinkdx.com/seriesa); total raised left null. No careers page found on the site.",
+      "status": "active",
+      "added": "2026-12-29",
+      "last_verified": "2026-12-29"
     }
   ]
 }

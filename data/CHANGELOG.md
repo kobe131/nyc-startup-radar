@@ -2,6 +2,16 @@
 
 Newest first. One line per added, updated, or retired company.
 
+## 2026-12-29
+
+- Added SuperDial (SF Bay Area, San Francisco, Series B, $38.5M led by N47, announced 2026-12-16, https://siliconangle.com/2026/12/16/superdial-bags-38-5m-in-funding-to-automate-communications-between-healthcare-providers-and-insurers/; HQ San Francisco per LinkedIn and PitchBook but bicoastal with a New York office, 11 open roles on Ashby)
+- Added PinkDx (SF Bay Area, San Francisco, Series B, $45M co-led by Mountain Group Partners and Catalio Capital Management with Hologic, announced 2026-12-08, https://www.pinkdx.com/news/pinkdx-raises-45-million-in-series-b-financing; HQ San Francisco per the release, Daly City office address on the site, no careers page found)
+- Updated careers: Syllo open roles 23 → 22 (Greenhouse API; fit roles refreshed); Teleskope 8 → 6 (MBA-fit flag now true for the Enterprise Account Executive roles); Outmarket 19 → 20; Petual 9 → 10 (fit roles refreshed); Readily stays 7 (MBA-fit flag now true for Account Executive and Marketing Manager); Orange Slice stays 1, headcount n/a → 2 (YC page team size), all 2026-12-29
+- Updated Texture homepage texture.energy → texturehq.com (old domain now redirects)
+- Re-verified (no changes beyond the date) Take2 (4 roles, all engineering), Texture (4 roles), Tangent Robotics (careers page loads, count left n/a), Wabi (no careers page); founders and contacts were not re-checked beyond what the boards show
+- Skipped Ora (SF dateline per TechCrunch, but Dealroom and Israeli outlets place HQ in Israel and every open role is in Tel Aviv), Irregular (SF dateline but founded in Tel Aviv and described as Israeli), Kara (YC, HQ not stated), Meadowport (homepage did not load), Valency Systems (no first-party source found), Sterling, Effective AI, Persim Labs (HQ unclear), Kira (NYC/Palo Alto entries conflict), Plaud, Aniai, The Snow League (SEC filing, not a tech startup), Ramp, Cyera, Rogo, Eon (too late-stage); Pickle, Ellipsis Health, Catharos, Crux, Polyphron, Launchpoint, Bean, Augment, Concept and Plastic Labs already on the radar
+- Korean VCs page not refreshed (weekly Monday pass)
+
 ## 2026-12-28
 
 - Added New Lantern (SF Bay Area, San Francisco, Series B, $55M led by Bessemer Venture Partners, announced 2026-11-30, https://newlantern.ai/blog/new-lantern-raises-55m-series-b-led-by-bessemer-venture-partners; 4 open roles on Ashby)
