@@ -2,6 +2,16 @@
 
 Newest first. One line per added, updated, or retired company.
 
+## 2026-12-30
+
+- Added Sourcerer (SF Bay Area, San Francisco, Seed, $5.8M led by a16z speedrun, announced 2026-12-29, https://www.prnewswire.com/news-releases/sourcerer-raises-5-8m-seed-to-build-the-autonomous-supply-chain-302975566.html; 8 open roles on Ashby)
+- Added First Bite (SF Bay Area, San Francisco, Seed, undisclosed amount led by Dogwood Ventures, announced 2026-12-03, https://www.firstbite.io/blog/seed-round-foodservice-crm; San Francisco per the release dateline, team described as fully remote, careers page lists no open roles)
+- Added Aniai (NYC, Series A, $15M from DI Dongil, announced 2026-12-29, https://www.finsmes.com/2026/12/aniai-raises-15m-in-series-a-funding.html; NYC address on the company site, Korean-founded with a South Korean strategic investor, careers page links only to LinkedIn so open roles are not counted)
+- Updated careers: Traversal open roles 30 → 26 (job-level links for the three fit roles added); Numeral 11 → 17 (MBA-fit flag now true for Partner Manager, Customer Experience Program Manager and Account Executive); Trayd stays 5 (MBA-fit flag now true for the Account Executive and BDR roles); Mosaic Intelligence Labs board found at jobs.ashbyhq.com/mosaicintelligence, 4 roles, none MBA-fit; Neon Commerce board found at jobs.ashbyhq.com/Neon, 1 role (engineering); Natural stays 19 and team size 21, all 2026-12-30
+- Re-verified (no changes beyond the date) Tenbin (no careers page), The Shadery (2 roles, Chief of Staff and Head of Trade still listed), Thesis Care (5 roles on the Trovo Health Greenhouse board), NationGraph (careers page redirects to its About page, no job board count); founders and contacts were not re-checked beyond what the boards show
+- Skipped Ascertain (NYC $24M strategic round on 2026-12-10, stage not stated by any source), radEmploy (NYC $2M pre-seed per AlleyWatch only; HQ not confirmed on the company site), Mayflower Specialty (New York dateline but stage and amount undisclosed), Vela Energy (SF $7M seed only seen via a social post citing Forbes, no first-party source loaded), Quantivly (Boston), Apkudo (Baltimore), Plaud, The Snow League (SEC filing, not a tech startup), Ramp, Cyera, Rogo, Eon (too late-stage); Solid, Ellipsis Health, Obin, Plastic Labs and Crux already on the radar
+- Korean VCs page not refreshed (weekly Monday pass)
+
 ## 2026-12-29
 
 - Added SuperDial (SF Bay Area, San Francisco, Series B, $38.5M led by N47, announced 2026-12-16, https://siliconangle.com/2026/12/16/superdial-bags-38-5m-in-funding-to-automate-communications-between-healthcare-providers-and-insurers/; HQ San Francisco per LinkedIn and PitchBook but bicoastal with a New York office, 11 open roles on Ashby)

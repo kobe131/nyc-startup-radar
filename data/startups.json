@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "companies": [
     {
       "id": "257",
@@ -6736,7 +6736,7 @@
       "notes": "NYC HQ per FinSMEs and Dealroom. tenbin.io is a parked domain; tenbinlabs.xyz is the real site. | No careers page found; a Growth & Marketing Lead role was promoted via LinkedIn posts. Other co-founders not verified (Tracxn lists Jake Lang but not confirmed elsewhere).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-30",
       "founders": [
         {
           "name": "Yuki Yuminaga",
@@ -6761,7 +6761,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-30",
         "source": "https://venturecareers.galaxy.com/companies/tenbin-labs"
       }
     },
@@ -6882,7 +6882,7 @@
       "notes": "Very early: launched alongside its seed round. | No published contact channel found besides Instagram.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-30",
       "founders": [
         {
           "name": "Matt Weiler",
@@ -6909,7 +6909,7 @@
             "url": "https://careers.theshadery.com/head-of-trade"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-30",
         "source": "https://careers.theshadery.com/"
       }
     },
@@ -6948,7 +6948,7 @@
       "notes": "No published contact channel found. Board still under the old Trovo Health slug.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-30",
       "founders": [
         {
           "name": "Niren Gandra, MD",
@@ -6983,7 +6983,7 @@
             "url": "https://job-boards.greenhouse.io/trovohealth"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-30",
         "source": "https://job-boards.greenhouse.io/trovohealth"
       }
     },
@@ -7028,10 +7028,10 @@
         "https://www.linkedin.com/company/traversal-ai",
         "https://www.traversal.com"
       ],
-      "notes": "$1B valuation; ARR up 9x YTD per company. Large round, still Series B. | Job-level URLs not captured, board URL used. Raaz Dwivedi's title not stated beyond founder.",
+      "notes": "$1B valuation; ARR up 9x YTD per company. Large round, still Series B. | Raaz Dwivedi's title not stated beyond founder.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-30",
       "founders": [
         {
           "name": "Anish Agarwal",
@@ -7061,23 +7061,23 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/traversal",
         "platform": "ashby",
-        "open_roles": 30,
+        "open_roles": 26,
         "mba_friendly": true,
         "fit_roles": [
           {
-            "title": "Strategy & Operations (NYC)",
-            "url": "https://jobs.ashbyhq.com/traversal"
+            "title": "Strategy & Operations",
+            "url": "https://jobs.ashbyhq.com/traversal/8329c33d-6a45-48a0-ac35-da63e41f392e"
           },
           {
-            "title": "Revenue Operations & Strategy (NYC)",
-            "url": "https://jobs.ashbyhq.com/traversal"
+            "title": "Revenue Operations & Strategy",
+            "url": "https://jobs.ashbyhq.com/traversal/8686393f-0252-4b20-9ec5-5eb632708a23"
           },
           {
-            "title": "Product Manager (NYC)",
-            "url": "https://jobs.ashbyhq.com/traversal"
+            "title": "Product Manager",
+            "url": "https://jobs.ashbyhq.com/traversal/32398cf2-67a8-410c-8009-cf98ffd42705"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-30",
         "source": "https://jobs.ashbyhq.com/traversal"
       }
     },
@@ -7118,7 +7118,7 @@
       "notes": "YC company. Revenue up more than 600% YoY. RXR is a new partner. | Board hosted on Gem; sales/implementation/engineering roles only.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-30",
       "founders": [
         {
           "name": "Anna Berger",
@@ -7149,9 +7149,18 @@
         "url": "https://www.buildtrayd.com/careers",
         "platform": "other",
         "open_roles": 5,
-        "mba_friendly": false,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Sales Account Executive - NYC",
+            "url": "https://jobs.gem.com/buildtrayd-com/am9icG9zdDrK0R5JlWQxSY4SbR9MCP1Y"
+          },
+          {
+            "title": "Business Development Representative - Sales",
+            "url": "https://jobs.gem.com/buildtrayd-com/am9icG9zdDorktGTm3F2PswmZ0sHv_fD"
+          }
+        ],
+        "as_of": "2026-12-30",
         "source": "https://www.buildtrayd.com/careers"
       }
     },
@@ -13029,7 +13038,7 @@
         "min": null,
         "max": null,
         "estimate": false,
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-30",
         "source": "https://www.natural.com/careers",
         "note": "Company careers page: team so far is 21 people, all based in San Francisco"
       },
@@ -13095,7 +13104,7 @@
             "url": "https://www.natural.com/careers/head-of-finance"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-30",
         "source": "https://www.natural.com/careers"
       },
       "sources": [
@@ -13107,7 +13116,7 @@
       "notes": "Series A led by Kirsten Green at Forerunner, dated July 20, 2026 per release; total funding 'more than $40M' (including a $9.8M seed in Sept 2025). Careers page states 19 open roles and an in-office, six-days-a-week San Francisco culture.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-30"
     },
     {
       "id": "rowspace",
@@ -13575,10 +13584,23 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/numeral",
         "platform": "ashby",
-        "open_roles": 11,
-        "mba_friendly": false,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
+        "open_roles": 17,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Partner Manager, Accounting",
+            "url": "https://jobs.ashbyhq.com/numeral/c55d631b-d65f-4af0-9b7d-c1845bd9d703"
+          },
+          {
+            "title": "Customer Experience Program Manager",
+            "url": "https://jobs.ashbyhq.com/numeral/14771ddc-9e97-4254-8f22-a0aa333587c5"
+          },
+          {
+            "title": "Account Executive, Wholesale & Distribution",
+            "url": "https://jobs.ashbyhq.com/numeral/92aff75d-bfa4-415c-a49f-2e14e8e0085b"
+          }
+        ],
+        "as_of": "2026-12-30",
         "source": "https://jobs.ashbyhq.com/numeral"
       },
       "sources": [
@@ -13591,7 +13613,7 @@
       "notes": "Largest and latest-stage company in this batch (Series C, $157M total; third-party data lists roughly 160-170 employees), so less 0-to-1 than the rest. Previous round was a $35M Series B in Sept 2025.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-30"
     },
     {
       "id": "embo",
@@ -14746,13 +14768,13 @@
         "as_of": "2026-12-01"
       },
       "careers": {
-        "url": "https://mosaicintelligence.xyz/careers/",
+        "url": "https://jobs.ashbyhq.com/mosaicintelligence",
         "platform": "ashby",
-        "open_roles": null,
-        "mba_friendly": null,
+        "open_roles": 4,
+        "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": "https://mosaicintelligence.xyz/careers/"
+        "as_of": "2026-12-30",
+        "source": "https://jobs.ashbyhq.com/mosaicintelligence"
       },
       "sources": [
         "https://mosaicintelligence.xyz/",
@@ -14762,7 +14784,7 @@
       "notes": "Emerged from stealth with $47M across two seed rounds; exact announcement day and lead not seen (article uploaded Nov 2026), so date is YYYY-MM.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-30"
     },
     {
       "id": "parcelbio",
@@ -15568,7 +15590,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-30",
         "source": "https://www.nationgraph.com/careers"
       },
       "sources": [
@@ -15580,7 +15602,7 @@
       "notes": null,
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-30"
     },
     {
       "id": "pensive",
@@ -16150,13 +16172,13 @@
         "as_of": "2026-12-01"
       },
       "careers": {
-        "url": null,
-        "platform": "none",
-        "open_roles": null,
-        "mba_friendly": null,
+        "url": "https://jobs.ashbyhq.com/Neon",
+        "platform": "ashby",
+        "open_roles": 1,
+        "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": null
+        "as_of": "2026-12-30",
+        "source": "https://jobs.ashbyhq.com/Neon"
       },
       "sources": [
         "https://www.neonpay.com",
@@ -16164,10 +16186,10 @@
         "https://www.thesaasnews.com/news/neon-commerce-raises-13m-series-a/",
         "https://www.linkedin.com/company/neoncommerce"
       ],
-      "notes": "Investors include KRAFTON, a16z and Renegade Partners; no lead named. Careers page not found at neonpay.com/careers.",
+      "notes": "Investors include KRAFTON, a16z and Renegade Partners; no lead named. Ashby board linked from the neonpay.com homepage lists one role (Forward Deployed Engineer, South Korea).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-30"
     },
     {
       "id": "sonilo",
@@ -21547,6 +21569,216 @@
       "status": "active",
       "added": "2026-12-29",
       "last_verified": "2026-12-29"
+    },
+    {
+      "id": "sourcerer",
+      "name": "Sourcerer",
+      "homepage": "https://www.sourcererai.com",
+      "value_prop": "AI agents that run international sourcing and shipping end to end, acting as the supplier for distributors and brands.",
+      "sector": "AI Applications",
+      "neighborhood": null,
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 5800000,
+        "date": "2026-12-29",
+        "lead": "a16z speedrun",
+        "source": "https://www.prnewswire.com/news-releases/sourcerer-raises-5-8m-seed-to-build-the-autonomous-supply-chain-302975566.html"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Peter Cetale",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.prnewswire.com/news-releases/sourcerer-raises-5-8m-seed-to-build-the-autonomous-supply-chain-302975566.html"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Company email",
+        "value": "help@sourcererai.com",
+        "url": "mailto:help@sourcererai.com",
+        "source": "https://www.sourcererai.com",
+        "as_of": "2026-12-30"
+      },
+      "careers": {
+        "url": "https://jobs.ashbyhq.com/sourcerer",
+        "platform": "ashby",
+        "open_roles": 8,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Head of Strategic Partnerships",
+            "url": "https://jobs.ashbyhq.com/sourcerer/e901ae7a-c3aa-4e47-9532-8fc822923bf3"
+          },
+          {
+            "title": "Head of Finance",
+            "url": "https://jobs.ashbyhq.com/sourcerer/aeb39b72-68d5-4dd9-9640-b8931803c767"
+          },
+          {
+            "title": "Head of Government Data Partnerships, Southeast Asia",
+            "url": "https://jobs.ashbyhq.com/sourcerer/b2f7874c-746b-4baa-9b80-9a77cf85426c"
+          }
+        ],
+        "as_of": "2026-12-30",
+        "source": "https://jobs.ashbyhq.com/sourcerer"
+      },
+      "sources": [
+        "https://www.sourcererai.com",
+        "https://www.prnewswire.com/news-releases/sourcerer-raises-5-8m-seed-to-build-the-autonomous-supply-chain-302975566.html",
+        "https://www.sourcererai.com/careers",
+        "https://jobs.ashbyhq.com/sourcerer"
+      ],
+      "notes": "San Francisco per the press release dateline and About boilerplate; backed by a16z speedrun (joined July 2025). Release says revenue grew 16x in 2026. Careers page says the team began brokering import orders in 2020 inside a distribution business, so founding year is left blank. Total raised not stated.",
+      "status": "active",
+      "added": "2026-12-30",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "id": "first-bite",
+      "name": "First Bite",
+      "homepage": "https://www.firstbite.io",
+      "value_prop": "Go-to-market CRM and operator database for food and beverage manufacturers selling into foodservice.",
+      "sector": "Vertical SaaS",
+      "neighborhood": null,
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2022,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": null,
+        "date": "2026-12-03",
+        "lead": "Dogwood Ventures",
+        "source": "https://www.firstbite.io/blog/seed-round-foodservice-crm"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Reed McCord",
+          "title": "Founder & CEO",
+          "linkedin": "https://www.linkedin.com/in/reedmccord/",
+          "x": null,
+          "website": null,
+          "source": "https://www.firstbite.io/blog/seed-round-foodservice-crm"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/firstbiteinc",
+        "source": "https://www.firstbite.io",
+        "as_of": "2026-12-30"
+      },
+      "careers": {
+        "url": "https://www.firstbite.io/careers",
+        "platform": "company",
+        "open_roles": 0,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2026-12-30",
+        "source": "https://www.firstbite.io/careers"
+      },
+      "sources": [
+        "https://www.firstbite.io",
+        "https://www.firstbite.io/blog/seed-round-foodservice-crm",
+        "https://www.firstbite.io/about",
+        "https://www.firstbite.io/careers"
+      ],
+      "notes": "San Francisco per the release dateline (Dec 3, 2026); the careers page says the team is fully remote. Round size not disclosed; the release says total funding is over $5M, so total raised is left blank. Priced seed led by Dogwood Ventures with Bread & Butter Ventures and Leadout Capital. Careers page says no open roles.",
+      "status": "active",
+      "added": "2026-12-30",
+      "last_verified": "2026-12-30"
+    },
+    {
+      "id": "aniai",
+      "name": "Aniai",
+      "homepage": "https://www.aniai.ai",
+      "value_prop": "Robotic Alpha Grill that automates the grilling station for quick-service and fast-casual restaurant kitchens.",
+      "sector": "Robotics & Hardware",
+      "neighborhood": null,
+      "city": "NYC",
+      "city_detail": null,
+      "founded": 2020,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 15000000,
+        "date": "2026-12-29",
+        "lead": "DI Dongil",
+        "source": "https://www.finsmes.com/2026/12/aniai-raises-15m-in-series-a-funding.html"
+      },
+      "total_raised_usd": 34000000,
+      "founders": [
+        {
+          "name": "Gunpil Hwang",
+          "title": "CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.finsmes.com/2026/12/aniai-raises-15m-in-series-a-funding.html"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Company email",
+        "value": "contact@aniai.ai",
+        "url": "mailto:contact@aniai.ai",
+        "source": "https://www.aniai.ai",
+        "as_of": "2026-12-30"
+      },
+      "careers": {
+        "url": "https://www.aniai.ai/careers",
+        "platform": "company",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2026-12-30",
+        "source": "https://www.aniai.ai/careers"
+      },
+      "sources": [
+        "https://www.aniai.ai",
+        "https://www.finsmes.com/2026/12/aniai-raises-15m-in-series-a-funding.html",
+        "https://www.aniai.ai/careers"
+      ],
+      "notes": "NYC-based per FinSMEs; the company site lists 263 W 38th St, New York, NY and Aniai, Inc. Korean-founded with commercial deployments in South Korea (the site and company LinkedIn have Korean ties); the new investor DI Dongil is a South Korean manufacturer and the two formed the DI Robotics manufacturing joint venture. Total funding is 'approximately $34M' per FinSMEs. Careers page only links to LinkedIn jobs, so open roles are not counted.",
+      "status": "active",
+      "added": "2026-12-30",
+      "last_verified": "2026-12-30"
     }
   ]
 }
