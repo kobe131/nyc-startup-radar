@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "companies": [
     {
       "id": "257",
@@ -2933,7 +2933,7 @@
     {
       "id": "encore-ai",
       "name": "Encore AI",
-      "homepage": "https://www.gainencore.ai",
+      "homepage": "https://www.encr.ai",
       "value_prop": "AI voice and chat agents trained on a company's best customer conversations, plus live coaching for sales teams.",
       "sector": "AI Applications",
       "neighborhood": null,
@@ -2962,12 +2962,12 @@
         "https://techcrunch.com/2026/07/29/encore-ai-raises-30m-to-build-ai-agents-that-learn-from-customer-calls/",
         "https://www.encr.ai/news/ai-startup-encoreai-raises-30m-relocates-headquarters-from-israel-to-manhattan",
         "https://www.hpcwire.com/aiwire/2026/07/29/encore-ai-lands-30m-series-a-for-ai-that-replicates-top-sales-performers/",
-        "https://www.gainencore.ai"
+        "https://www.encr.ai"
       ],
       "notes": "Founded 2022 as Insait IO; relocated HQ from Israel to Manhattan with this round. ARR up 5x in <18 months per CEO (TechCrunch). | Formerly Insait; careers on encr.ai via Comeet, all 4 roles sales (3 NYC). gainencore.ai careers page showed no openings.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-20",
+      "last_verified": "2026-12-31",
       "founders": [
         {
           "name": "Dvir Ginzburg",
@@ -7201,7 +7201,7 @@
       "notes": "Dealroom lists HQ as New York City; part of team in Israel. | Greenhouse board showed no current openings. Company has Israel roots; NYC office per press release.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-31",
       "founders": [
         {
           "name": "Yoav Kolodner",
@@ -7227,7 +7227,7 @@
         "open_roles": 0,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-31",
         "source": "https://job-boards.greenhouse.io/tribal"
       }
     },
@@ -7274,7 +7274,7 @@
       "notes": "The round is a Series A extension. Founding year is from Tracxn.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-31",
       "founders": [
         {
           "name": "Yishai Lehavi",
@@ -7304,12 +7304,12 @@
       "careers": {
         "url": "https://tulu.io/about-us/careers",
         "platform": "company",
-        "open_roles": 9,
+        "open_roles": 5,
         "mba_friendly": true,
         "fit_roles": [
           {
-            "title": "Strategic Operations Manager",
-            "url": "https://tulu.io/jobs/strategic-operations-manager"
+            "title": "Full Cycle Account Executive",
+            "url": "https://tulu.io/jobs/full-cycle-ae"
           },
           {
             "title": "People & Business Operations Manager",
@@ -7317,10 +7317,10 @@
           },
           {
             "title": "Director of Growth Marketing",
-            "url": "https://tulu.io/about-us/careers"
+            "url": "https://tulu.io/jobs/director-growth-marketing-newyork"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-31",
         "source": "https://tulu.io/about-us/careers"
       }
     },
@@ -7362,7 +7362,7 @@
       "notes": "Total is approximately $16M per Tech Company News. Serves operators in more than 10 countries. | Decamilli LinkedIn profile URL not seen directly, left null.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-31",
       "founders": [
         {
           "name": "Francesco Decamilli",
@@ -7396,19 +7396,19 @@
         "mba_friendly": true,
         "fit_roles": [
           {
-            "title": "Growth Marketing Manager",
-            "url": "https://jobs.ashbyhq.com/uniti"
-          },
-          {
             "title": "Implementation Manager",
-            "url": "https://jobs.ashbyhq.com/uniti"
+            "url": "https://jobs.ashbyhq.com/uniti/5a95e0b6-cdcf-4556-bb1e-cf688f1dae68"
           },
           {
             "title": "Customer Success Manager",
-            "url": "https://jobs.ashbyhq.com/uniti"
+            "url": "https://jobs.ashbyhq.com/uniti/008eda1d-b382-423e-9791-d1abfef4ddc4"
+          },
+          {
+            "title": "Account Executive",
+            "url": "https://jobs.ashbyhq.com/uniti/c4587660-c300-4288-b4dd-785f5f40d29d"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-31",
         "source": "https://jobs.ashbyhq.com/uniti"
       }
     },
@@ -7450,7 +7450,7 @@
       "notes": "HQ caveat: Dealroom and Builders in Fintech say New York, but the LinkedIn snippet lists Nassau, NY (a Long Island town). Confirm HQ. | No careers page found (/careers 404). Jack Rindner sourced from a low-authority aggregator; title unverified.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-31",
       "founders": [
         {
           "name": "Alex Dymala-Dolesky",
@@ -7483,7 +7483,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-31",
         "source": "https://www.uraniumdigital.com"
       }
     },
@@ -7523,7 +7523,7 @@
       "notes": "Formerly called Meridian (Evertrace); announced seed yesterday; reports seven-figure revenue. | Roles seen: Growth and Software Engineer; full count not readable. Do not confuse with Verra carbon registry. press@verra.com also published.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-31",
       "founders": [
         {
           "name": "Kashyap Nathan",
@@ -7553,16 +7553,16 @@
       "careers": {
         "url": "https://verra.com/company.html#careers",
         "platform": "company",
-        "open_roles": null,
+        "open_roles": 2,
         "mba_friendly": true,
         "fit_roles": [
           {
-            "title": "Growth (sales & customer success)",
+            "title": "Business Development",
             "url": "https://verra.com/careers-growth.html"
           }
         ],
-        "as_of": "2026-12-01",
-        "source": "https://verra.com/careers-growth.html"
+        "as_of": "2026-12-31",
+        "source": "https://verra.com/company.html"
       }
     },
     {
@@ -7602,7 +7602,7 @@
       "notes": "Brooklyn-based. Total raised $5M per Crustdata snippet. | Careers page lists no specific roles, only a general application form.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-31",
       "founders": [
         {
           "name": "Garrett Boudinot",
@@ -7627,7 +7627,7 @@
         "open_roles": 0,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-31",
         "source": "https://vycarb.com/careers"
       }
     },
@@ -7667,7 +7667,7 @@
       "notes": "Round date taken from the BusinessWire URL (20261001). Processes about $2.5B annualized TPV; funds go to licensing, banking and hiring. | No careers page found; a third-party board says not currently hiring.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-31",
       "founders": [
         {
           "name": "Tom Borgers",
@@ -7693,7 +7693,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-31",
         "source": "https://www.getonbrd.com/companies/walapay"
       }
     },
@@ -7733,7 +7733,7 @@
       "notes": "Plans to grow from 15 to 100 locations. wallyhealth.com is a for-sale domain, so the homepage is carebywally.com. | Wellfound shows only 1 role (Austin); NYC GM roles seen on aggregators only.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-31",
       "founders": [
         {
           "name": "Tyler Burnett",
@@ -7779,7 +7779,7 @@
             "url": "https://wellfound.com/jobs/5057562-director-of-strategic-finance"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-31",
         "source": "https://wellfound.com/company/wally-health"
       }
     },
@@ -7820,7 +7820,7 @@
       "notes": "Investors include FJ Labs, Singh Capital and Brown Girls Invest; no lead named. Founding year is from PitchBook. | No careers page; founder posted on LinkedIn (Sep 2026) about hiring a Head of Community in NYC.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-31",
       "founders": [
         {
           "name": "Maria Cabral Menezes",
@@ -7845,7 +7845,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-31",
         "source": "https://washwise.com"
       }
     },
@@ -7885,7 +7885,7 @@
       "notes": "Dealroom lists legal HQ in New York City. Date is the AlleyWatch report date. | Founder names sourced from Crunchbase; founder titles not independently confirmed on company site.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-31",
       "founders": [
         {
           "name": "Joshua Zweig",
@@ -7915,23 +7915,19 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/Zip%20Security",
         "platform": "ashby",
-        "open_roles": 5,
+        "open_roles": 4,
         "mba_friendly": true,
         "fit_roles": [
           {
-            "title": "Partner Manager",
-            "url": "https://jobs.ashbyhq.com/Zip%20Security"
-          },
-          {
-            "title": "Partner Marketing Manager",
-            "url": "https://jobs.ashbyhq.com/Zip%20Security"
-          },
-          {
             "title": "SDR (Sales Development Representative)",
-            "url": "https://jobs.ashbyhq.com/Zip%20Security"
+            "url": "https://jobs.ashbyhq.com/Zip%20Security/e4f15b0a-453c-4141-8288-ef09c689aa82"
+          },
+          {
+            "title": "Account Executive",
+            "url": "https://jobs.ashbyhq.com/Zip%20Security/26fe504d-095a-4c62-b123-a8c791844482"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-31",
         "source": "https://jobs.ashbyhq.com/Zip%20Security"
       }
     },
@@ -7972,7 +7968,7 @@
       "notes": "HQ caveat: company about page and press release say headquartered in New York, but most staff are in Israel and LinkedIn lists Tel Aviv; verify before featuring. $53M is seed+A combined. | 14 roles, mix of Tel Aviv R&D and US-remote sales (AE, Director of Sales); I did not review every role for fit.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01",
+      "last_verified": "2026-12-31",
       "founders": [
         {
           "name": "Dan Coster",
@@ -7995,10 +7991,19 @@
       "careers": {
         "url": "https://zipher.ai/careers/",
         "platform": "company",
-        "open_roles": 14,
-        "mba_friendly": null,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
+        "open_roles": 6,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Account Executive, US",
+            "url": "https://zipher.ai/careers/account-executive-us/"
+          },
+          {
+            "title": "Account Executive, EMEA",
+            "url": "https://zipher.ai/careers/account-executive-emea/"
+          }
+        ],
+        "as_of": "2026-12-31",
         "source": "https://zipher.ai/careers/"
       }
     },
@@ -12849,15 +12854,23 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/Sphinx",
         "platform": "ashby",
-        "open_roles": 8,
+        "open_roles": 7,
         "mba_friendly": true,
         "fit_roles": [
           {
             "title": "Chief of Staff",
             "url": "https://jobs.ashbyhq.com/Sphinx/9ce35420-fcf7-47d9-a5f7-519c697f3aff"
+          },
+          {
+            "title": "GTM",
+            "url": "https://jobs.ashbyhq.com/Sphinx/32373604-0361-4a82-8c95-cd70d5068875"
+          },
+          {
+            "title": "Founding Sales",
+            "url": "https://jobs.ashbyhq.com/Sphinx/3593069e-5189-4567-820d-700824e40e77"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-31",
         "source": "https://jobs.ashbyhq.com/Sphinx"
       },
       "sources": [
@@ -12869,7 +12882,7 @@
       "notes": "Business Wire dateline San Francisco; LinkedIn HQ San Francisco with staff also in South Africa. Founders have London/Imperial backgrounds but HQ is stated as San Francisco.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-31"
     },
     {
       "id": "variance",
@@ -12929,9 +12942,22 @@
         "url": "https://jobs.ashbyhq.com/variance",
         "platform": "ashby",
         "open_roles": 9,
-        "mba_friendly": false,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Enterprise Account Executive",
+            "url": "https://jobs.ashbyhq.com/variance/fbf0b581-1dbd-47cf-99a8-a27f0b37d157"
+          },
+          {
+            "title": "Product Marketing Lead",
+            "url": "https://jobs.ashbyhq.com/variance/0d1e219c-d734-43c7-82ea-e1aeb2df2ed6"
+          },
+          {
+            "title": "Enterprise Account Executive (New York)",
+            "url": "https://jobs.ashbyhq.com/variance/4b08b0f0-1d92-4a72-8a72-f01e93662440"
+          }
+        ],
+        "as_of": "2026-12-31",
         "source": "https://jobs.ashbyhq.com/variance"
       },
       "sources": [
@@ -12943,7 +12969,7 @@
       "notes": "Press release: founded 2023 and headquartered in San Francisco; $26M raised to date. Open roles skew to engineering and enterprise sales, so not marked MBA-friendly.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-31"
     },
     {
       "id": "kastle",
@@ -13175,15 +13201,23 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/rowspace",
         "platform": "ashby",
-        "open_roles": 17,
+        "open_roles": 20,
         "mba_friendly": true,
         "fit_roles": [
           {
+            "title": "Founding Business Operations Lead",
+            "url": "https://jobs.ashbyhq.com/rowspace/c5f723e1-f268-4ee6-afb8-ed276be382f8"
+          },
+          {
             "title": "Business Development Lead",
             "url": "https://jobs.ashbyhq.com/rowspace/66e1f237-1dea-45b8-a074-18c8800aed82"
+          },
+          {
+            "title": "Enterprise Account Executive",
+            "url": "https://jobs.ashbyhq.com/rowspace/f2a231e6-1dac-4e0d-bdab-2d3aa64b8267"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-31",
         "source": "https://jobs.ashbyhq.com/rowspace"
       },
       "sources": [
@@ -13195,7 +13229,7 @@
       "notes": "Launched from stealth with $50M total across a Sequoia-led seed and a Series A co-led by Sequoia and Emergence; the Series A amount is not broken out. Offices in San Francisco and New York per FinTech Futures (March 1, 2026).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-31"
     },
     {
       "id": "forage",
@@ -13425,10 +13459,10 @@
       "careers": {
         "url": "https://jobs.gem.com/teamohana",
         "platform": "other",
-        "open_roles": 6,
-        "mba_friendly": false,
+        "open_roles": null,
+        "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-31",
         "source": "https://jobs.gem.com/teamohana"
       },
       "sources": [
@@ -13437,10 +13471,10 @@
         "https://www.linkedin.com/company/teamohana",
         "https://jobs.gem.com/teamohana"
       ],
-      "notes": "Oldest round in this batch (April 2025); verified HQ from Built In San Francisco. Gem board lists 6 roles (data scientist, enterprise AE, CFO, engineers, recruiter), none MBA-style.",
+      "notes": "Oldest round in this batch (April 2025); verified HQ from Built In San Francisco. As of 2026-12-31 the Gem board lists six posts that are all marked \"DEMO JOB POST\", so no real open-role count is recorded.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-31"
     },
     {
       "id": "alex",
@@ -13791,7 +13825,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2026-12-31",
         "source": null
       },
       "sources": [
@@ -13802,7 +13836,7 @@
       "notes": "Press release says founded less than a year ago.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2026-12-31"
     },
     {
       "id": "queue",
@@ -21779,6 +21813,86 @@
       "status": "active",
       "added": "2026-12-30",
       "last_verified": "2026-12-30"
+    },
+    {
+      "id": "brico",
+      "name": "Brico",
+      "homepage": "https://www.brico.ai",
+      "value_prop": "Licensing software and compliance experts that automate state money-transmitter, lending and mortgage licenses for fintechs.",
+      "sector": "Legal & Compliance",
+      "neighborhood": null,
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2023,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": "No sourced headcount found"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Series A",
+        "amount_usd": 13500000,
+        "date": "2025-10-23",
+        "lead": "Flourish Ventures",
+        "source": "https://www.brico.ai/blog/we-raised-our-series-a-to-make-licensing-joyful"
+      },
+      "total_raised_usd": 21600000,
+      "founders": [
+        {
+          "name": "Snigdha Kumar",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/snigdha-kumar-00620742",
+          "x": null,
+          "website": null,
+          "source": "https://www.brico.ai/about"
+        },
+        {
+          "name": "Edward Swiac",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://linkedin.com/in/edouardswiac",
+          "x": null,
+          "website": null,
+          "source": "https://www.brico.ai/about"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://www.linkedin.com/company/bricoai/",
+        "source": "https://www.brico.ai/",
+        "as_of": "2026-12-31"
+      },
+      "careers": {
+        "url": "https://careers-at-brico.notion.site/",
+        "platform": "other",
+        "open_roles": 4,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Operations Analyst",
+            "url": "https://cloud-period-a58.notion.site/Operations-Anaylst-320f417aed87809ab311fbcb60cf06fa?pvs=25"
+          }
+        ],
+        "as_of": "2026-12-31",
+        "source": "https://careers-at-brico.notion.site/"
+      },
+      "sources": [
+        "https://www.brico.ai",
+        "https://www.brico.ai/about",
+        "https://www.brico.ai/blog/we-raised-our-series-a-to-make-licensing-joyful",
+        "https://flourishventures.com/perspectives/why-we-invested-in-brico-series-a/",
+        "https://careers-at-brico.notion.site/"
+      ],
+      "notes": "Series A announced 2025-10-23 (about 14 months ago). Total raised is the sum of the $8.1M seed and $13.5M Series A stated in the company's posts. HQ San Francisco per the founders' LinkedIn profiles and the San Francisco FiDi roles on the careers page.",
+      "status": "active",
+      "added": "2026-12-31",
+      "last_verified": "2026-12-31"
     }
   ]
 }

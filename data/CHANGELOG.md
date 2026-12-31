@@ -2,6 +2,16 @@
 
 Newest first. One line per added, updated, or retired company.
 
+## 2026-12-31
+
+- Added Brico (SF Bay Area, San Francisco, Series A, $13.5M led by Flourish Ventures, announced 2025-10-23, https://www.brico.ai/blog/we-raised-our-series-a-to-make-licensing-joyful; surfaced by a December SF Series A listing, but the company's own post dates the round 2025-10-23; total raised $21.6M is the $8.1M seed plus the $13.5M Series A, 4 open roles on its Notion careers page, no sourced headcount)
+- Updated careers: Tulu open roles 9 → 5 (Strategic Operations Manager and others gone, three fit roles refreshed); Zipher 14 → 6 (careers page; MBA-fit flag now true for the two Account Executive roles); Rowspace 17 → 20 (fit roles refreshed); Sphinx 8 → 7; Zip Security 5 → 4 (fit roles refreshed); Verra n/a → 2 (Software Engineer and Business Development on its company page); Variance stays 9 (MBA-fit flag now true for the Enterprise Account Executive and Product Marketing Lead roles); Uniti AI stays 9 (fit roles refreshed, Growth Marketing Manager no longer listed); Wally Health stays 1; Tribal stays 0 (empty Greenhouse board); Vycarb stays 0, all 2026-12-31
+- Updated Team Ohana careers 6 → n/a (every post on its Gem board is marked "DEMO JOB POST", so no real count)
+- Updated Encore AI homepage gainencore.ai → encr.ai (old domain returns 404; the company's own site is now encr.ai)
+- Re-verified homepages (no changes beyond the date) for Uranium Digital, Walapay, Washwise and Syncere (no careers pages); founders and contacts were not re-checked beyond what the boards show
+- Skipped Harmonya (NYC dateline and Pitchbook address, but its About page says it is based in New York City and Tel Aviv), Plumber (San Francisco $2M seed on 2026-12-17, but the release says it is opening a San Francisco office and the founders run a French-origin DevOps firm, so HQ is unclear), Astor (San Francisco $5M seed, April 2026; not added today), Defex Robotics (YC-standard $500K only), Plaud, Ascertain (stage not stated), Aniai/Sourcerer/Ellipsis Health/Pickle/Catharos/Tera AI already on the radar, Ramp, Cyera, Databricks, Physical Intelligence, ClickHouse, Atom Computing (too late-stage), Robbyant, Rerun (outside NYC and the Bay Area)
+- Korean VCs page not refreshed (weekly Monday pass)
+
 ## 2026-12-30
 
 - Added Sourcerer (SF Bay Area, San Francisco, Seed, $5.8M led by a16z speedrun, announced 2026-12-29, https://www.prnewswire.com/news-releases/sourcerer-raises-5-8m-seed-to-build-the-autonomous-supply-chain-302975566.html; 8 open roles on Ashby)
