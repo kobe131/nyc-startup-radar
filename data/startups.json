@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "companies": [
     {
       "id": "257",
@@ -123,7 +123,7 @@
       "notes": "Offices in NYC and Boston, in person Monday-Thursday. 750+ construction customers. Founding year conflicts (2021 or 2022). | Board page header said 8 open; one search snippet said 9. Most roles are Boston-based; PM and engineering in NYC.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2027-01-01",
       "founders": [
         {
           "name": "Matt Calvano",
@@ -153,19 +153,23 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/Adaptive",
         "platform": "ashby",
-        "open_roles": 8,
+        "open_roles": 7,
         "mba_friendly": true,
         "fit_roles": [
           {
             "title": "Product Manager",
-            "url": "https://jobs.ashbyhq.com/Adaptive"
+            "url": "https://jobs.ashbyhq.com/Adaptive/8929db09-1a28-4e0f-9929-86c7fe10065e"
+          },
+          {
+            "title": "Partner Account Executive",
+            "url": "https://jobs.ashbyhq.com/Adaptive/d6546257-4466-4385-b3fb-a0c1dbee4a8a"
           },
           {
             "title": "Business Development Representative (BDR)",
-            "url": "https://jobs.ashbyhq.com/Adaptive"
+            "url": "https://jobs.ashbyhq.com/Adaptive/fa6c1229-2700-4331-a2f7-b267bf322522"
           }
         ],
-        "as_of": "2026-12-03",
+        "as_of": "2027-01-01",
         "source": "https://jobs.ashbyhq.com/Adaptive"
       }
     },
@@ -366,7 +370,7 @@
       "notes": "$340M valuation at the Series B. Planned to grow from 35 to 100+ people in 2026 and was hiring 50+ NYC sellers (May 2026). | 30 of 31 roles are NYC on-site.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2027-01-01",
       "founders": [
         {
           "name": "Arthur Leopold",
@@ -396,23 +400,23 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/agentio",
         "platform": "ashby",
-        "open_roles": 31,
+        "open_roles": 33,
         "mba_friendly": true,
         "fit_roles": [
           {
-            "title": "Growth Marketing Lead",
+            "title": "Head of Growth Marketing",
             "url": "https://jobs.ashbyhq.com/agentio/0b7e543e-4d12-4f1c-b603-8bf0c44b927d"
           },
           {
-            "title": "Head of Creator Growth",
-            "url": "https://jobs.ashbyhq.com/agentio"
+            "title": "Strategy & Operations, Creator Supply",
+            "url": "https://jobs.ashbyhq.com/agentio/1e194d80-399d-4cf9-a9ea-7a0fd50e8100"
           },
           {
-            "title": "Creator Partnerships Intern",
-            "url": "https://jobs.ashbyhq.com/agentio"
+            "title": "Strategy and Operations, Revenue",
+            "url": "https://jobs.ashbyhq.com/agentio/43039c49-bfa4-4cd2-bf04-f1253cee64af"
           }
         ],
-        "as_of": "2026-12-03",
+        "as_of": "2027-01-01",
         "source": "https://jobs.ashbyhq.com/agentio"
       }
     },
@@ -453,7 +457,7 @@
       "notes": "Founded 2025 per a LinkedIn post snippet; the 75+ figure includes clinicians, so it may include contributors. | Founder title 'Co-founder' not explicitly confirmed; source shows CEO. Other roles are clinical/research.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2027-01-01",
       "founders": [
         {
           "name": "Akash Kapoor",
@@ -475,7 +479,7 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/Alterra-Labs",
         "platform": "ashby",
-        "open_roles": 7,
+        "open_roles": 8,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -483,7 +487,7 @@
             "url": "https://jobs.ashbyhq.com/Alterra-Labs/ffa6fe62-2170-4f12-9235-a539e374338d"
           }
         ],
-        "as_of": "2026-12-03",
+        "as_of": "2027-01-01",
         "source": "https://jobs.ashbyhq.com/Alterra-Labs"
       }
     },
@@ -698,7 +702,7 @@
       "notes": "Agent governance/observability; adjacent to security but positioned as runtime infrastructure. | Roles: Founding DevRel Lead, Founding Engineer x2, Founding Security Researcher Lead; team of ~4.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2027-01-01",
       "founders": [
         {
           "name": "Justin D'Souza",
@@ -724,7 +728,7 @@
         "open_roles": 4,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-03",
+        "as_of": "2027-01-01",
         "source": "https://jobs.ashbyhq.com/asymptotelabs"
       }
     },
@@ -766,7 +770,7 @@
       "notes": "Series B amount not separately disclosed; 'more than $125M' is total across Seed, A and B at $1B valuation (total_raised is a floor). HQ New York City with Santa Barbara office.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-03",
+      "last_verified": "2027-01-01",
       "founders": [
         {
           "name": "Apurva Shrivastava",
@@ -796,19 +800,23 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/avoca",
         "platform": "ashby",
-        "open_roles": 11,
+        "open_roles": 8,
         "mba_friendly": true,
         "fit_roles": [
           {
-            "title": "Implementation Manager",
-            "url": "https://jobs.ashbyhq.com/avoca/51481d40-e339-47de-9d6d-4927397b41bb"
-          },
-          {
             "title": "Agent Product Manager",
             "url": "https://jobs.ashbyhq.com/avoca/260e5ea9-87c2-4261-9fea-301f46578173"
+          },
+          {
+            "title": "Enterprise Account Executive",
+            "url": "https://jobs.ashbyhq.com/avoca/9fd8a41d-551d-4190-8c5e-406bd2ace8aa"
+          },
+          {
+            "title": "Marketing Account Manager",
+            "url": "https://jobs.ashbyhq.com/avoca/5f3feaae-1594-4320-be71-bf7e6122e434"
           }
         ],
-        "as_of": "2026-12-03",
+        "as_of": "2027-01-01",
         "source": "https://jobs.ashbyhq.com/avoca"
       }
     },
@@ -13943,13 +13951,26 @@
       ],
       "contact": null,
       "careers": {
-        "url": "https://www.plantedsolar.com/careers",
-        "platform": "company",
-        "open_roles": null,
-        "mba_friendly": null,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": "https://www.plantedsolar.com/careers"
+        "url": "https://jobs.ashbyhq.com/planted",
+        "platform": "ashby",
+        "open_roles": 10,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Growth Lead - Data Center Power",
+            "url": "https://jobs.ashbyhq.com/planted/54c90af0-8eea-44e1-91f1-142dc0c0b562"
+          },
+          {
+            "title": "Growth Lead - Australia",
+            "url": "https://jobs.ashbyhq.com/planted/98adf40e-7232-4f55-937a-144dd4bb3f89"
+          },
+          {
+            "title": "Accounting Manager",
+            "url": "https://jobs.ashbyhq.com/planted/62791b8a-588d-4390-92b1-3f31bb4dc46b"
+          }
+        ],
+        "as_of": "2027-01-01",
+        "source": "https://jobs.ashbyhq.com/planted"
       },
       "sources": [
         "https://www.plantedsolar.com/",
@@ -13960,7 +13981,7 @@
       "notes": "Press release dateline OAKLAND, CA. Stage 'Series B' per The Robotics Media and the company URL slug.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2027-01-01"
     },
     {
       "id": "magrathea",
@@ -14122,7 +14143,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2027-01-01",
         "source": null
       },
       "sources": [
@@ -14132,7 +14153,7 @@
       "notes": null,
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2027-01-01"
     },
     {
       "id": "breezebio",
@@ -14595,7 +14616,7 @@
       "careers": {
         "url": "https://optivolt.com/careers",
         "platform": "ashby",
-        "open_roles": 15,
+        "open_roles": 16,
         "mba_friendly": true,
         "fit_roles": [
           {
@@ -14611,7 +14632,7 @@
             "url": "https://jobs.ashbyhq.com/optivolt-labs/fb6083b7-e564-4bf7-9dec-124703f22cd2"
           }
         ],
-        "as_of": "2026-12-01",
+        "as_of": "2027-01-01",
         "source": "https://optivolt.com/careers"
       },
       "sources": [
@@ -14622,7 +14643,7 @@
       "notes": null,
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2027-01-01"
     },
     {
       "id": "chariot-defense",
@@ -14880,7 +14901,7 @@
         "open_roles": null,
         "mba_friendly": null,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2027-01-01",
         "source": null
       },
       "sources": [
@@ -14891,7 +14912,7 @@
       "notes": "Date from the BusinessWire release URL (20260507). Total ~$13.5M per AllSci includes ~$0.5M YC pre-seed (an estimate there).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2027-01-01"
     },
     {
       "id": "andromeda-surgical",
@@ -15691,13 +15712,22 @@
         "as_of": "2026-12-01"
       },
       "careers": {
-        "url": "https://www.pensive.com/careers",
-        "platform": "company",
-        "open_roles": null,
-        "mba_friendly": null,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": "https://www.pensive.com/careers"
+        "url": "https://jobs.ashbyhq.com/pensive",
+        "platform": "ashby",
+        "open_roles": 7,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Founding Growth",
+            "url": "https://jobs.ashbyhq.com/pensive/f3846493-f863-41a8-a898-e555900053cd"
+          },
+          {
+            "title": "Growth Intern (Fall 2026)",
+            "url": "https://jobs.ashbyhq.com/pensive/d8c792b9-75dc-4793-9d51-fd7677c2a6e5"
+          }
+        ],
+        "as_of": "2027-01-01",
+        "source": "https://jobs.ashbyhq.com/pensive"
       },
       "sources": [
         "https://www.pensive.com",
@@ -15708,7 +15738,7 @@
       "notes": "Seed date from TheSaaSNews funding date; LinkedIn lists HQ San Francisco with staff in the Philippines.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2027-01-01"
     },
     {
       "id": "aristotle",
@@ -21893,6 +21923,155 @@
       "status": "active",
       "added": "2026-12-31",
       "last_verified": "2026-12-31"
+    },
+    {
+      "id": "kara-labs",
+      "name": "Kara Labs",
+      "homepage": "https://www.karalabs.ai/",
+      "value_prop": "Grows engineered diamond wafers and heat spreaders that cool AI chips, spacecraft and RF hardware.",
+      "sector": "Robotics & Hardware",
+      "neighborhood": null,
+      "city": "SF Bay Area",
+      "city_detail": "San Francisco",
+      "founded": 2026,
+      "headcount": {
+        "value": 2,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2027-01-01",
+        "source": "https://www.ycombinator.com/companies/kara",
+        "note": "YC company page: 2 employees based in San Francisco"
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 8200000,
+        "date": "2026-12-28",
+        "lead": "Initialized Capital",
+        "source": "https://www.semiconductor-today.com/news_items/2026/dec/kara-281226.shtml"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Aarin Jhaveri",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.ycombinator.com/companies/kara"
+        },
+        {
+          "name": "Anuveer Chadha",
+          "title": "Co-founder & Chief Scientific Officer",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://www.semiconinsider.com/kara-labs-lands-8-2m-seed-round-to-bring-diamond-substrates-to-ai-hardware/"
+        }
+      ],
+      "contact": {
+        "type": "email",
+        "label": "Founders email",
+        "value": "founders@karalabs.ai",
+        "url": null,
+        "source": "https://www.linkedin.com/company/kara-labs",
+        "as_of": "2027-01-01"
+      },
+      "careers": {
+        "url": "https://www.karalabs.ai/careers",
+        "platform": "company",
+        "open_roles": 10,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Founding Operations",
+            "url": "https://app.getrolio.com/118f2bdc-e933-4e09-b885-28e5a7b27403/founding-operations-j96306"
+          }
+        ],
+        "as_of": "2027-01-01",
+        "source": "https://www.karalabs.ai/careers"
+      },
+      "sources": [
+        "https://www.karalabs.ai/",
+        "https://www.semiconductor-today.com/news_items/2026/dec/kara-281226.shtml",
+        "https://www.semiconinsider.com/kara-labs-lands-8-2m-seed-round-to-bring-diamond-substrates-to-ai-hardware/",
+        "https://www.ycombinator.com/companies/kara",
+        "https://beantownmv.com/kara-8-2-million-seed-diamond-chips/"
+      ],
+      "notes": "YC Summer 2026. San Francisco per the YC page and Semiconductor Today. Beantown reports Initialized first announced the round on X on Dec. 14; the dated press coverage used here is Dec. 28. Total raised left blank because the YC investment is not disclosed. Careers page embeds a Rolio board of 10 roles (9 engineering).",
+      "status": "active",
+      "added": "2027-01-01",
+      "last_verified": "2027-01-01"
+    },
+    {
+      "id": "ritually",
+      "name": "Ritually",
+      "homepage": "https://ritually.ai/",
+      "value_prop": "Maps how work really gets done across HR, finance and procurement and ranks which tasks to automate with AI agents.",
+      "sector": "AI Applications",
+      "neighborhood": null,
+      "city": "NYC",
+      "city_detail": null,
+      "founded": null,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "headcount_growth": null,
+      "last_round": {
+        "stage": "Pre-seed",
+        "amount_usd": null,
+        "date": "2026-12-29",
+        "lead": "NAVER D2SF",
+        "source": "https://navercorp.com/en/media/pressReleasesDetail?seq=10035039"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Ari Winkleman",
+          "title": "Co-founder",
+          "linkedin": "https://www.linkedin.com/in/ariwinkleman/",
+          "x": null,
+          "website": null,
+          "source": "https://careers.ritually.ai"
+        },
+        {
+          "name": "Rachel Bush",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://careers.ritually.ai"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": "https://careers.ritually.ai",
+        "platform": "other",
+        "open_roles": 1,
+        "mba_friendly": false,
+        "fit_roles": [],
+        "as_of": "2027-01-01",
+        "source": "https://careers.ritually.ai"
+      },
+      "sources": [
+        "https://ritually.ai/",
+        "https://navercorp.com/en/media/pressReleasesDetail?seq=10035039",
+        "https://d2sf.com/en/portfolio",
+        "https://havvest.com/funding/ritually-pre-seed-2026-12",
+        "https://www.evertrace.ai/blog-post/ritually-pre-seed-funding-before-the-round",
+        "https://careers.ritually.ai"
+      ],
+      "notes": "New York HQ per NAVER D2SF's portfolio listing and Havvest; the careers page says the founders are in New York (Ari Winkleman) and Denver (Rachel Bush). Round amount not disclosed. Founders previously built Involvio, which Cisco acquired. Plans to prove the product in North America before entering South Korea and Japan. The only open role (Founding Applied AI Engineer) is in Bengaluru.",
+      "status": "active",
+      "added": "2027-01-01",
+      "last_verified": "2027-01-01"
     }
   ]
 }

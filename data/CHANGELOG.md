@@ -2,6 +2,16 @@
 
 Newest first. One line per added, updated, or retired company.
 
+## 2027-01-01
+
+- Added Kara Labs (SF Bay Area, San Francisco, Seed, $8.2M led by Initialized Capital, press coverage 2026-12-28, https://www.semiconductor-today.com/news_items/2026/dec/kara-281226.shtml; YC S26 diamond-wafer company, HQ San Francisco per its YC page, 2 employees per YC, 10 open roles on its careers page; Beantown says Initialized first posted the round on Dec. 14; earlier skipped on Dec 29 because HQ was unconfirmed)
+- Added Ritually (NYC, Pre-seed, undisclosed amount from NAVER D2SF, announced 2026-12-29, https://navercorp.com/en/media/pressReleasesDetail?seq=10035039; founders previously sold Involvio to Cisco, HQ New York per NAVER D2SF portfolio listing, one open role on its careers page and it is in Bengaluru)
+- Updated careers: Adaptive open roles 8 → 7 (fit roles now link to the job pages); Agentio 31 → 33 (fit roles refreshed); Alterra Labs 7 → 8; Avoca 11 → 8 (fit roles refreshed, Implementation Manager no longer listed); Optivolt 15 → 16; Asymptote Labs stays 4 (no MBA-fit roles); Pensive n/a → 7 (Ashby board found at jobs.ashbyhq.com/pensive, Founding Growth and a Growth Intern role are MBA-fit); Planted n/a → 10 (Ashby board found at jobs.ashbyhq.com/planted, two Growth Lead roles and an Accounting Manager role listed as fit), all 2027-01-01
+- Re-verified (no changes beyond the date) Nura Bio and ParcelBio (no careers page; parcelbio.com/careers returns 404); founders and contacts were not re-checked beyond what the boards show
+- Skipped QIZ Security (NYC dateline on citybiz, but its BusinessWire release lists headquarters as Tel Aviv and most open roles are in Israel), Beyond Reach Labs (July 2026 seed, no new round), Versatile and Watney Robotics (older SF rounds, not added today), Aurora-style Coverd and Eagle AI (seen only in SEC Form D filings), Plaud, Ramp, Cyera, Databricks (too late-stage or not startup-scale); Sourcerer, Brico, Aniai, Modern Industrials, Converge, Crux, Obin, Freckle, Lenora Health, ScaleDown and Bean already on the radar
+- Korean VCs page not refreshed (weekly Monday pass)
+- Note: risely.ai did not resolve from the run machine during the link check (DNS failure), but its pages appear in web search results; left unchanged
+
 ## 2026-12-31
 
 - Added Brico (SF Bay Area, San Francisco, Series A, $13.5M led by Flourish Ventures, announced 2025-10-23, https://www.brico.ai/blog/we-raised-our-series-a-to-make-licensing-joyful; surfaced by a December SF Series A listing, but the company's own post dates the round 2025-10-23; total raised $21.6M is the $8.1M seed plus the $13.5M Series A, 4 open roles on its Notion careers page, no sourced headcount)
