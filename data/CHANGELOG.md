@@ -2,6 +2,16 @@
 
 Newest first. One line per added, updated, or retired company.
 
+## 2027-01-02
+
+- Added Astrocade (SF Bay Area, Palo Alto, Series B, $60M co-led by Sequoia Capital and Peak XV Partners, announced 2026-12-09, https://www.astrocade.com/blog/astrocade-125-million-funding; TechCrunch: 30-person team, founded 2022; total raised $125M per the company (TechCrunch says $128M); 6 open roles on its careers page; missed earlier because the B-1 was disclosed after the fact)
+- Added Bites (SF Bay Area, San Jose, Seed, $6M led by GV, announced 2026-12-08, https://www.prnewswire.com/news-releases/bites-founded-by-grubhubs-former-ceo-and-instacart-alums-reaches-130-000-restaurants-nationwide-and-secures-new-funding-led-by-gv-302960700.html; AI-native food ordering, co-founded by former Grubhub CEO Matt Maloney; HQ San Jose per the release dateline; no careers page)
+- Updated careers: Narrative open roles 0 → 60 (Ashby posting API; Business Operations Associate, Strategic Finance Associate and Member of Business Staff listed as fit); Spring n/a → 4 (Accounting Manager and Product Manager listed as fit); Pulley n/a → 14 (Ashby; Head of Business Development and Partnerships, Founding Financial Operations Lead and Enterprise Account Executive listed as fit); Volantis 18 → 16 (still no MBA-fit roles); Advocate 4 → 1 (the Rippling board lists only an Athens-based Insurance Consultant); SonoThera careers page added (no open roles listed) and Samara Aerospace careers page added (no open roles listed); 257 stays 0 and R1 Therapeutics stays 0, all 2027-01-02
+- Added published company mailboxes for SonoThera (Info@SonoThera.com, from its careers page) and Samara Aerospace (info@samaraaerospace.com, from its careers page)
+- Re-verified (no changes beyond the date) Affiniti (careers page loads, role count left n/a), Queue and Spiral Therapeutics (no careers page; spiraltx.com/careers returns 404); founders were not re-checked beyond what the pages show
+- Skipped Mirendil (SF, $1B Series A on 2026-11-12, not added today), Discovery Loop ($1.2B seed, HQ not confirmed by any first-party source), Coverd and Milo Labs (SEC Form D filings only), Ascertain, Ramp, Cyera, Databricks, Physical Intelligence, ClickHouse (too late-stage); Pangram, Formal, Zoomlogi, Legion Health, Concept, Tera AI, Farmevo, Zo Computer and Sourcerer already on the radar. No new qualifying NYC or SF rounds were announced on Dec 31 to Jan 2 (holiday lull)
+- Korean VCs page not refreshed (weekly Monday pass)
+
 ## 2027-01-01
 
 - Added Kara Labs (SF Bay Area, San Francisco, Seed, $8.2M led by Initialized Capital, press coverage 2026-12-28, https://www.semiconductor-today.com/news_items/2026/dec/kara-281226.shtml; YC S26 diamond-wafer company, HQ San Francisco per its YC page, 2 employees per YC, 10 open roles on its careers page; Beantown says Initialized first posted the round on Dec. 14; earlier skipped on Dec 29 because HQ was unconfirmed)

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "companies": [
     {
       "id": "257",
@@ -43,7 +43,7 @@
       "notes": "Headcount sources conflict. | Workable board returns zero jobs as of today.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-05",
+      "last_verified": "2027-01-02",
       "founders": [
         {
           "name": "Scott Rosenberg",
@@ -76,7 +76,7 @@
         "open_roles": 0,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-05",
+        "as_of": "2027-01-02",
         "source": "https://apply.workable.com/api/v1/widget/accounts/257"
       }
     },
@@ -206,10 +206,10 @@
         "https://www.prnewswire.com/news-releases/advocate-technologies-emerges-from-stealth-with-commercial-insurance-industrys-first-standardized-pricing-and-coverage-benchmarks-302841706.html",
         "https://www.advocate.app"
       ],
-      "notes": "Backers named: Vestigo Ventures, Brewer Lane, MetaProp. The source names no lead, so lead is null. Legal name Advocate Technologies. | Open roles are engineering plus an Athens-based Insurance Consultant; none NYC business roles. Founder sources are third-party (review site).",
+      "notes": "Backers named: Vestigo Ventures, Brewer Lane, MetaProp. The source names no lead, so lead is null. Legal name Advocate Technologies. | The Rippling board as fetched on 2027-01-02 lists one role, an Athens-based Insurance Consultant (an earlier count of 4 included engineering roles that no longer show); no NYC business roles. Founder sources are third-party (review site).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-05",
+      "last_verified": "2027-01-02",
       "founders": [
         {
           "name": "Ashwin Agarwal",
@@ -239,10 +239,10 @@
       "careers": {
         "url": "https://ats.rippling.com/advocate-technologies-inc/jobs",
         "platform": "rippling",
-        "open_roles": 4,
+        "open_roles": 1,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-05",
+        "as_of": "2027-01-02",
         "source": "https://ats.rippling.com/advocate-technologies-inc/jobs"
       }
     },
@@ -281,7 +281,7 @@
       "notes": "Raised an $11M seed six months before this round. A Dec 23, 2025 Newswire release datelined New York announced HSBC growth financing (debt, not a priced round). | Seed homepage affiniti.ai is an unrelated UK therapy-AI company; the fintech is affiniti.com. Careers page lists NYC on-site roles but headings vs. titles are ambiguous, so the count is left null.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-05",
+      "last_verified": "2027-01-02",
       "founders": [
         {
           "name": "Aaron Bai",
@@ -13909,7 +13909,7 @@
       "notes": "Press release states 'Queue is headquartered in Palo Alto'. Total funding $18.6M includes a $6M pre-seed.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "planted",
@@ -14242,15 +14242,22 @@
       },
       "total_raised_usd": null,
       "founders": [],
-      "contact": null,
+      "contact": {
+        "type": "email",
+        "label": "General email",
+        "value": "Info@SonoThera.com",
+        "url": "https://sonothera.com/careers/",
+        "source": "https://sonothera.com/careers/",
+        "as_of": "2027-01-02"
+      },
       "careers": {
-        "url": null,
-        "platform": "none",
-        "open_roles": null,
-        "mba_friendly": null,
+        "url": "https://sonothera.com/careers/",
+        "platform": "company",
+        "open_roles": 0,
+        "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": null
+        "as_of": "2027-01-02",
+        "source": "https://sonothera.com/careers/"
       },
       "sources": [
         "https://sonothera.com/",
@@ -14260,7 +14267,7 @@
       "notes": "Company release dateline reads San Francisco; the company address is 201 Haskins Way, South San Francisco. Round date and lead (Vida Ventures) are from the June 10, 2026 closing release (the earlier January launch release URL no longer loads).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "spiral-therapeutics",
@@ -14318,7 +14325,7 @@
       "notes": "Press release dateline South San Francisco (FinSMEs says San Francisco).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "humble-robotics",
@@ -14481,15 +14488,22 @@
           "source": "https://payloadspace.com/samara-closes-10m-seed-round/"
         }
       ],
-      "contact": null,
+      "contact": {
+        "type": "email",
+        "label": "General email",
+        "value": "info@samaraaerospace.com",
+        "url": "https://samara.space/careers",
+        "source": "https://samara.space/careers",
+        "as_of": "2027-01-02"
+      },
       "careers": {
-        "url": null,
-        "platform": "none",
-        "open_roles": null,
-        "mba_friendly": null,
+        "url": "https://samara.space/careers",
+        "platform": "company",
+        "open_roles": 0,
+        "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
-        "source": null
+        "as_of": "2027-01-02",
+        "source": "https://samara.space/careers"
       },
       "sources": [
         "https://samara.space/",
@@ -14499,7 +14513,7 @@
       "notes": null,
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "mara",
@@ -14759,10 +14773,10 @@
       "careers": {
         "url": "https://volantissemi.ai/careers",
         "platform": "company",
-        "open_roles": 18,
+        "open_roles": 16,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2027-01-02",
         "source": "https://volantissemi.ai/careers"
       },
       "sources": [
@@ -14774,7 +14788,7 @@
       "notes": "HQ from PR Newswire dateline SAN FRANCISCO. Open roles are engineering-heavy (only one program manager role).",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "mosaic-intelligence-labs",
@@ -15032,7 +15046,7 @@
         "open_roles": 0,
         "mba_friendly": false,
         "fit_roles": [],
-        "as_of": "2026-12-01",
+        "as_of": "2027-01-02",
         "source": "https://r1therapeutics.com/careers"
       },
       "sources": [
@@ -15043,7 +15057,7 @@
       "notes": "Series A expanded to $80.5M on 2026-09-30 (Samsara BioCapital joined) per Seedtable; the $77.5M launch round is recorded here.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "sirenopt",
@@ -15291,10 +15305,23 @@
       "careers": {
         "url": "https://www.withpulley.com/careers",
         "platform": "company",
-        "open_roles": null,
-        "mba_friendly": null,
-        "fit_roles": [],
-        "as_of": "2026-12-01",
+        "open_roles": 14,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Head of Business Development and Partnerships",
+            "url": "https://jobs.ashbyhq.com/withpulley/dc633912-e23d-4d7c-b3bb-3d13a5dc7d98"
+          },
+          {
+            "title": "Founding Financial Operations Lead",
+            "url": "https://jobs.ashbyhq.com/withpulley/aa2a1c08-65ba-4423-ac85-861b97e6f316"
+          },
+          {
+            "title": "Enterprise Account Executive",
+            "url": "https://jobs.ashbyhq.com/withpulley/d63dc75b-f134-4a98-9b54-4f74ff8b6d7b"
+          }
+        ],
+        "as_of": "2027-01-02",
         "source": "https://www.withpulley.com/careers"
       },
       "sources": [
@@ -15306,7 +15333,7 @@
       "notes": "$64M announcement = $41M Series B (Jump Capital) plus $23M Series A (CRV, Susa). Not the cap-table company of the same name.",
       "status": "active",
       "added": "2026-12-01",
-      "last_verified": "2026-12-01"
+      "last_verified": "2027-01-02"
     },
     {
       "id": "trebellar",
@@ -16375,7 +16402,7 @@
       "headcount_growth": null,
       "status": "active",
       "added": "2026-12-03",
-      "last_verified": "2026-12-03",
+      "last_verified": "2027-01-02",
       "id": "narrative",
       "name": "Narrative",
       "homepage": "https://narrative.co",
@@ -16430,10 +16457,23 @@
       "careers": {
         "url": "https://jobs.ashbyhq.com/narrative",
         "platform": "ashby",
-        "open_roles": 0,
-        "mba_friendly": false,
-        "fit_roles": [],
-        "as_of": "2026-12-03",
+        "open_roles": 60,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Business Operations Associate",
+            "url": "https://jobs.ashbyhq.com/narrative/2c1c946d-94ee-4f57-ad3f-3f503db01eed"
+          },
+          {
+            "title": "Strategic Finance Associate",
+            "url": "https://jobs.ashbyhq.com/narrative/b0e3c1a4-d78c-400b-acbc-f4a47ac158ba"
+          },
+          {
+            "title": "Member of Business Staff",
+            "url": "https://jobs.ashbyhq.com/narrative/e23fad32-93cf-4b59-95ad-a51f14647d9f"
+          }
+        ],
+        "as_of": "2027-01-02",
         "source": "https://jobs.ashbyhq.com/narrative"
       },
       "sources": [
@@ -16443,7 +16483,7 @@
         "https://www.alleywatch.com/2026/12/the-new-york-tech-daily-funding-report-12-2-2026/",
         "https://thenextweb.com/news/narrative-30m-ai-compliance-judgment-layer-banks"
       ],
-      "notes": "$30M is total funding to date; the company did not say how it was split across rounds, so the stage is Undisclosed. Founded 2023 per AlleyWatch. Ashby board shows 0 openings on 2026-12-03 although the launch post says the company is hiring. Headcount not found."
+      "notes": "$30M is total funding to date; the company did not say how it was split across rounds, so the stage is Undisclosed. Founded 2023 per AlleyWatch. Ashby board showed 0 openings on 2026-12-03 and lists 60 on 2027-01-02 (Ashby posting API). Headcount not found."
     },
     {
       "neighborhood": null,
@@ -16615,7 +16655,7 @@
       "headcount_growth": null,
       "status": "active",
       "added": "2026-12-03",
-      "last_verified": "2026-12-03",
+      "last_verified": "2027-01-02",
       "id": "spring",
       "name": "Spring",
       "homepage": "https://www.spring.ai",
@@ -16678,10 +16718,19 @@
       "careers": {
         "url": "https://www.spring.ai/careers",
         "platform": "company",
-        "open_roles": null,
-        "mba_friendly": null,
-        "fit_roles": [],
-        "as_of": "2026-12-03",
+        "open_roles": 4,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Accounting Manager",
+            "url": "https://www.spring.ai/careers/accounting-manager"
+          },
+          {
+            "title": "Product Manager",
+            "url": "https://www.spring.ai/careers/product-manager"
+          }
+        ],
+        "as_of": "2027-01-02",
         "source": "https://www.spring.ai/careers"
       },
       "sources": [
@@ -16690,7 +16739,7 @@
         "https://www.spring.ai/team",
         "https://www.spring.ai/careers"
       ],
-      "notes": "Series A amount not disclosed in the company post. HQ is the New York address on the company site (106 W 56th St). Team page lists Nico Mottesi as CEO without a co-founder label; another source names a different co-founder and CEO, so check the CEO before relying on it. Careers page lists in-person NYC roles but they were not counted in full."
+      "notes": "Series A amount not disclosed in the company post. HQ is the New York address on the company site (106 W 56th St). Team page lists Nico Mottesi as CEO without a co-founder label; another source names a different co-founder and CEO, so check the CEO before relying on it. Careers page lists four in-person NYC roles on 2027-01-02 (Founding Engineer, Senior Counsel, Product Manager, Accounting Manager); the general \"wildcard\" application is not counted."
     },
     {
       "neighborhood": "Brooklyn",
@@ -22072,6 +22121,168 @@
       "status": "active",
       "added": "2027-01-01",
       "last_verified": "2027-01-01"
+    },
+    {
+      "id": "astrocade",
+      "name": "Astrocade",
+      "homepage": "https://www.astrocade.com",
+      "value_prop": "Consumer platform where anyone can create and play games by describing them in plain language, built on its own interactive world models.",
+      "sector": "Media & Creator",
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "city": "SF Bay Area",
+      "city_detail": "Palo Alto",
+      "founded": 2022,
+      "headcount": {
+        "value": 30,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": "2026-12-09",
+        "source": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+        "note": "TechCrunch: 30-person team"
+      },
+      "last_round": {
+        "stage": "Series B",
+        "amount_usd": 60000000,
+        "date": "2026-12-09",
+        "lead": "Sequoia Capital, Peak XV Partners",
+        "source": "https://www.astrocade.com/blog/astrocade-125-million-funding"
+      },
+      "total_raised_usd": 125000000,
+      "founders": [
+        {
+          "name": "Amir Sadeghian",
+          "title": "Co-founder & CEO",
+          "linkedin": "https://linkedin.com/in/amirabs",
+          "x": null,
+          "website": null,
+          "source": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/"
+        },
+        {
+          "name": "Ali Sadeghian",
+          "title": "Co-founder & CTO",
+          "linkedin": "https://linkedin.com/in/alisadeghian2050",
+          "x": null,
+          "website": null,
+          "source": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/"
+        }
+      ],
+      "contact": {
+        "type": "linkedin",
+        "label": "Company LinkedIn",
+        "value": null,
+        "url": "https://linkedin.com/company/astrocade",
+        "source": "https://linkedin.com/company/astrocade",
+        "as_of": "2027-01-02"
+      },
+      "careers": {
+        "url": "https://www.astrocade.com/careers",
+        "platform": "company",
+        "open_roles": 6,
+        "mba_friendly": true,
+        "fit_roles": [
+          {
+            "title": "Growth Ops & Strategy",
+            "url": "https://www.astrocade.com/careers/d069e63a-7961-446d-9b41-1e5926956375"
+          },
+          {
+            "title": "Product Growth",
+            "url": "https://www.astrocade.com/careers/653be160-78f3-458d-b834-1c7afc56cb71"
+          },
+          {
+            "title": "New Media Lead",
+            "url": "https://www.astrocade.com/careers/30371f01-90b0-4217-ac9b-a17b7a22f189"
+          }
+        ],
+        "as_of": "2027-01-02",
+        "source": "https://www.astrocade.com/careers"
+      },
+      "sources": [
+        "https://www.astrocade.com",
+        "https://www.astrocade.com/blog/astrocade-125-million-funding",
+        "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+        "https://www.astrocade.com/careers",
+        "https://linkedin.com/company/astrocade"
+      ],
+      "notes": "HQ Palo Alto per TechCrunch. The Series B-1 was disclosed 2026-12-09 and reportedly closed earlier; a $56M Series A/B was announced in May 2026. Total raised is $125M per the company blog (TechCrunch says $128M). Six open roles counted on the careers page; the seventh listing is a general application."
+    },
+    {
+      "id": "bites",
+      "name": "Bites",
+      "homepage": "https://withbites.com",
+      "value_prop": "AI-native food ordering app that routes orders straight to restaurants with no menu markups or commissions, for diners and AI assistants.",
+      "sector": "Commerce & Consumer",
+      "neighborhood": null,
+      "headcount_growth": null,
+      "status": "active",
+      "added": "2027-01-02",
+      "last_verified": "2027-01-02",
+      "city": "SF Bay Area",
+      "city_detail": "San Jose",
+      "founded": 2024,
+      "headcount": {
+        "value": null,
+        "min": null,
+        "max": null,
+        "estimate": false,
+        "as_of": null,
+        "source": null,
+        "note": null
+      },
+      "last_round": {
+        "stage": "Seed",
+        "amount_usd": 6000000,
+        "date": "2026-12-08",
+        "lead": "GV (Google Ventures)",
+        "source": "https://www.prnewswire.com/news-releases/bites-founded-by-grubhubs-former-ceo-and-instacart-alums-reaches-130-000-restaurants-nationwide-and-secures-new-funding-led-by-gv-302960700.html"
+      },
+      "total_raised_usd": null,
+      "founders": [
+        {
+          "name": "Bala Subramaniam",
+          "title": "Co-founder & CEO",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+        },
+        {
+          "name": "Deepak Tirumalasetty",
+          "title": "Co-founder",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+        },
+        {
+          "name": "Matt Maloney",
+          "title": "Co-founder (former Grubhub CEO)",
+          "linkedin": null,
+          "x": null,
+          "website": null,
+          "source": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+        }
+      ],
+      "contact": null,
+      "careers": {
+        "url": null,
+        "platform": "none",
+        "open_roles": null,
+        "mba_friendly": null,
+        "fit_roles": [],
+        "as_of": "2027-01-02",
+        "source": "https://withbites.com/careers"
+      },
+      "sources": [
+        "https://withbites.com",
+        "https://www.prnewswire.com/news-releases/bites-founded-by-grubhubs-former-ceo-and-instacart-alums-reaches-130-000-restaurants-nationwide-and-secures-new-funding-led-by-gv-302960700.html",
+        "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
+      ],
+      "notes": "HQ San Jose per the PR Newswire dateline (some directories list San Francisco). Bala Subramaniam is named CEO in press coverage of the company; no careers page (withbites.com/careers returns 404). 130,000+ restaurant locations nationwide per the release."
     }
   ]
 }
